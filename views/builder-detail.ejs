@@ -1,0 +1,15 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main>
+  <section class="page-hero builder-profile-hero"><p class="eyebrow">Builder Profile</p><h1><%= builder.name %></h1><p><%= builder.profile %></p></section>
+  <section class="section">
+    <div class="stat-row">
+      <div><span>Years in market</span><strong><%= builder.yearsInMarket %>+</strong></div>
+      <div><span>Project count</span><strong><%= builder.projectCount %></strong></div>
+      <div><span>Speciality</span><strong><%= builder.speciality %></strong></div>
+      <div><span>Active cities</span><strong><%= builder.activeCities.join(', ') %></strong></div>
+    </div>
+  </section>
+  <section class="section"><div class="section-head"><p class="eyebrow">Projects</p><h2>Featured projects by <%= builder.name %></h2></div><div class="property-grid"><% projects.forEach(property => { %><%- include('partials/property-card', { property }) %><% }) %></div></section>
+</main>
+<%- include('partials/footer') %>

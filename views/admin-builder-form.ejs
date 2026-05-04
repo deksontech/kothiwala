@@ -1,0 +1,22 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main class="admin-page">
+  <section class="page-hero admin-hero"><p class="eyebrow">Builder Editor</p><h1><%= formTitle %></h1><p>Maintain original builder profile information.</p></section>
+  <section class="section admin-layout">
+    <%- include('partials/admin-nav') %>
+    <form class="admin-form editor-form builder-editor" action="<%= action %>" method="post">
+      <label>Name<input name="name" required value="<%= builder ? builder.name : '' %>"></label>
+      <label>Slug<input name="slug" value="<%= builder ? builder.slug : '' %>"></label>
+      <label>Logo Mark<input name="logoMark" value="<%= builder ? builder.logoMark : '' %>"></label>
+      <label>Speciality<input name="speciality" value="<%= builder ? builder.speciality : '' %>"></label>
+      <label>Years in Market<input name="yearsInMarket" type="number" value="<%= builder ? builder.yearsInMarket : '' %>"></label>
+      <label>Project Count<input name="projectCount" type="number" value="<%= builder ? builder.projectCount : '' %>"></label>
+      <label>Active Cities<input name="activeCities" value="<%= builder ? builder.activeCities.join(', ') : '' %>"></label>
+      <label>Profile<textarea name="profile" rows="5"><%= builder ? builder.profile : '' %></textarea></label>
+      <label>Meta Title<input name="metaTitle" value="<%= builder ? builder.metaTitle : '' %>"></label>
+      <label>Meta Description<textarea name="metaDescription" rows="3"><%= builder ? builder.metaDescription : '' %></textarea></label>
+      <div class="form-actions"><button class="btn btn-gold" type="submit">Save Builder</button><a class="btn btn-light" href="/admin/builders">Cancel</a></div>
+    </form>
+  </section>
+</main>
+<%- include('partials/footer') %>

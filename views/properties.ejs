@@ -1,0 +1,97 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main>
+  <section class="listing-hero premium-listing-hero">
+    <div>
+      <p class="eyebrow">Verified Delhi NCR Inventory</p>
+      <h1><%= pageTitle %></h1>
+      <p><%= intro %></p>
+      <div class="listing-hero-stats">
+        <span><strong><%= properties.length %></strong> matching projects</span>
+        <span><strong><%= cities.length %></strong> NCR cities</span>
+        <span><strong><%= builders.length %></strong> builders</span>
+      </div>
+      <div class="listing-hero-chips">
+        <a href="/properties?verified=on">Verified only</a>
+        <a href="/properties?partner=on">Authorised partner</a>
+        <a href="/luxury-homes">Luxury homes</a>
+        <a href="/new-launches">New launches</a>
+        <a href="/ready-to-move">Ready homes</a>
+      </div>
+    </div>
+    <aside class="listing-lead-card">
+      <span>Advisor-assisted search</span>
+      <h2>Need a focused shortlist?</h2>
+      <p>Share your budget, preferred corridor, and possession timeline. We will help compare verified options before your site visits.</p>
+      <a class="btn btn-gold" href="/contact">Request Callback</a>
+      <a class="listing-call-link" href="tel:+919999624567">Call +91 99996 24567</a>
+    </aside>
+  </section>
+  <section class="listing-shell">
+    <button class="btn btn-blue filter-toggle" data-filter-toggle>Filters</button>
+    <aside class="filters listing-filter-panel" data-filters>
+      <form action="<%= currentPath %>" method="get">
+        <div class="filter-title">
+          <p class="eyebrow">Refine</p>
+          <h2>Property Filters</h2>
+        </div>
+        <label>City<select name="city"><option value="">Any city</option><% cities.forEach(city => { %><option value="<%= city.slug %>" <%= query.city === city.slug ? 'selected' : '' %>><%= city.name %></option><% }) %></select></label>
+        <label>Locality<input name="q" value="<%= query.q || '' %>" placeholder="Search locality or project" data-autocomplete></label>
+        <label>Budget<select name="budget"><option value="">Any budget</option><option value="under-80l">Under 80 Lakhs</option><option value="80l-1-5cr">80 Lakhs - 1.5 Cr</option><option value="1-5cr-3cr">1.5 Cr - 3 Cr</option><option value="3cr-plus">3 Cr+</option></select></label>
+        <label>Property Type<select name="type"><option value="">Any type</option><option value="apartment">Apartment</option><option value="villa">Villa</option><option value="builder-floor">Builder Floor</option><option value="penthouse">Penthouse</option><option value="commercial-office">Commercial Office</option><option value="retail-shop">Retail Shop</option></select></label>
+        <label>Status<select name="status"><option value="">Any status</option><option value="new-launch">New Launch</option><option value="under-construction">Under Construction</option><option value="ready-to-move">Ready to Move</option><option value="possession-soon">Possession Soon</option></select></label>
+        <label>Builder<select name="builder"><option value="">Any builder</option><% builders.forEach(builder => { %><option value="<%= builder.slug %>"><%= builder.name %></option><% }) %></select></label>
+        <label>BHK<select name="bhk"><option value="">Any BHK</option><option value="2-bhk">2 BHK</option><option value="3-bhk">3 BHK</option><option value="4-bhk">4 BHK</option><option value="5-bhk">5 BHK</option></select></label>
+        <label class="check-field"><input name="verified" type="checkbox" <%= query.verified === 'on' ? 'checked' : '' %>> Verified only</label>
+        <label class="check-field"><input name="partner" type="checkbox" <%= query.partner === 'on' ? 'checked' : '' %>> Authorised partner inventory</label>
+        <button class="btn btn-gold" type="submit">Apply Filters</button>
+        <a class="btn btn-light" href="<%= currentPath %>">Reset</a>
+      </form>
+    </aside>
+    <div class="results listing-results">
+      <div class="results-head">
+        <div>
+          <p class="eyebrow">Curated Results</p>
+          <h2><%= properties.length %> projects found</h2>
+          <p>Compare current price bands, possession timelines, builder profiles, and verified inventory before enquiring.</p>
+        </div>
+        <form action="<%= currentPath %>" method="get"><select name="sort" onchange="this.form.submit()"><option value="featured">Featured</option><option value="price-low">Price low to high</option><option value="price-high">Price high to low</option><option value="newest">Newest</option><option value="luxury">Luxury first</option></select></form>
+      </div>
+      <div class="listing-trust-strip">
+        <span>RERA and documentation guidance</span>
+        <span>Price and availability checks</span>
+        <span>Site visit assistance</span>
+      </div>
+      <% const activeFilters = Object.entries(query || {}).filter(([key, value]) => value && key !== 'sort'); %>
+      <% if (activeFilters.length) { %>
+        <div class="active-filter-row">
+          <span>Active filters</span>
+          <% activeFilters.forEach(([key, value]) => { const nextQuery = { ...(query || {}) }; delete nextQuery[key]; const qs = new URLSearchParams(nextQuery).toString(); %>
+            <a href="<%= currentPath %><%= qs ? '?' + qs : '' %>"><%= key.replace(/([A-Z])/g, ' $1').replace('-', ' ') %>: <%= String(value).replace(/-/g, ' ') %> x</a>
+          <% }) %>
+          <a class="clear" href="<%= currentPath %>">Clear all</a>
+        </div>
+      <% } %>
+      <% if (properties.length) { %>
+        <div class="listing-project-grid"><% properties.forEach(property => { %><%- include('partials/listing-project-card', { property }) %><% }) %></div>
+        <button class="btn btn-light load-more" type="button">Load More</button>
+      <% } else { %>
+        <div class="empty-state"><h2>No matching properties yet</h2><p>Try widening your city, budget, or status filters.</p><a class="btn btn-blue" href="/properties">View all properties</a></div>
+      <% } %>
+    </div>
+    <aside class="listing-side-rail">
+      <div class="rail-card">
+        <p class="eyebrow">Featured</p>
+        <h3>List verified inventory</h3>
+        <p>Add projects you own or are authorized to publish through the property partner login.</p>
+        <a class="btn btn-blue" href="/post-property">Login to Post Property</a>
+      </div>
+      <div class="rail-card dark">
+        <h3>Buyer assistance</h3>
+        <p>Compare RERA, possession, budget, and location before booking site visits.</p>
+        <a class="btn btn-gold" href="/contact">Talk to Advisor</a>
+      </div>
+    </aside>
+  </section>
+</main>
+<%- include('partials/footer') %>

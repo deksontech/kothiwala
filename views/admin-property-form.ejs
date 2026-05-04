@@ -1,0 +1,70 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main class="admin-page">
+  <section class="page-hero admin-hero"><p class="eyebrow">Property Editor</p><h1><%= formTitle %></h1><p>Use original, verified, or licensed inventory data only.</p></section>
+  <section class="section admin-layout">
+    <%- include('partials/admin-nav') %>
+    <form class="admin-form editor-form" action="<%= action %>" method="post" enctype="multipart/form-data">
+      <div class="form-section"><h2>Core details</h2>
+        <label>Title<input name="title" required value="<%= property ? property.title : '' %>"></label>
+        <label>Slug<input name="slug" value="<%= property ? property.slug : '' %>"></label>
+        <label>Builder<input name="builder" required value="<%= property ? property.builder : '' %>"></label>
+        <label>Builder Slug<input name="builderSlug" value="<%= property ? property.builderSlug : '' %>"></label>
+        <label>City<input name="city" required value="<%= property ? property.city : '' %>"></label>
+        <label>City Slug<input name="citySlug" value="<%= property ? property.citySlug : '' %>"></label>
+        <label>Locality<input name="locality" required value="<%= property ? property.locality : '' %>"></label>
+        <label>Address<input name="address" value="<%= property ? property.address : '' %>"></label>
+      </div>
+      <div class="form-section"><h2>Commercial details</h2>
+        <label>Property Type<select name="propertyType"><% ['Apartment','Villa','Builder Floor','Penthouse','Commercial Office','Retail Shop'].forEach(type => { %><option <%= property && property.propertyType === type ? 'selected' : '' %>><%= type %></option><% }) %></select></label>
+        <label>Listing Category<input name="listingCategory" value="<%= property ? property.listingCategory : '' %>"></label>
+        <label>Status<select name="status"><% ['New Launch','Under Construction','Ready to Move','Possession Soon'].forEach(status => { %><option <%= property && property.status === status ? 'selected' : '' %>><%= status %></option><% }) %></select></label>
+        <label>Price Min<input name="priceMin" type="number" value="<%= property ? property.priceMin : '' %>"></label>
+        <label>Price Max<input name="priceMax" type="number" value="<%= property ? property.priceMax : '' %>"></label>
+        <label>Display Price Label<input name="priceLabel" placeholder="Example: Rs. 97.80 Lakh Onwards*" value="<%= property ? (property.priceLabel || '') : '' %>"><small>Shown on cards and detail pages. Leave blank to auto-display Price Min - Price Max.</small></label>
+        <label>Price Last Updated<input name="priceUpdatedAt" placeholder="Example: 15 Apr 2026" value="<%= property ? (property.priceUpdatedAt || '') : '' %>"></label>
+        <label>Availability Last Checked<input name="availabilityUpdatedAt" placeholder="Example: Inventory checked today" value="<%= property ? (property.availabilityUpdatedAt || '') : '' %>"></label>
+        <label>RERA Checked At<input name="reraCheckedAt" value="<%= property ? (property.reraCheckedAt || '') : '' %>"></label>
+        <label>Verified By<input name="verifiedBy" value="<%= property ? (property.verifiedBy || '') : '' %>"></label>
+        <label>Configurations<input name="configurations" value="<%= property ? property.configurations.join(', ') : '' %>"></label>
+        <label>Area Range<input name="areaRange" value="<%= property ? property.areaRange : '' %>"></label>
+        <label>Possession Date<input name="possessionDate" value="<%= property ? property.possessionDate : '' %>"></label>
+        <label>RERA Number<input name="reraNumber" value="<%= property ? property.reraNumber : '' %>"></label>
+      </div>
+      <div class="form-section wide"><h2>Content</h2>
+        <label>Hero Image URL<input name="heroImage" value="<%= property ? property.heroImage : '' %>"></label>
+        <label>Upload Hero Image<input name="heroImageFile" type="file" accept="image/*"></label>
+        <label>Short Description<input name="descriptionShort" value="<%= property ? property.descriptionShort : '' %>"></label>
+        <label>Overview<textarea name="overview" rows="5"><%= property ? property.overview : '' %></textarea></label>
+        <label>Highlights<textarea name="highlights" rows="5"><%= property ? property.highlights.join('\n') : '' %></textarea></label>
+        <label>Amenities<input name="amenities" value="<%= property ? property.amenities.join(', ') : '' %>"></label>
+        <label>Floor Plans<textarea name="floorPlans" rows="4"><%= property ? property.floorPlans.join('\n') : '' %></textarea></label>
+        <label>Gallery URLs<textarea name="gallery" rows="4"><%= property ? property.gallery.join('\n') : '' %></textarea></label>
+        <label>Upload Gallery Images<input name="galleryFiles" type="file" accept="image/*" multiple></label>
+        <label>Floor Plan Images<textarea name="floorPlanImagesText" rows="4" placeholder="Plan title|/images/plan.jpg"><%= property && property.floorPlanImages ? property.floorPlanImages.map(plan => `${plan.title}|${plan.image}`).join('\n') : '' %></textarea></label>
+        <label>Upload Floor Plan Images<input name="floorPlanFiles" type="file" accept="image/*" multiple></label>
+        <label>Brochure PDF URL<input name="brochureUrl" value="<%= property ? (property.brochureUrl || '') : '' %>"></label>
+        <label>Upload Brochure PDF<input name="brochureFile" type="file" accept="application/pdf"></label>
+        <label>Price Sheet URL<input name="priceSheetUrl" value="<%= property ? (property.priceSheetUrl || '') : '' %>"></label>
+        <label>Upload Price Sheet<input name="priceSheetFile" type="file" accept="application/pdf,image/*"></label>
+        <label>Upload Location Map<input name="locationMapFile" type="file" accept="image/*"></label>
+        <label>Upload Site Plan<input name="sitePlanFile" type="file" accept="image/*"></label>
+        <label>Location Advantages<textarea name="locationAdvantages" rows="4"><%= property ? property.locationAdvantages.join('\n') : '' %></textarea></label>
+        <label>Nearby Landmarks<textarea name="nearbyLandmarks" rows="4"><%= property ? property.nearbyLandmarks.join('\n') : '' %></textarea></label>
+      </div>
+      <div class="form-section wide"><h2>SEO and tags</h2>
+        <label>Meta Title<input name="metaTitle" value="<%= property ? property.metaTitle : '' %>"></label>
+        <label>Meta Description<textarea name="metaDescription" rows="3"><%= property ? property.metaDescription : '' %></textarea></label>
+        <label class="check-field"><input name="featured" type="checkbox" <%= property && property.featured ? 'checked' : '' %>> Featured listing</label>
+        <label class="check-field"><input name="luxury" type="checkbox" <%= property && property.luxury ? 'checked' : '' %>> Luxury listing</label>
+        <label class="check-field"><input name="newLaunch" type="checkbox" <%= property && property.newLaunch ? 'checked' : '' %>> New launch</label>
+        <label class="check-field"><input name="readyToMove" type="checkbox" <%= property && property.readyToMove ? 'checked' : '' %>> Ready to move</label>
+        <label class="check-field"><input name="verified" type="checkbox" <%= property && property.verified ? 'checked' : '' %>> Verified property</label>
+        <label class="check-field"><input name="authorisedChannelPartner" type="checkbox" <%= property && property.authorisedChannelPartner ? 'checked' : '' %>> Kothiwala authorised channel partner</label>
+        <label class="check-field"><input name="published" type="checkbox" <%= !property || property.published !== false ? 'checked' : '' %>> Published on website</label>
+      </div>
+      <div class="form-actions"><button class="btn btn-gold" type="submit">Save Property</button><a class="btn btn-light" href="/admin/properties">Cancel</a></div>
+    </form>
+  </section>
+</main>
+<%- include('partials/footer') %>

@@ -1,0 +1,6 @@
+<section class="section">
+  <div class="section-head"><p class="eyebrow"><%= eyebrow %></p><h2><%= title %></h2><a href="<%= link %>">View all</a></div>
+  <div class="property-grid four">
+    <% items.forEach(property => { %><%- include('property-card', { property }) %><% }) %>
+  </div>
+</section>

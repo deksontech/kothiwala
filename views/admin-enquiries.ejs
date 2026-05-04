@@ -1,0 +1,37 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main class="admin-page">
+  <section class="page-hero admin-hero"><p class="eyebrow">Enquiries</p><h1>View buyer enquiries</h1><p>Review form submissions saved in local JSON storage.</p></section>
+  <section class="section admin-layout">
+    <%- include('partials/admin-nav') %>
+    <div class="admin-workspace">
+      <div class="admin-toolbar"><h2><%= enquiries.length %> enquiries</h2><a class="btn btn-light" href="/contact">Open Contact Form</a></div>
+      <% if (enquiries.length) { %>
+        <div class="enquiry-list">
+          <% enquiries.forEach(enquiry => { %>
+            <article class="enquiry-item">
+              <div><strong><%= enquiry.name %></strong><span><%= enquiry.createdAt %></span></div>
+              <p><%= enquiry.phone %> / <%= enquiry.email || 'No email' %></p>
+              <p><strong>Interested in:</strong> <%= enquiry.interestedIn || 'Not specified' %></p>
+              <p><strong>Intent:</strong> <%= enquiry.leadIntent || 'General enquiry' %> <% if (enquiry.configuration) { %>/ <%= enquiry.configuration %><% } %></p>
+              <% if (enquiry.preferredDate || enquiry.preferredTime || enquiry.pickupRequired) { %><p><strong>Visit:</strong> <%= enquiry.preferredDate || 'Date open' %> <%= enquiry.preferredTime || '' %> / Pickup: <%= enquiry.pickupRequired || 'No' %></p><% } %>
+              <p><strong>CRM:</strong> <%= enquiry.status || 'new' %> / Assigned: <%= enquiry.assignedTo || 'Unassigned' %> / Follow-up: <%= enquiry.followUpDate || 'Not set' %></p>
+              <p><%= enquiry.message || 'No message provided.' %></p>
+              <small>Source: <%= enquiry.source %></small>
+              <form class="crm-inline-form" action="/admin/enquiries/<%= enquiry.id %>/update" method="post">
+                <label>Status<select name="status"><% ['new','contacted','site visit scheduled','closed'].forEach(status => { %><option value="<%= status %>" <%= enquiry.status === status ? 'selected' : '' %>><%= status %></option><% }) %></select></label>
+                <label>Assigned<input name="assignedTo" value="<%= enquiry.assignedTo || '' %>"></label>
+                <label>Follow-up<input name="followUpDate" type="date" value="<%= enquiry.followUpDate || '' %>"></label>
+                <label>Notes<textarea name="notes" rows="2"><%= enquiry.notes || '' %></textarea></label>
+                <button class="btn btn-gold" type="submit">Update CRM</button>
+              </form>
+            </article>
+          <% }) %>
+        </div>
+      <% } else { %>
+        <div class="empty-state"><h2>No enquiries yet</h2><p>New form submissions will appear here.</p></div>
+      <% } %>
+    </div>
+  </section>
+</main>
+<%- include('partials/footer') %>

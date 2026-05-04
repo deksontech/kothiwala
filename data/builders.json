@@ -1,0 +1,297 @@
+[
+  {
+    "id": 1,
+    "slug": "regal-habitat-developers",
+    "name": "Regal Habitat Developers",
+    "logoMark": "RH",
+    "profile": "Regal Habitat Developers focuses on polished residential communities with generous open spaces, efficient layouts, and refined arrival experiences for urban families.",
+    "yearsInMarket": 14,
+    "projectCount": 11,
+    "activeCities": [
+      "Gurgaon",
+      "Noida",
+      "Delhi"
+    ],
+    "speciality": "Premium gated residences",
+    "metaTitle": "Regal Habitat Developers | Kothiwala.com",
+    "metaDescription": "Explore sample projects by Regal Habitat Developers across Delhi NCR on Kothiwala.com."
+  },
+  {
+    "id": 2,
+    "slug": "urban-crest-realty",
+    "name": "Urban Crest Realty",
+    "logoMark": "UC",
+    "profile": "Urban Crest Realty creates well-connected residential and mixed-use addresses designed around daily convenience, calm interiors, and practical investment value.",
+    "yearsInMarket": 9,
+    "projectCount": 8,
+    "activeCities": [
+      "Gurgaon",
+      "Greater Noida",
+      "Faridabad"
+    ],
+    "speciality": "Connected urban homes",
+    "metaTitle": "Urban Crest Realty | Kothiwala.com",
+    "metaDescription": "View original sample property listings by Urban Crest Realty in Delhi NCR."
+  },
+  {
+    "id": 3,
+    "slug": "northstone-properties",
+    "name": "Northstone Properties",
+    "logoMark": "NP",
+    "profile": "Northstone Properties builds contemporary communities with careful attention to clubhouse programming, green pockets, and functional apartment planning.",
+    "yearsInMarket": 12,
+    "projectCount": 10,
+    "activeCities": [
+      "Noida",
+      "Greater Noida",
+      "Ghaziabad"
+    ],
+    "speciality": "Family-first apartments",
+    "metaTitle": "Northstone Properties | Kothiwala.com",
+    "metaDescription": "Discover sample Delhi NCR projects by Northstone Properties on Kothiwala.com."
+  },
+  {
+    "id": 4,
+    "slug": "blue-arc-estates",
+    "name": "Blue Arc Estates",
+    "logoMark": "BA",
+    "profile": "Blue Arc Estates develops boutique luxury homes, penthouses, and low-density communities for buyers seeking privacy and a more composed lifestyle.",
+    "yearsInMarket": 16,
+    "projectCount": 7,
+    "activeCities": [
+      "Delhi",
+      "Gurgaon",
+      "Noida"
+    ],
+    "speciality": "Low-density luxury",
+    "metaTitle": "Blue Arc Estates | Kothiwala.com",
+    "metaDescription": "Browse sample luxury properties by Blue Arc Estates across Delhi NCR."
+  },
+  {
+    "id": 5,
+    "slug": "capital-nest-developers",
+    "name": "Capital Nest Developers",
+    "logoMark": "CN",
+    "profile": "Capital Nest Developers focuses on ready and near-possession homes near business districts, schools, metro links, and established social infrastructure.",
+    "yearsInMarket": 10,
+    "projectCount": 9,
+    "activeCities": [
+      "Delhi",
+      "Faridabad",
+      "Ghaziabad"
+    ],
+    "speciality": "Ready-to-move comfort",
+    "metaTitle": "Capital Nest Developers | Kothiwala.com",
+    "metaDescription": "Explore original sample projects by Capital Nest Developers on Kothiwala.com."
+  },
+  {
+    "id": 6,
+    "slug": "eldeco-group",
+    "name": "Eldeco Group",
+    "logoMark": "EG",
+    "profile": "Eldeco Group inventory on Kothiwala.com is handled with Kothiwala as an authorised channel partner for buyer enquiries, site visits, availability checks, and booking coordination.",
+    "yearsInMarket": 35,
+    "projectCount": 2,
+    "activeCities": [
+      "Gurgaon"
+    ],
+    "speciality": "Residential apartments",
+    "metaTitle": "Eldeco Group | Kothiwala.com",
+    "metaDescription": "View Eldeco Group residential project information on Kothiwala.com."
+  },
+  {
+    "id": 7,
+    "slug": "bptp-realty",
+    "name": "BPTP Realty",
+    "logoMark": "BR",
+    "profile": "BPTP Realty is included as demo/admin inventory for Kothiwala.com hero-linked luxury listings. Builder profile details, project approvals, and commercial terms should be verified before public launch.",
+    "yearsInMarket": 0,
+    "projectCount": 1,
+    "activeCities": [
+      "Gurgaon"
+    ],
+    "speciality": "Luxury residences",
+    "metaTitle": "BPTP Realty | Kothiwala.com",
+    "metaDescription": "View demo luxury inventory associated with BPTP Realty on Kothiwala.com."
+  },
+  {
+    "id": 8,
+    "slug": "billionaires-block",
+    "name": "Billionaires Block",
+    "logoMark": "BB",
+    "profile": "Billionaires Block is included as demo/admin inventory for premium Kothiwala.com listings. Availability, branding rights, pricing, RERA, and builder credentials should be verified before publishing.",
+    "yearsInMarket": 0,
+    "projectCount": 1,
+    "activeCities": [
+      "Gurgaon"
+    ],
+    "speciality": "Branded luxury homes",
+    "metaTitle": "Billionaires Block | Kothiwala.com",
+    "metaDescription": "Explore demo luxury property inventory associated with Billionaires Block on Kothiwala.com."
+  },
+  {
+    "id": 9,
+    "slug": "oberoi-realty",
+    "name": "Oberoi Realty",
+    "logoMark": "OR",
+    "profile": "Oberoi Realty is included as demo/admin inventory for an ultra-premium Kothiwala.com listing. All builder, regulatory, pricing, and availability information should be independently verified before use.",
+    "yearsInMarket": 0,
+    "projectCount": 1,
+    "activeCities": [
+      "Gurgaon"
+    ],
+    "speciality": "Ultra-luxury residences",
+    "metaTitle": "Oberoi Realty | Kothiwala.com",
+    "metaDescription": "View demo ultra-luxury inventory associated with Oberoi Realty on Kothiwala.com."
+  },
+  {
+    "id": 10,
+    "slug": "central-park",
+    "name": "Central Park",
+    "logoMark": "CP",
+    "profile": "Central Park inventory on Kothiwala.com includes Flower Valley low-rise floors, with Kothiwala serving as the authorised channel partner for buyer enquiries, site visits, availability checks, and booking coordination.",
+    "yearsInMarket": 0,
+    "projectCount": 2,
+    "activeCities": [
+      "Gurgaon"
+    ],
+    "speciality": "Low-rise residential floors",
+    "metaTitle": "Central Park | Kothiwala.com",
+    "metaDescription": "View Central Park authorised inventory and project information on Kothiwala.com."
+  },
+  {
+    "id": 11,
+    "slug": "ireo",
+    "name": "IREO",
+    "logoMark": "IR",
+    "profile": "IREO project inventory on Kothiwala.com is handled with Kothiwala as an authorised channel partner for buyer enquiries, site visits, availability checks, and booking coordination.",
+    "yearsInMarket": 0,
+    "projectCount": 1,
+    "activeCities": [
+      "Gurgaon"
+    ],
+    "speciality": "Plotted residential communities",
+    "metaTitle": "IREO | Kothiwala.com",
+    "metaDescription": "View IREO project information and authorised Kothiwala inventory in Gurgaon."
+  },
+  {
+    "id": 12,
+    "slug": "ashiana-homes",
+    "name": "Ashiana Homes",
+    "logoMark": "AH",
+    "profile": "Ashiana Homes project inventory on Kothiwala.com is handled with Kothiwala as an authorised channel partner for buyer enquiries, site visits, availability checks, and booking coordination.",
+    "yearsInMarket": 0,
+    "projectCount": 3,
+    "activeCities": [
+      "Gurgaon"
+    ],
+    "speciality": "Premium residential apartments",
+    "metaTitle": "Ashiana Homes | Kothiwala.com",
+    "metaDescription": "View Ashiana Homes project information and authorised Kothiwala inventory in Gurgaon."
+  },
+  {
+    "id": 13,
+    "slug": "lion-infra-developers",
+    "name": "Lion Infra Developers",
+    "logoMark": "LI",
+    "profile": "Lion Infra Developers project inventory on Kothiwala.com is handled with Kothiwala as an authorised channel partner for verified plot enquiries, site visits, availability checks, and booking coordination.",
+    "yearsInMarket": 0,
+    "projectCount": 1,
+    "activeCities": [
+      "Gurgaon"
+    ],
+    "speciality": "DDJAY plotted communities",
+    "metaTitle": "Lion Infra Developers | Kothiwala.com",
+    "metaDescription": "View Lion Infra Developers project information and authorised Kothiwala inventory in Sohna, Gurgaon."
+  },
+  {
+    "id": 14,
+    "slug": "godrej-properties",
+    "name": "Godrej Properties",
+    "logoMark": "GP",
+    "profile": "Godrej Properties project inventory on Kothiwala.com is handled with Kothiwala as an authorised channel partner for buyer enquiries, site visits, availability checks, payment-plan discussions, and booking coordination.",
+    "yearsInMarket": 0,
+    "projectCount": 2,
+    "activeCities": [
+      "Gurgaon"
+    ],
+    "speciality": "Premium residential apartments",
+    "metaTitle": "Godrej Properties | Kothiwala.com",
+    "metaDescription": "View Godrej Properties project information and authorised Kothiwala inventory in South Gurgaon."
+  },
+  {
+    "id": 15,
+    "slug": "chd-developers",
+    "name": "CHD Developers",
+    "logoMark": "CH",
+    "profile": "CHD Developers project inventory on Kothiwala.com is presented for authorised buyer enquiries, site visits, price guidance, and documentation support through Kothiwala.",
+    "yearsInMarket": 0,
+    "projectCount": 1,
+    "activeCities": [
+      "Gurgaon"
+    ],
+    "speciality": "Smart serviced suites",
+    "metaTitle": "CHD Developers | Kothiwala.com",
+    "metaDescription": "View CHD Developers project information and Kothiwala authorised inventory in South Gurgaon."
+  },
+  {
+    "id": 16,
+    "slug": "paras-buildtech",
+    "name": "Paras Buildtech",
+    "logoMark": "PB",
+    "profile": "Paras Buildtech project inventory on Kothiwala.com is handled with Kothiwala as an authorised channel partner for buyer enquiries, plots and floors guidance, and site visit coordination.",
+    "yearsInMarket": 0,
+    "projectCount": 2,
+    "activeCities": [
+      "Gurgaon"
+    ],
+    "speciality": "Plotted and low-rise communities",
+    "metaTitle": "Paras Buildtech | Kothiwala.com",
+    "metaDescription": "View Paras Buildtech project information and authorised Kothiwala inventory in South Gurgaon."
+  },
+  {
+    "id": 17,
+    "yearsInMarket": 0,
+    "projectCount": 1,
+    "activeCities": [
+      "Gurgaon"
+    ],
+    "metaTitle": "Rambha Constructions | Kothiwala.com",
+    "metaDescription": "View Rambha Constructions project information and authorised Kothiwala inventory in South Gurgaon.",
+    "slug": "rambha-constructions",
+    "name": "Rambha Constructions",
+    "logoMark": "RC",
+    "profile": "Rambha Constructions inventory on Kothiwala.com is presented for authorised buyer enquiries, verified project guidance, plot availability checks, and site visit support.",
+    "speciality": "DDJAY plotted communities"
+  },
+  {
+    "id": 18,
+    "yearsInMarket": 0,
+    "projectCount": 1,
+    "activeCities": [
+      "Gurgaon"
+    ],
+    "metaTitle": "Pyramid Infratech | Kothiwala.com",
+    "metaDescription": "View Pyramid Infratech project information and authorised Kothiwala inventory in South Gurgaon.",
+    "slug": "pyramid-infratech",
+    "name": "Pyramid Infratech",
+    "logoMark": "PI",
+    "profile": "Pyramid Infratech project information on Kothiwala.com is maintained for authorised buyer discovery, current price guidance, and site visit coordination across South Gurgaon.",
+    "speciality": "Affordable plotted development"
+  },
+  {
+    "id": 19,
+    "yearsInMarket": 0,
+    "projectCount": 2,
+    "activeCities": [
+      "Gurgaon"
+    ],
+    "metaTitle": "Supertech Group | Kothiwala.com",
+    "metaDescription": "View Supertech Group project information and authorised Kothiwala inventory in South Gurgaon.",
+    "slug": "supertech-group",
+    "name": "Supertech Group",
+    "logoMark": "SG",
+    "profile": "Supertech Group inventory on Kothiwala.com is handled as authorised channel partner stock for verified enquiries, availability checks, and project walkthrough support.",
+    "speciality": "Residential apartments and plotted communities"
+  }
+]

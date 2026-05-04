@@ -1,0 +1,50 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main>
+  <section class="page-hero compare-hero">
+    <p class="eyebrow">Project Comparison</p>
+    <h1>Compare properties with clearer decision points.</h1>
+    <p>Review price, builder, possession, RERA, payment plans, amenities, and location advantages for up to three projects.</p>
+  </section>
+
+  <section class="section compare-section">
+    <% if (selected.length) { %>
+      <div class="table-scroll">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Criteria</th>
+              <% selected.forEach(property => { %><th><a href="/property/<%= property.slug %>"><%= property.title %></a></th><% }) %>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Price</td><% selected.forEach(property => { %><td><%= priceRange(property) %></td><% }) %></tr>
+            <tr><td>Area</td><% selected.forEach(property => { %><td><%= property.areaRange %></td><% }) %></tr>
+            <tr><td>Builder</td><% selected.forEach(property => { %><td><%= property.builder %></td><% }) %></tr>
+            <tr><td>Status / Possession</td><% selected.forEach(property => { %><td><%= property.status %><br><small><%= property.possessionDate %></small></td><% }) %></tr>
+            <tr><td>RERA</td><% selected.forEach(property => { %><td><%= property.reraNumber %><br><small><%= property.reraCheckedAt %></small></td><% }) %></tr>
+            <tr><td>Payment Plan</td><% selected.forEach(property => { %><td><%= (property.paymentPlan || []).slice(0, 3).join(' / ') %></td><% }) %></tr>
+            <tr><td>Amenities</td><% selected.forEach(property => { %><td><%= (property.amenities || []).slice(0, 8).join(', ') %></td><% }) %></tr>
+            <tr><td>Location Advantages</td><% selected.forEach(property => { %><td><%= (property.locationAdvantages || []).slice(0, 4).join(', ') %></td><% }) %></tr>
+            <tr><td>Trust</td><% selected.forEach(property => { %><td><%= property.verified ? 'Verified by Kothiwala' : 'Verification on request' %><% if (property.authorisedChannelPartner) { %><br>Authorised Channel Partner<% } %></td><% }) %></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="compare-actions"><a class="btn btn-gold" href="/contact">Talk To Advisor</a><a class="btn btn-light" href="/properties">Add More Projects</a></div>
+    <% } else { %>
+      <div class="empty-state">
+        <h2>No projects selected yet</h2>
+        <p>Use the Compare button on property cards to shortlist up to three projects.</p>
+        <a class="btn btn-gold" href="/properties">Browse Properties</a>
+      </div>
+    <% } %>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><p class="eyebrow">Suggested</p><h2>Add projects to compare</h2></div>
+    <div class="property-grid three">
+      <% suggested.forEach(property => { %><%- include('partials/property-card', { property }) %><% }) %>
+    </div>
+  </section>
+</main>
+<%- include('partials/footer') %>

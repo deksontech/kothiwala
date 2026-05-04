@@ -1,0 +1,29 @@
+<section class="project-showcase <%= typeof withAd !== 'undefined' && withAd ? 'has-ad' : 'no-ad' %>">
+  <div class="project-showcase-main">
+    <div class="section-head portal-heading">
+      <h2><%= title %></h2>
+      <a class="view-all-pill" href="<%= link %>">View All Projects</a>
+    </div>
+    <div class="portal-carousel" aria-label="<%= title %>">
+      <button class="carousel-nav left" type="button" aria-label="Previous projects">&lsaquo;</button>
+      <div class="portal-card-track">
+        <% items.forEach(property => { %>
+          <%- include('portal-project-card', { property }) %>
+        <% }) %>
+      </div>
+      <button class="carousel-nav right" type="button" aria-label="Next projects">&rsaquo;</button>
+    </div>
+  </div>
+  <% if (typeof withAd !== 'undefined' && withAd) { %>
+    <aside class="project-ad-rail">
+      <img src="/images/kothiwala-logo.jpg" alt="Kothiwala.com logo">
+      <div class="ad-tower" style="background-image: url('<%= adImage %>')"></div>
+      <p class="eyebrow">New Launch</p>
+      <h3>Signature NCR Residences</h3>
+      <p>Sector 67, Golf Course Extension Road, Gurgaon</p>
+      <strong>Price starts from <span>Rs 6.5 Cr</span></strong>
+      <p class="ad-plan">Payment plan 30 : 30 : 40</p>
+      <a class="btn btn-gold" href="tel:+919999624567">+91 99996 24567</a>
+    </aside>
+  <% } %>
+</section>

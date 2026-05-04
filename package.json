@@ -1,0 +1,27 @@
+{
+  "name": "kothiwala",
+  "version": "1.0.0",
+  "description": "Original Delhi NCR real-estate discovery platform for Kothiwala.com",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "build": "node scripts/build-assets.js",
+    "prelaunch": "npm run build && node scripts/prelaunch-check.js"
+  },
+  "keywords": [
+    "real-estate",
+    "delhi-ncr",
+    "express",
+    "ejs"
+  ],
+  "author": "Kothiwala.com",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

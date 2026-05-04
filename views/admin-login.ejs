@@ -1,0 +1,16 @@
+<%- include('partials/head') %>
+<main class="admin-login-page">
+  <section class="admin-login-card">
+    <img src="/images/kothiwala-logo.jpg" alt="Kothiwala.com&reg; logo">
+    <p class="eyebrow"><%= typeof loginEyebrow !== 'undefined' ? loginEyebrow : 'Secure Login' %></p>
+    <h1><%= typeof loginTitle !== 'undefined' ? loginTitle : 'Sign in to manage Kothiwala.com&reg;' %></h1>
+    <p><%= typeof loginIntro !== 'undefined' ? loginIntro : 'Use your authorised access to manage properties, builders, and enquiries.' %></p>
+    <% if (error) { %><div class="notice error">Invalid password. Try again.</div><% } %>
+    <form action="<%= typeof loginAction !== 'undefined' ? loginAction : '/admin/login' %>" method="post" class="admin-form compact">
+      <label>Password<input name="password" type="password" required placeholder="Enter admin password"></label>
+      <button class="btn btn-gold" type="submit">Login</button>
+    </form>
+    <small>Access is password protected. Share credentials only with approved Kothiwala.com&reg; property partners.</small>
+  </section>
+</main>
+<%- include('partials/footer') %>

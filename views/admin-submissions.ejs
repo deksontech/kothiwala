@@ -1,0 +1,31 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main class="admin-page">
+  <section class="page-hero admin-hero"><p class="eyebrow">Partner Portal</p><h1>Review property submissions</h1><p>Public submissions stay separate from internal inventory until approved by admin.</p></section>
+  <section class="section admin-layout">
+    <%- include('partials/admin-nav') %>
+    <div class="admin-workspace">
+      <div class="admin-toolbar"><h2><%= submissions.length %> submissions</h2><a class="btn btn-light" href="/post-property">Open public form</a></div>
+      <% if (submissions.length) { %>
+        <div class="enquiry-list">
+          <% submissions.forEach(submission => { %>
+            <article class="enquiry-item">
+              <div><strong><%= submission.projectName || 'Untitled project' %></strong><span><%= submission.status %></span></div>
+              <p><%= submission.city %> / <%= submission.locality %> / <%= submission.priceLabel %></p>
+              <p><strong>Partner:</strong> <%= submission.name %>, <%= submission.company %> / <%= submission.phone %> / <%= submission.email %></p>
+              <p><strong>RERA:</strong> <%= submission.reraNumber || 'Not provided' %></p>
+              <p><%= submission.message || 'No message provided.' %></p>
+              <div class="inline-actions">
+                <form action="/admin/submissions/<%= submission.id %>/approve" method="post"><button class="btn btn-gold" type="submit">Approve & Draft Listing</button></form>
+                <form action="/admin/submissions/<%= submission.id %>/archive" method="post"><button class="btn btn-light" type="submit">Archive</button></form>
+              </div>
+            </article>
+          <% }) %>
+        </div>
+      <% } else { %>
+        <div class="empty-state"><h2>No partner submissions yet</h2><p>Public post-property requests will appear here for review.</p></div>
+      <% } %>
+    </div>
+  </section>
+</main>
+<%- include('partials/footer') %>

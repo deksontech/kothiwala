@@ -1,0 +1,268 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main data-current-property="<%= property.slug %>" data-current-property-title="<%= property.title %>" data-current-property-image="<%= property.heroImage %>">
+  <% const galleryImages = Array.from(new Set([property.heroImage, ...(property.gallery || [])])); %>
+  <section class="detail-hero premium-property-hero">
+    <div class="property-gallery-shell">
+      <button class="gallery-main gallery-open" type="button" data-lightbox-src="<%= property.heroImage %>" data-lightbox-alt="<%= property.title %> main property image">
+        <img src="<%= property.heroImage %>" alt="<%= property.title %> main property image">
+        <span>View Gallery</span>
+      </button>
+      <div class="gallery-side">
+        <% const sideImages = galleryImages.length > 1 ? galleryImages.slice(1, 3) : [property.heroImage, property.heroImage]; %>
+        <% sideImages.forEach(image => { %>
+          <button class="gallery-open" type="button" data-lightbox-src="<%= image %>" data-lightbox-alt="<%= property.title %> gallery image">
+            <img src="<%= image %>" alt="<%= property.title %> gallery image" loading="lazy">
+          </button>
+        <% }) %>
+      </div>
+    </div>
+    <div class="property-hero-card">
+      <nav class="breadcrumb"><a href="/">Home</a> / <a href="/properties/<%= property.citySlug %>"><%= property.city %></a> / <span><%= property.title %></span></nav>
+      <div class="project-trust-row">
+        <% if (property.verified) { %><span>Verified property</span><% } %>
+        <% if (property.authorisedChannelPartner) { %><span>Authorised Channel Partner</span><% } %>
+        <span><%= property.status %></span>
+        <span><%= property.propertyType %></span>
+      </div>
+      <div class="property-title-row">
+        <div>
+          <p class="eyebrow"><%= property.locality %>, <%= property.city %></p>
+          <h1><%= property.title %></h1>
+          <p class="lead"><%= property.address %></p>
+        </div>
+        <div class="hero-price-card"><span>Starting Price</span><strong><%= priceRange(property) %></strong></div>
+      </div>
+      <div class="hero-action-row">
+        <button class="btn btn-gold" type="button" data-modal-open="best-price-modal">Get Best Price</button>
+        <button class="btn btn-light" type="button" data-modal-open="availability-modal">Check Availability</button>
+        <button class="btn btn-gold" type="button" data-modal-open="site-visit-modal">Schedule Site Visit</button>
+        <button class="btn btn-light" type="button" data-modal-open="brochure-modal">Download Brochure</button>
+        <button class="btn btn-light" type="button" data-modal-open="payment-plan-modal">Request Payment Plan</button>
+      </div>
+    </div>
+  </section>
+  <nav class="detail-anchor-nav">
+    <a href="#overview">Overview</a>
+    <a href="#price-list">Price</a>
+    <a href="#floor-plans">Floor Plans</a>
+    <a href="#amenities">Amenities</a>
+    <a href="#location">Location</a>
+    <a href="#enquire">Enquire</a>
+  </nav>
+  <section class="detail-layout premium-detail-layout">
+    <article>
+      <div class="stat-row detail-stat-row">
+        <div><span>Price</span><strong><%= priceRange(property) %></strong></div>
+        <div><span>Builder</span><strong><%= property.builder %></strong></div>
+        <div><span>Configuration</span><strong><%= property.configurations.join(', ') %></strong></div>
+        <div><span>RERA</span><strong><%= property.reraNumber %></strong></div>
+      </div>
+      <section class="detail-section insight-panel">
+        <h2>Verified project intelligence</h2>
+        <div class="stat-row">
+          <div><span>Verification</span><strong><%= property.verificationStatus %></strong></div>
+          <div><span>Verified by</span><strong><%= property.verifiedBy %></strong></div>
+          <div><span>Price updated</span><strong><%= property.priceUpdatedAt %></strong></div>
+          <div><span>Inventory checked</span><strong><%= property.availabilityUpdatedAt %></strong></div>
+          <div><span>RERA checked</span><strong><%= property.reraCheckedAt %></strong></div>
+          <div><span>Documents</span><strong>Available on request</strong></div>
+        </div>
+        <p><%= property.verificationNotes %></p>
+      </section>
+      <section id="overview" class="detail-section"><h2>Overview</h2><p><%= property.overview %></p><% if (property.projectSummary) { %><p><%= property.projectSummary %></p><% } %></section>
+      <section class="detail-section editorial-buy-box"><h2>Why buy this project?</h2><div class="benefit-grid"><div class="benefit"><strong>Curated address fit</strong><p>Kothiwala highlights projects where location, format, price band, and lifestyle intent align for a clearer shortlist.</p></div><div class="benefit"><strong>Documentation-led guidance</strong><p>RERA, floor plans, payment terms, and availability are treated as decision points, not afterthoughts.</p></div><div class="benefit"><strong>Site visit ready</strong><p>Our team can help coordinate visits, pricing conversations, and project comparisons before you commit time.</p></div><div class="benefit"><strong>Human advisory</strong><p>You can speak with an advisor instead of navigating a high-pressure, endless-listing experience.</p></div></div></section>
+      <section class="detail-section advisor-note"><p class="eyebrow">Kothiwala advisor note</p><h2>Compare documentation before comparing only price.</h2><p>For this project, ask the advisor for the latest inventory sheet, price update, payment milestones, RERA reference, and a site-visit slot. Premium buying decisions become easier when the paper trail is reviewed before negotiation.</p></section>
+      <% if (property.projectPhases && property.projectPhases.length) { %>
+        <section class="detail-section"><h2>Project phases</h2><div class="benefit-grid"><% property.projectPhases.forEach(item => { %><div class="benefit"><strong><%= item %></strong></div><% }) %></div></section>
+      <% } %>
+      <section class="detail-section"><h2>Key highlights</h2><div class="benefit-grid"><% property.highlights.forEach(item => { %><div class="benefit"><strong><%= item %></strong></div><% }) %></div></section>
+      <section id="price-list" class="detail-section">
+        <h2>Price list</h2>
+        <div class="tab-nav" role="tablist">
+          <button class="active" type="button" data-tab-target="price-tab">Price</button>
+          <button type="button" data-tab-target="payment-tab">Payment Plan</button>
+        </div>
+        <div id="price-tab" class="tab-panel active" data-tab-panel>
+        <% if (property.priceList && property.priceList.length) { %>
+          <div class="table-scroll">
+            <table class="rich-table">
+              <thead><tr><th>Tower</th><th>Type</th><th>Super Area</th><th>RERA Carpet</th><th>Balcony</th><th>Park Facing</th><th>Aravali Facing</th><th>Accommodation</th></tr></thead>
+              <tbody><% property.priceList.forEach(row => { %><tr><td><%= row.tower %></td><td><%= row.type %></td><td><%= row.unitSuperArea %></td><td><%= row.reraCarpetArea %></td><td><%= row.balconyArea %></td><td><%= row.parkFacingPrice %></td><td><%= row.aravaliFacingPrice %></td><td><%= row.accommodation %></td></tr><% }) %></tbody>
+            </table>
+          </div>
+        <% } else { %>
+          <table><thead><tr><th>Configuration</th><th>Area</th><th>Indicative price</th></tr></thead><tbody><% property.configurations.forEach(plan => { %><tr><td><%= plan %></td><td><%= property.areaRange %></td><td><%= priceRange(property) %></td></tr><% }) %></tbody></table>
+        <% } %>
+        </div>
+        <div id="payment-tab" class="tab-panel" data-tab-panel>
+        <% if (property.paymentPlans && property.paymentPlans.length) { %>
+          <div class="payment-plan-grid">
+            <% property.paymentPlans.forEach(plan => { %>
+              <div class="payment-plan-card">
+                <h3><%= plan.name %></h3>
+                <div class="table-scroll">
+                  <table class="rich-table"><thead><tr><th>Milestone</th><th>Demand</th></tr></thead><tbody><% plan.rows.forEach(row => { %><tr><td><%= row[0] %></td><td><%= row[1] %></td></tr><% }) %></tbody></table>
+                </div>
+              </div>
+            <% }) %>
+          </div>
+        <% } else { %>
+          <div class="benefit-grid"><% property.paymentPlan.forEach(step => { %><div class="benefit"><strong><%= step %></strong></div><% }) %></div>
+        <% } %>
+        </div>
+      </section>
+      <% if (property.extraCharges && property.extraCharges.length) { %>
+        <section class="detail-section"><h2>Extra charges</h2><ul class="check-list"><% property.extraCharges.forEach(item => { %><li><%= item %></li><% }) %></ul></section>
+      <% } %>
+      <section id="floor-plans" class="detail-section">
+        <h2>Floor plans</h2>
+        <div class="tab-nav floor-tab-nav" role="tablist">
+          <% property.floorPlans.slice(0, 6).forEach((plan, index) => { %><button class="<%= index === 0 ? 'active' : '' %>" type="button" data-tab-target="floor-tab-<%= index %>"><%= plan.split(' - ')[0] %></button><% }) %>
+        </div>
+        <% property.floorPlans.slice(0, 6).forEach((plan, index) => { %><div id="floor-tab-<%= index %>" class="tab-panel <%= index === 0 ? 'active' : '' %>" data-tab-panel><div class="plan-card"><strong><%= plan %></strong><p>Layout details and dimensions are shared during advisory and documentation review.</p></div></div><% }) %>
+        <% if (property.floorPlanImages && property.floorPlanImages.length) { %>
+          <div class="document-grid">
+            <% property.floorPlanImages.forEach(plan => { %>
+              <button class="document-card" type="button" data-lightbox-src="<%= plan.image %>" data-lightbox-alt="<%= plan.title %>">
+                <img src="<%= plan.image %>" alt="<%= plan.title %>" loading="lazy">
+                <span><%= plan.title %></span>
+              </button>
+            <% }) %>
+          </div>
+        <% } %>
+      </section>
+      <section id="amenities" class="detail-section"><h2>Amenities</h2><div class="amenity-grid"><% property.amenities.forEach(item => { %><span><%= item %></span><% }) %></div></section>
+      <section class="detail-section"><h2>Gallery</h2><div class="image-grid"><% galleryImages.forEach(image => { %><button class="gallery-open" type="button" data-lightbox-src="<%= image %>" data-lightbox-alt="<%= property.title %> visual"><img src="<%= image %>" alt="<%= property.title %> visual" loading="lazy"></button><% }) %></div></section>
+      <section id="location" class="detail-section location-panel"><h2>Location advantages</h2><ul class="check-list"><% property.locationAdvantages.forEach(item => { %><li><%= item %></li><% }) %></ul><div class="map-placeholder">Location advisory map for <%= property.locality %>, <%= property.city %></div></section>
+      <section class="detail-section"><h2>Nearby landmarks</h2><div class="chips big"><% property.nearbyLandmarks.forEach(item => { %><span><%= item %></span><% }) %></div></section>
+      <% if (property.mapAssets) { %>
+        <section class="detail-section">
+          <h2>Maps and plans</h2>
+          <div class="document-grid">
+            <% Object.keys(property.mapAssets).forEach(key => { const asset = property.mapAssets[key]; const isImageAsset = asset && typeof asset === 'object' && asset.image; %>
+              <% if (isImageAsset) { %>
+                <button class="document-card wide" type="button" data-lightbox-src="<%= asset.image %>" data-lightbox-alt="<%= asset.title || key.replace(/([A-Z])/g, ' $1') %>">
+                  <img src="<%= asset.image %>" alt="<%= asset.title || key.replace(/([A-Z])/g, ' $1') %>" loading="lazy">
+                  <span><%= asset.title || key.replace(/([A-Z])/g, ' $1') %></span>
+                </button>
+              <% } else { %>
+                <div class="plan-card"><strong><%= key.replace(/([A-Z])/g, ' $1') %></strong><p><%= asset %></p></div>
+              <% } %>
+            <% }) %>
+          </div>
+        </section>
+      <% } %>
+      <section class="detail-section"><h2>About builder</h2><p><a href="/builder/<%= property.builderSlug %>"><%= property.builder %></a> project information is presented on Kothiwala.com for buyer discovery, comparison, and enquiry support.<% if (property.authorisedChannelPartner) { %> Kothiwala is the authorised channel partner for this listing.<% } %></p></section>
+      <% if (property.notes && property.notes.length) { %>
+        <section class="detail-section verification-disclaimer"><h2>Verification notes</h2><ul class="check-list"><% property.notes.forEach(item => { %><li><%= item %></li><% }) %></ul></section>
+      <% } %>
+      <section class="detail-section faq"><h2>FAQs</h2><details open><summary>How do I confirm current availability?</summary><p>Share your preferred configuration through the enquiry form or WhatsApp. The Kothiwala team will confirm current availability and next steps.</p></details><details><summary>Can I schedule a site visit?</summary><p>Yes. Use the enquiry form to request a site visit and the team will coordinate a suitable slot.</p></details></section>
+      <section class="detail-section"><h2>Similar properties</h2><div class="property-grid three"><% similar.forEach(property => { %><%- include('partials/property-card', { property }) %><% }) %></div></section>
+    </article>
+    <aside id="enquire" class="sticky-enquiry premium-enquiry-panel">
+      <div class="enquiry-summary">
+        <p class="eyebrow"><%= property.authorisedChannelPartner ? 'Authorised Partner Enquiry' : 'Project Enquiry' %></p>
+        <h2><%= property.title %></h2>
+        <p><%= property.locality %>, <%= property.city %></p>
+        <strong><%= priceRange(property) %></strong>
+      </div>
+      <div class="enquiry-quick-actions">
+        <button type="button" data-modal-open="best-price-modal">Get Best Price</button>
+        <button type="button" data-modal-open="availability-modal">Check Availability</button>
+        <button type="button" data-modal-open="brochure-modal">Download Brochure</button>
+        <button type="button" data-modal-open="payment-plan-modal">Request Payment Plan</button>
+        <a href="tel:+919999624567">Call +91 99996 24567</a>
+        <a href="https://wa.me/919999624567">WhatsApp Now</a>
+      </div>
+      <p>Get pricing, floor plans, availability, and site-visit assistance.</p>
+      <%- include('partials/enquiry-form', { source: 'property-detail', interestedIn: property.title }) %>
+    </aside>
+  </section>
+  <div class="lightbox" data-lightbox hidden>
+    <button type="button" aria-label="Close gallery" data-lightbox-close>&times;</button>
+    <img src="" alt="" data-lightbox-image>
+  </div>
+  <div class="lead-modal" id="brochure-modal" hidden>
+    <div class="lead-modal-card">
+      <button type="button" data-modal-close>&times;</button>
+      <p class="eyebrow">Brochure Request</p>
+      <h2>Download project brochure</h2>
+      <form class="enquiry-form compact" action="/enquire" method="post">
+        <input type="hidden" name="source" value="brochure-download">
+        <input type="hidden" name="leadIntent" value="Download Brochure">
+        <input type="hidden" name="interestedIn" value="<%= property.title %>">
+        <label>Name<input name="name" required></label>
+        <label>Phone<input name="phone" required></label>
+        <label>Email<input name="email" type="email"></label>
+        <label>Interested Configuration<select name="configuration"><% property.configurations.forEach(config => { %><option><%= config %></option><% }) %></select></label>
+        <button class="btn btn-gold" type="submit">Send Brochure Request</button>
+      </form>
+    </div>
+  </div>
+  <div class="lead-modal" id="site-visit-modal" hidden>
+    <div class="lead-modal-card">
+      <button type="button" data-modal-close>&times;</button>
+      <p class="eyebrow">Site Visit</p>
+      <h2>Schedule a private site visit</h2>
+      <form class="enquiry-form compact" action="/enquire" method="post">
+        <input type="hidden" name="source" value="site-visit-button">
+        <input type="hidden" name="leadIntent" value="Schedule Site Visit">
+        <input type="hidden" name="interestedIn" value="<%= property.title %>">
+        <label>Name<input name="name" required></label>
+        <label>Phone<input name="phone" required></label>
+        <label>Preferred Date<input name="preferredDate" type="date"></label>
+        <label>Preferred Time<input name="preferredTime" type="time"></label>
+        <label>Pickup Required<select name="pickupRequired"><option>No</option><option>Yes</option></select></label>
+        <button class="btn btn-gold" type="submit">Request Site Visit</button>
+      </form>
+    </div>
+  </div>
+  <div class="lead-modal" id="best-price-modal" hidden>
+    <div class="lead-modal-card">
+      <button type="button" data-modal-close>&times;</button>
+      <p class="eyebrow">Best Price</p>
+      <h2>Check availability and best price</h2>
+      <%- include('partials/enquiry-form', { source: 'get-best-price', interestedIn: property.title }) %>
+    </div>
+  </div>
+  <div class="lead-modal" id="availability-modal" hidden>
+    <div class="lead-modal-card">
+      <button type="button" data-modal-close>&times;</button>
+      <p class="eyebrow">Availability Check</p>
+      <h2>Check current inventory</h2>
+      <form class="enquiry-form compact" action="/enquire" method="post">
+        <input type="hidden" name="source" value="check-availability">
+        <input type="hidden" name="leadIntent" value="Check Availability">
+        <input type="hidden" name="interestedIn" value="<%= property.title %>">
+        <label>Name<input name="name" required></label>
+        <label>Phone<input name="phone" required></label>
+        <label>Configuration<select name="configuration"><% property.configurations.forEach(config => { %><option><%= config %></option><% }) %></select></label>
+        <button class="btn btn-gold" type="submit">Check Availability</button>
+      </form>
+    </div>
+  </div>
+  <div class="lead-modal" id="payment-plan-modal" hidden>
+    <div class="lead-modal-card">
+      <button type="button" data-modal-close>&times;</button>
+      <p class="eyebrow">Payment Plan</p>
+      <h2>Request payment plan</h2>
+      <form class="enquiry-form compact" action="/enquire" method="post">
+        <input type="hidden" name="source" value="request-payment-plan">
+        <input type="hidden" name="leadIntent" value="Request Payment Plan">
+        <input type="hidden" name="interestedIn" value="<%= property.title %>">
+        <label>Name<input name="name" required></label>
+        <label>Phone<input name="phone" required></label>
+        <label>Email<input name="email" type="email"></label>
+        <label>Interested Configuration<select name="configuration"><% property.configurations.forEach(config => { %><option><%= config %></option><% }) %></select></label>
+        <button class="btn btn-gold" type="submit">Request Payment Plan</button>
+      </form>
+    </div>
+  </div>
+  <div class="property-mobile-cta">
+    <a href="tel:+919999624567">Call</a>
+    <a href="https://wa.me/919999624567">WhatsApp</a>
+    <button type="button" data-modal-open="best-price-modal">Get Best Price</button>
+  </div>
+</main>
+<%- include('partials/footer') %>

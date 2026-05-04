@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= meta.title %></title>
+  <meta name="description" content="<%= meta.description %>">
+  <% if (meta.noIndex) { %><meta name="robots" content="noindex,nofollow"><% } %>
+  <meta property="og:title" content="<%= meta.title %>">
+  <meta property="og:description" content="<%= meta.description %>">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="<%= meta.image %>">
+  <meta property="og:url" content="<%= baseUrl %><%= currentPath %>">
+  <link rel="canonical" href="<%= baseUrl %><%= currentPath %>">
+  <link rel="preload" as="image" href="/images/kothiwala-logo.jpg">
+  <% if (typeof heroSlides !== 'undefined' && heroSlides.length) { %>
+    <% heroSlides.slice(0, 2).forEach(slide => { %><link rel="preload" as="image" href="<%= slide.image %>"><% }) %>
+  <% } %>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "Kothiwala.com",
+    "url": "https://kothiwala.com",
+    "telephone": "+91 99996 24567",
+    "areaServed": "Delhi NCR"
+  }
+  </script>
+  <% if (typeof gaMeasurementId !== 'undefined' && gaMeasurementId) { %>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=<%= gaMeasurementId %>"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', '<%= gaMeasurementId %>');
+    </script>
+  <% } %>
+  <% if (typeof property !== 'undefined' && property) { %>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "<%= property.title %>",
+      "brand": "<%= property.builder %>",
+      "image": "<%= property.heroImage %>",
+      "description": "<%= property.metaDescription || property.descriptionShort || property.overview %>",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "price": "<%= property.priceMin || 0 %>",
+        "url": "https://kothiwala.com/property/<%= property.slug %>"
+      }
+    }
+    </script>
+  <% } %>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="<%= typeof cssFile !== 'undefined' ? cssFile : '/css/styles.css' %>">
+</head>
+<body>

@@ -1,0 +1,69 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main>
+  <section class="page-hero admin-hero">
+    <p class="eyebrow">Inventory Admin</p>
+    <h1>Upload and manage legitimate property inventory</h1>
+    <p>Add your own verified Delhi NCR listings, paste approved JSON feeds, and use the schema below to prepare data for a future full admin panel.</p>
+    <% if (typeof query !== 'undefined' && query.saved) { %><div class="notice">Inventory update saved.</div><% } %>
+    <% if (currentPath === '/admin') { %><a class="btn btn-gold" href="/admin/properties/new">Add Property</a><% } %>
+  </section>
+
+  <section class="section admin-grid">
+    <div class="admin-card">
+      <h2>Inventory snapshot</h2>
+      <div class="stat-row">
+        <div><span>Total listings</span><strong><%= properties.length %></strong></div>
+        <div><span>Builders</span><strong><%= builders.length %></strong></div>
+        <div><span>Schema fields</span><strong><%= inventorySchema.requiredFields.length + inventorySchema.recommendedFields.length %></strong></div>
+        <div><span>Status</span><strong>Admin-ready</strong></div>
+      </div>
+    </div>
+    <div class="admin-card">
+      <h2>Import-ready fields</h2>
+      <p>Use these fields for CSV, Excel, CRM, or approved API imports. Required fields keep public property pages complete.</p>
+      <div class="schema-tags">
+        <% inventorySchema.requiredFields.forEach(field => { %><span><%= field %></span><% }) %>
+      </div>
+    </div>
+  </section>
+
+  <section class="section admin-grid">
+    <form id="add-property" class="admin-form" action="/admin/properties" method="post">
+      <h2>Add a property</h2>
+      <label>Title<input name="title" required placeholder="Verified project name"></label>
+      <label>Builder<input name="builder" required placeholder="Builder or owner name"></label>
+      <label>City<input name="city" required placeholder="Gurgaon"></label>
+      <label>Locality<input name="locality" required placeholder="Sector 65"></label>
+      <label>Address<input name="address" placeholder="Full address"></label>
+      <label>Property Type<select name="propertyType"><option>Apartment</option><option>Villa</option><option>Builder Floor</option><option>Penthouse</option><option>Commercial Office</option><option>Retail Shop</option></select></label>
+      <label>Status<select name="status"><option>New Launch</option><option>Under Construction</option><option>Ready to Move</option><option>Possession Soon</option></select></label>
+      <label>Price Min<input name="priceMin" type="number" required placeholder="15000000"></label>
+      <label>Price Max<input name="priceMax" type="number" required placeholder="32000000"></label>
+      <label>Configurations<input name="configurations" placeholder="3 BHK, 4 BHK"></label>
+      <label>Area Range<input name="areaRange" placeholder="1,650 - 2,950 sq.ft."></label>
+      <label>Possession Date<input name="possessionDate" placeholder="Dec 2029"></label>
+      <label>RERA Number<input name="reraNumber" placeholder="Verified RERA number"></label>
+      <label>Hero Image URL<input name="heroImage" placeholder="Licensed image URL"></label>
+      <label>Short Description<input name="descriptionShort" placeholder="Short card copy"></label>
+      <label>Overview<textarea name="overview" rows="4" placeholder="Original verified overview"></textarea></label>
+      <label>Highlights<textarea name="highlights" rows="4" placeholder="One highlight per line"></textarea></label>
+      <label>Amenities<input name="amenities" placeholder="Clubhouse, Pool, Gym"></label>
+      <label>Floor Plans<textarea name="floorPlans" rows="3" placeholder="One floor plan per line"></textarea></label>
+      <label>Gallery URLs<textarea name="gallery" rows="3" placeholder="One image URL per line"></textarea></label>
+      <label>Location Advantages<textarea name="locationAdvantages" rows="3" placeholder="One advantage per line"></textarea></label>
+      <label>Nearby Landmarks<textarea name="nearbyLandmarks" rows="3" placeholder="One landmark per line"></textarea></label>
+      <label class="check-field"><input name="featured" type="checkbox"> Featured listing</label>
+      <label class="check-field"><input name="luxury" type="checkbox"> Luxury listing</label>
+      <button class="btn btn-gold" type="submit">Save Property</button>
+    </form>
+
+    <form class="admin-form" action="/admin/import-json" method="post">
+      <h2>Import approved JSON</h2>
+      <p>Paste only data you own, have licensed, or have permission to publish.</p>
+      <textarea name="inventoryJson" rows="22"><%= JSON.stringify(inventorySchema.sampleImport, null, 2) %></textarea>
+      <button class="btn btn-blue" type="submit">Import JSON</button>
+    </form>
+  </section>
+</main>
+<%- include('partials/footer') %>

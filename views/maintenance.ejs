@@ -1,0 +1,28 @@
+<%- include('partials/head') %>
+<main class="maintenance-page">
+  <section class="maintenance-shell">
+    <div class="maintenance-brand">
+      <img src="/images/kothiwala-logo.jpg" alt="Kothiwala.com&reg; logo">
+      <span>Private Launch Preview</span>
+    </div>
+
+    <div class="maintenance-card">
+      <p class="eyebrow">Under Maintenance</p>
+      <h1>Kothiwala.com&reg; is being prepared for launch.</h1>
+      <p>
+        We are refining verified inventory, advisory pages, and property detail experiences before opening the platform publicly.
+      </p>
+      <div class="maintenance-actions">
+        <a class="btn btn-gold" href="/admin/login?next=<%= encodeURIComponent(typeof attemptedPath !== 'undefined' ? attemptedPath : '/') %>">Admin Preview Login</a>
+        <a class="btn btn-light" href="tel:+919999624567">Call +91 99996 24567</a>
+      </div>
+    </div>
+
+    <div class="maintenance-note">
+      <strong>Admin access only</strong>
+      <span>Logged-in admins can preview the full website while maintenance mode is active.</span>
+    </div>
+  </section>
+</main>
+</body>
+</html>

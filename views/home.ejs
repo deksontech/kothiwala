@@ -1,0 +1,335 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+
+<main>
+  <section class="kw-hero hero-slider" data-hero-slider>
+    <div class="hero-slide-track">
+      <% heroSlides.forEach((slide, index) => { %>
+        <a class="hero-slide <%= index === 0 ? 'is-active' : '' %>" href="/property/<%= slide.slug %>" data-hero-slide aria-label="View <%= slide.title %> property details">
+          <img src="<%= slide.image %>" alt="<%= slide.title %> hero visual">
+        </a>
+      <% }) %>
+    </div>
+    <button class="hero-arrow hero-arrow-left" type="button" aria-label="Previous featured project" data-hero-prev>&lsaquo;</button>
+    <button class="hero-arrow hero-arrow-right" type="button" aria-label="Next featured project" data-hero-next>&rsaquo;</button>
+    <div class="hero-dots" aria-label="Featured project slides">
+      <% heroSlides.forEach((slide, index) => { %>
+        <button class="<%= index === 0 ? 'is-active' : '' %>" type="button" aria-label="Show <%= slide.title %>" data-hero-dot="<%= index %>"></button>
+      <% }) %>
+    </div>
+    <div class="hero-search-console">
+      <div class="hero-search-tabs" role="tablist" aria-label="Property search categories">
+        <a class="active" href="/properties">Buy</a>
+        <a href="/properties?status=ready-to-move">Ready Homes</a>
+        <a href="/new-launches">New Launch</a>
+        <a href="/commercial-properties">Commercial</a>
+        <a href="/properties?type=villa">Villas</a>
+        <a href="/luxury-homes">Luxury</a>
+      </div>
+      <form class="hero-main-search" action="/properties" method="get">
+        <input name="q" type="search" placeholder="Search city, locality, builder, or project" data-autocomplete>
+        <button class="btn btn-gold" type="submit">Search</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="hero-trending-wrap">
+    <div class="hero-trending">
+      <span>Trending</span>
+      <a href="/properties/gurgaon?q=Sohna Road">Sohna Road</a>
+      <a href="/properties/gurgaon?q=Golf Course">Golf Course Road</a>
+      <a href="/properties/gurgaon?q=Dwarka Expressway">Dwarka Expressway</a>
+      <a href="/properties/gurgaon?q=New Gurgaon">New Gurgaon</a>
+      <a href="/properties/noida?q=Sector 150">Noida Sector 150</a>
+      <a href="/properties/delhi?q=Dwarka">Delhi Dwarka</a>
+    </div>
+    <% if (featured.length) { %>
+      <a class="hero-promo-banner" href="/property/<%= featured[0].slug %>">
+        <img src="<%= featured[0].heroImage %>" alt="<%= featured[0].title %> promotional visual">
+        <div>
+          <p class="eyebrow">Spotlight project</p>
+          <h2><%= featured[0].title %></h2>
+          <p><%= featured[0].configurations.join(' and ') %> premium residences in <%= featured[0].locality %>, <%= featured[0].city %></p>
+        </div>
+        <strong><%= priceRange(featured[0]) %></strong>
+      </a>
+    <% } %>
+  </section>
+
+  <section class="section guided-finder-section">
+    <div class="guided-finder-copy">
+      <p class="eyebrow">Find My Property</p>
+      <h2>A calmer shortlist in four steps.</h2>
+      <p>Tell Kothiwala.com what you are trying to buy, and we will route you toward projects that fit your budget, timeline, and preferred corridor.</p>
+    </div>
+    <form class="guided-finder-card" action="/properties" method="get">
+      <label>Buying Purpose
+        <select name="purpose">
+          <option value="">Choose purpose</option>
+          <option value="self-use">Self use</option>
+          <option value="investment">Investment</option>
+        </select>
+      </label>
+      <label>Preferred City
+        <select name="city">
+          <option value="">Any Delhi NCR city</option>
+          <% cities.forEach(city => { %><option value="<%= city.slug %>"><%= city.name %></option><% }) %>
+        </select>
+      </label>
+      <label>Budget Band
+        <select name="budget">
+          <option value="">Any budget</option>
+          <option value="under-80l">Under 80 Lakhs</option>
+          <option value="80l-1-5cr">80 Lakhs - 1.5 Cr</option>
+          <option value="1-5cr-3cr">1.5 Cr - 3 Cr</option>
+          <option value="3cr-plus">3 Cr+</option>
+        </select>
+      </label>
+      <label>Possession Timeline
+        <select name="status">
+          <option value="">Any timeline</option>
+          <option value="ready-to-move">Ready now</option>
+          <option value="possession-soon">Possession soon</option>
+          <option value="under-construction">Under construction</option>
+          <option value="new-launch">New launch</option>
+        </select>
+      </label>
+      <button class="btn btn-gold" type="submit">Build My Shortlist</button>
+    </form>
+  </section>
+
+  <section class="portal-strip">
+    <a href="/properties?tag=featured"><strong>Featured Projects</strong><span>Curated NCR inventory</span></a>
+    <a href="/properties?budget=under-80l"><strong>Budget Homes</strong><span>Under 80 Lakhs</span></a>
+    <a href="/commercial-properties"><strong>Commercial</strong><span>Offices and retail</span></a>
+    <a href="/post-property"><strong>Post Property</strong><span>Login to add listing</span></a>
+  </section>
+
+  <% if (recommendedProjects.length) { %>
+    <section class="section recommended-image-grid-section">
+      <div class="recommended-heading">
+        <h2><span>Kothiwala.com</span> Recommended</h2>
+        <p>Discover premium properties handpicked for luxury living, stronger documentation, and focused investment potential.</p>
+      </div>
+      <div class="recommended-image-grid">
+        <% recommendedProjects.slice(0, 4).forEach(property => { %>
+          <article class="recommended-image-card">
+            <img src="<%= property.heroImage %>" alt="<%= property.title %> recommended property">
+            <div class="recommended-card-tools">
+              <span><%= property.verified ? 'Verified' : 'RERA' %></span>
+              <button class="wish" type="button" aria-label="Save <%= property.title %>">&hearts;</button>
+              <a href="https://wa.me/919999624567" aria-label="WhatsApp about <%= property.title %>">WA</a>
+            </div>
+            <a class="recommended-card-copy" href="/property/<%= property.slug %>">
+              <h3><%= property.title %></h3>
+              <p><%= property.locality %>, <%= property.city %></p>
+            </a>
+          </article>
+        <% }) %>
+      </div>
+    </section>
+  <% } %>
+
+  <%- include('partials/portal-project-row', {
+    title: 'Trending Projects in Gurugram, Delhi and Noida',
+    link: '/properties?verified=on',
+    items: trendingProjects,
+    withAd: true,
+    adImage: '/images/downtown-66.webp'
+  }) %>
+
+  <%- include('partials/portal-project-row', {
+    title: 'New Launch Projects in Gurgaon',
+    link: '/properties/gurgaon?status=new-launch',
+    items: gurgaonLaunches,
+    withAd: true,
+    adImage: '/images/downtown-66.webp'
+  }) %>
+
+  <%- include('partials/home-property-grid', {
+    title: 'Branded Residences',
+    link: '/luxury-homes',
+    items: brandedResidences
+  }) %>
+
+  <%- include('partials/home-property-grid', {
+    title: 'Top Luxury Apartments For You',
+    link: '/luxury-homes?sort=luxury',
+    items: topLuxuryApartments
+  }) %>
+
+  <%- include('partials/home-property-grid', {
+    title: 'Best Budget Projects in Gurgaon',
+    link: '/properties/gurgaon?budget=80l-1-5cr',
+    items: budgetGurgaonProjects
+  }) %>
+
+  <%- include('partials/home-property-grid', {
+    title: 'SCO Projects in Gurgaon',
+    link: '/commercial-properties',
+    items: scoGurgaonProjects
+  }) %>
+
+  <section class="section dream-properties-section">
+    <div class="dream-heading">
+      <h2><span>Dream</span> Properties In The Heart of <span>Gurugram</span></h2>
+    </div>
+    <div class="dream-category-grid">
+      <% dreamCategories.forEach((category, index) => { %>
+        <a class="dream-category-card <%= index < 3 ? 'wide' : '' %>" href="<%= category.href %>" style="background-image: linear-gradient(180deg, rgba(0,0,0,.05), rgba(0,0,0,.7)), url('<%= category.image %>')">
+          <span><%= category.badge %></span>
+          <strong><%= category.label %></strong>
+        </a>
+      <% }) %>
+    </div>
+  </section>
+
+  <section class="section kothiwala-advisory-band">
+    <div>
+      <p class="eyebrow">Kothiwala.com Advisory</p>
+      <h2>Premium buying is not about seeing every project. It is about knowing which ones deserve a visit.</h2>
+      <p>Our advisory flow helps you compare corridor quality, builder documentation, payment terms, possession risk, and current inventory before spending weekends at sales galleries.</p>
+      <a class="btn btn-gold" href="/advisory">Read Advisory Guides</a>
+    </div>
+    <div class="advisory-corridor-list">
+      <a href="/corridors/golf-course-extension-road">Golf Course Extension Road</a>
+      <a href="/corridors/dwarka-expressway">Dwarka Expressway</a>
+      <a href="/corridors/sohna-road">Sohna Road</a>
+      <a href="/corridors/noida-expressway">Noida Expressway</a>
+      <a href="/corridors/sector-150-noida">Sector 150 Noida</a>
+      <a href="/corridors/new-gurgaon">New Gurgaon</a>
+    </div>
+  </section>
+
+  <section class="section trust-proof-band">
+    <div><span><%= proofStats.since %></span><p>Brand legacy carried forward</p></div>
+    <div><span><%= proofStats.verified %></span><p>Verified listings</p></div>
+    <div><span><%= proofStats.partner %></span><p>Authorised partner projects</p></div>
+    <div><span><%= proofStats.cities %></span><p>Delhi NCR cities covered</p></div>
+  </section>
+
+  <% if (partnerInventory.length) { %>
+    <section class="section partner-collection">
+      <div class="section-head">
+        <p class="eyebrow">Authorised Channel Partner Inventory</p>
+        <h2>Projects where Kothiwala.com can directly assist with availability, pricing, and site visits.</h2>
+        <a href="/properties?partner=on">View partner inventory</a>
+      </div>
+      <div class="listing-project-grid three-col">
+        <% partnerInventory.forEach(property => { %>
+          <%- include('partials/listing-project-card', { property }) %>
+        <% }) %>
+      </div>
+    </section>
+  <% } %>
+
+  <section class="section premium-city-section">
+    <div class="section-head centered">
+      <p class="eyebrow">City-wise Advisory</p>
+      <h2>Choose the corridor before choosing the project.</h2>
+      <p>Each NCR city behaves differently. Kothiwala.com helps you compare lifestyle, commute, possession, and long-term value.</p>
+    </div>
+    <div class="city-grid premium-city-grid">
+      <% cities.forEach(city => { %>
+        <a class="city-card premium-city-card" href="/properties/<%= city.slug %>" style="background-image: linear-gradient(180deg, rgba(6,43,76,.08), rgba(6,43,76,.88)), url('<%= city.image %>')">
+          <span><%= city.name %></span>
+          <p><%= city.intro %></p>
+        </a>
+      <% }) %>
+    </div>
+  </section>
+
+  <% if (luxuryHomes.length) { %>
+    <section class="section luxury-band">
+      <div>
+        <p class="eyebrow">Luxury Collection</p>
+        <h2>Quietly premium homes for buyers who value space, privacy, and presence.</h2>
+        <p>Explore villas, penthouses, and low-density residences across Delhi NCR's most composed addresses.</p>
+        <a class="btn btn-gold" href="/luxury-homes">Explore Luxury Homes</a>
+      </div>
+      <div class="luxury-mini-grid">
+        <% luxuryHomes.slice(0, 3).forEach(property => { %>
+          <%- include('partials/portal-project-card', { property }) %>
+        <% }) %>
+      </div>
+    </section>
+  <% } %>
+
+  <section class="section premium-budget-section">
+    <div class="section-head centered">
+      <p class="eyebrow">Budget Discovery</p>
+      <h2>Start with a comfortable investment range</h2>
+    </div>
+    <div class="budget-grid">
+      <a href="/properties?budget=under-80l"><span>Starter</span><strong>Under 80 Lakhs</strong><small>Practical NCR homes</small></a>
+      <a href="/properties?budget=80l-1-5cr"><span>Family</span><strong>80 Lakhs - 1.5 Cr</strong><small>Balanced city options</small></a>
+      <a href="/properties?budget=1-5cr-3cr"><span>Premium</span><strong>1.5 Cr - 3 Cr</strong><small>Better locations</small></a>
+      <a href="/properties?budget=3cr-plus"><span>Luxury</span><strong>3 Cr+</strong><small>Signature residences</small></a>
+    </div>
+  </section>
+
+  <section class="section why premium-why">
+    <div class="section-head centered">
+      <p class="eyebrow">Why Buyers Trust Kothiwala.com</p>
+      <h2>Human advisory for high-value property decisions.</h2>
+    </div>
+    <div class="benefit-grid">
+      <% ['Verified by Kothiwala.com', 'Authorised channel partner clarity', 'RERA and documentation guidance', 'Price and inventory checks', 'Site visit assistance', 'Builder documentation on request'].forEach(item => { %>
+        <div class="benefit">
+          <strong><%= item %></strong>
+          <p>Concise information, transparent comparison points, and a calmer way to shortlist Delhi NCR properties.</p>
+        </div>
+      <% }) %>
+    </div>
+  </section>
+
+  <section class="section services-solutions-section">
+    <div class="services-heading">
+      <p class="eyebrow">Our Services</p>
+      <h2><span>Comprehensive</span> Real Estate Solutions</h2>
+      <p>From consultation to construction, Kothiwala.com brings advisory, documentation, finance, interiors, and build support into one calm property journey.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service-card"><strong>Real Estate Consulting</strong><p>Shortlist homes and investment options with location, budget, and builder-fit guidance.</p><a href="/contact">Get Started</a></article>
+      <article class="service-card"><strong>Legal Assistance</strong><p>Get help reviewing project paperwork, approvals, and key transaction checkpoints.</p><a href="/contact">Learn More</a></article>
+      <article class="service-card"><strong>Interior Design</strong><p>Plan better handovers and post-possession upgrades with practical design support.</p><a href="/contact">Learn More</a></article>
+      <article class="service-card"><strong>Property Loan</strong><p>Understand financing options and structure your booking and possession outflow more clearly.</p><a href="/contact">Learn More</a></article>
+      <article class="service-card"><strong>Construction</strong><p>For plots and floors, map your next stage with execution-oriented build support.</p><a href="/contact">Learn More</a></article>
+    </div>
+  </section>
+
+  <section class="section buyer-notes">
+    <div>
+      <p class="eyebrow">Buyer Notes</p>
+      <h2>"The shortlist felt curated, not crowded."</h2>
+      <p>Sample testimonial: Kothiwala.com helped us compare Sohna, Golf Course Extension Road, and Dwarka Expressway options with clearer site-visit priorities.</p>
+    </div>
+    <div class="faq-list">
+      <% ['How does Kothiwala.com help with shortlisting?', 'Can I request a site visit?', 'Do you support verified projects only?'].forEach((q, i) => { %>
+        <details <%= i === 0 ? 'open' : '' %>>
+          <summary><%= q %></summary>
+          <p>Kothiwala.com is currently a demo platform with original sample data. The structure is ready for verified inventory, enquiry tracking, and admin workflows.</p>
+        </details>
+      <% }) %>
+    </div>
+  </section>
+
+  <section class="section final-cta-band">
+    <div>
+      <p class="eyebrow">Plan Your Next Visit</p>
+      <h2>Share your budget, corridor, and timeline with Kothiwala.com.</h2>
+      <p>We will help you move from browsing to a cleaner shortlist with the right projects, paperwork cues, and next-step advice.</p>
+    </div>
+    <form class="inline-enquiry-form" action="/enquire" method="post">
+      <input type="hidden" name="source" value="home-final-cta">
+      <input name="name" placeholder="Name" required>
+      <input name="phone" placeholder="Phone" required>
+      <input name="email" placeholder="Email">
+      <input name="interestedIn" placeholder="Interested in">
+      <textarea name="message" placeholder="Tell us what you are looking for"></textarea>
+      <button class="btn btn-gold" type="submit">Request Callback</button>
+    </form>
+  </section>
+</main>
+
+<%- include('partials/footer') %>

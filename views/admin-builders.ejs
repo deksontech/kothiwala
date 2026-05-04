@@ -1,0 +1,31 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main class="admin-page">
+  <section class="page-hero admin-hero"><p class="eyebrow">Builders</p><h1>Manage builder records</h1><p>Add, edit, and delete builder profiles used across the site.</p></section>
+  <section class="section admin-layout">
+    <%- include('partials/admin-nav') %>
+    <div class="admin-workspace">
+      <div class="admin-toolbar"><h2><%= builders.length %> builders</h2><a class="btn btn-gold" href="/admin/builders/new">Add Builder</a></div>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead><tr><th>Builder</th><th>Cities</th><th>Projects</th><th>Actions</th></tr></thead>
+          <tbody>
+            <% builders.forEach(builder => { %>
+              <tr>
+                <td><strong><%= builder.name %></strong><span><%= builder.speciality %></span></td>
+                <td><%= builder.activeCities.join(', ') %></td>
+                <td><%= builder.projectCount %></td>
+                <td class="table-actions">
+                  <a href="/builder/<%= builder.slug %>" target="_blank" rel="noreferrer">View</a>
+                  <a href="/admin/builders/<%= builder.id %>/edit">Edit</a>
+                  <form action="/admin/builders/<%= builder.id %>/delete" method="post" onsubmit="return confirm('Delete this builder?')"><button type="submit">Delete</button></form>
+                </td>
+              </tr>
+            <% }) %>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+<%- include('partials/footer') %>

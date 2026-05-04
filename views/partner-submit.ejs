@@ -1,0 +1,36 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main>
+  <section class="page-hero partner-hero">
+    <p class="eyebrow">Partner Submission</p>
+    <h1>Submit verified property inventory for Kothiwala review.</h1>
+    <p>Owners, builders, and authorised partners can share project details here. The internal Kothiwala team reviews every submission before publishing it on the public website.</p>
+    <% if (query.submitted) { %><div class="notice">Submission received. Our team will review the details and contact you.</div><% } %>
+  </section>
+  <section class="section partner-submit-layout">
+    <div class="partner-copy">
+      <p class="eyebrow">How it works</p>
+      <h2>Public submissions stay separate from internal admin.</h2>
+      <p>Submitted properties are saved as pending review. Only the internal admin team can verify, enrich, approve, and publish listings.</p>
+      <div class="benefit-grid">
+        <div class="benefit"><strong>1. Submit</strong><p>Share project, location, pricing, and contact details.</p></div>
+        <div class="benefit"><strong>2. Review</strong><p>Kothiwala checks ownership, authorisation, RERA, and inventory status.</p></div>
+        <div class="benefit"><strong>3. Publish</strong><p>Approved properties are added through the internal admin dashboard.</p></div>
+      </div>
+    </div>
+    <form class="enquiry-form partner-form" action="/partner-submissions" method="post">
+      <label>Name<input name="name" required placeholder="Your name"></label>
+      <label>Phone<input name="phone" required placeholder="+91"></label>
+      <label>Email<input name="email" type="email" placeholder="you@example.com"></label>
+      <label>Company / Role<input name="company" placeholder="Owner, builder, channel partner"></label>
+      <label>Project Name<input name="projectName" required placeholder="Project name"></label>
+      <label>City<input name="city" placeholder="Gurgaon, Noida, Delhi..."></label>
+      <label>Locality<input name="locality" placeholder="Sector, road, micro-market"></label>
+      <label>Display Price<input name="priceLabel" placeholder="Example: Rs. 97.80 Lakh Onwards*"></label>
+      <label>RERA / Approval Details<input name="reraNumber" placeholder="RERA number or approval note"></label>
+      <label>Message<textarea name="message" rows="4" placeholder="Configurations, status, brochure availability, and anything the team should verify"></textarea></label>
+      <button class="btn btn-gold" type="submit">Submit for Review</button>
+    </form>
+  </section>
+</main>
+<%- include('partials/footer') %>

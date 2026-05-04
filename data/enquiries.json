@@ -1,0 +1,32 @@
+[
+    {
+        "id":  1776169586835,
+        "createdAt":  "2026-04-14T12:26:26.835Z",
+        "name":  "Vishal Gupta",
+        "phone":  "08586930497",
+        "email":  "vishalgupta710@gmail.com",
+        "interestedIn":  "Kothiwala Sky Residences",
+        "message":  ",,,",
+        "source":  "property-detail"
+    },
+    {
+        "id":  1776490154640,
+        "createdAt":  "2026-04-18T05:29:14.640Z",
+        "name":  "Vishal Gupta",
+        "phone":  "08586930497",
+        "email":  "vishalgupta710@gmail.com",
+        "interestedIn":  "Ashiana Anmol",
+        "configuration":  "",
+        "preferredDate":  "",
+        "preferredTime":  "",
+        "pickupRequired":  "",
+        "leadIntent":  "",
+        "status":  "contacted",
+        "assignedTo":  "Me",
+        "followUpDate":  "2026-04-20",
+        "notes":  "",
+        "message":  "sdf",
+        "source":  "property-detail"
+    }
+]
+

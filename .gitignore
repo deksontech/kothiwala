@@ -1,0 +1,8 @@
+node_modules/
+.env
+*.log
+tmp-*
+cookie.txt
+tmp-admin-cookie.txt
+tmp-launch-cookie.txt
+npm-debug.log*

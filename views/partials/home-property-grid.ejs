@@ -1,0 +1,13 @@
+<% if (items && items.length) { %>
+  <section class="section home-grid-collection">
+    <div class="home-grid-heading">
+      <h2><%= title %></h2>
+      <a class="view-all-pill" href="<%= link %>">View All Projects</a>
+    </div>
+    <div class="home-card-grid">
+      <% items.slice(0, 4).forEach(property => { %>
+        <%- include('portal-project-card', { property }) %>
+      <% }) %>
+    </div>
+  </section>
+<% } %>

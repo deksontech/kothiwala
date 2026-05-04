@@ -1,0 +1,28 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main>
+  <section class="page-hero legal-hero">
+    <p class="eyebrow">Kothiwala Compliance</p>
+    <h1><%= page.title %></h1>
+    <p><%= page.intro %></p>
+  </section>
+
+  <section class="section legal-layout">
+    <article class="legal-panel">
+      <% page.sections.forEach(section => { %>
+        <section>
+          <h2><%= section[0] %></h2>
+          <p><%= section[1] %></p>
+        </section>
+      <% }) %>
+    </article>
+    <aside class="legal-contact-card">
+      <p class="eyebrow">Need clarification?</p>
+      <h2>Speak with Kothiwala</h2>
+      <p>For property verification, privacy questions, or documentation support, connect with the advisory desk.</p>
+      <a class="btn btn-gold" href="tel:+919999624567">Call +91 99996 24567</a>
+      <a class="btn btn-light" href="/contact">Contact Team</a>
+    </aside>
+  </section>
+</main>
+<%- include('partials/footer') %>

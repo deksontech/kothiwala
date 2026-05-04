@@ -1,0 +1,55 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main>
+  <section class="contact-premium-hero">
+    <div>
+      <p class="eyebrow">Kothiwala Advisory Desk</p>
+      <h1>Speak with a Delhi NCR property advisor.</h1>
+      <p>Share your preferred city, budget, possession timeline, and lifestyle priorities. We will help you compare verified projects before you spend time on site visits.</p>
+      <div class="contact-hero-actions">
+        <a class="btn btn-gold" href="tel:+919999624567">Call +91 99996 24567</a>
+        <a class="btn btn-light" href="https://wa.me/919999624567">WhatsApp Advisor</a>
+      </div>
+    </div>
+    <aside class="contact-hero-card">
+      <span>Since 2009</span>
+      <strong>Premium Delhi NCR property discovery</strong>
+      <p>Verified inventory support, authorised partner projects, site visits, payment plans, and buyer-first shortlisting.</p>
+    </aside>
+  </section>
+
+  <section class="section contact-intent-strip">
+    <div><span>01</span><strong>Get Best Price</strong><p>Ask for current price, payment plan, and available configurations.</p></div>
+    <div><span>02</span><strong>Schedule Site Visit</strong><p>Plan a focused visit instead of browsing endless listings.</p></div>
+    <div><span>03</span><strong>Compare Corridors</strong><p>Review Gurgaon, Noida, Delhi, and other NCR micro-markets.</p></div>
+  </section>
+
+  <section class="section contact-layout premium-contact-layout">
+    <div class="contact-form-panel">
+      <% if (typeof query !== 'undefined' && query.enquiry === 'sent') { %><div class="notice">Thank you. Your enquiry has been received.</div><% } %>
+      <p class="eyebrow">Buyer Enquiry</p>
+      <h2>Tell us what you want to shortlist</h2>
+      <p>Use this form for project pricing, availability, brochure requests, site visits, or corridor-level guidance.</p>
+      <%- include('partials/enquiry-form', { source: 'contact-page' }) %>
+    </div>
+    <aside class="contact-card premium-contact-card">
+      <p class="eyebrow">Contact Details</p>
+      <h2>Kothiwala.com</h2>
+      <a href="tel:+919999624567">+91 99996 24567</a>
+      <a href="mailto:hello@kothiwala.com">hello@kothiwala.com</a>
+      <p>Delhi NCR Business Centre, Gurugram</p>
+      <div class="contact-office-card">
+        <strong>Advisory Hours</strong>
+        <span>Monday to Saturday</span>
+        <span>10:00 AM - 7:00 PM</span>
+      </div>
+      <div class="map-placeholder premium-map">Delhi NCR advisory coverage map</div>
+      <div class="contact-trust-list">
+        <span>Verified by Kothiwala guidance</span>
+        <span>Authorised partner inventory support</span>
+        <span>RERA and document review assistance</span>
+      </div>
+    </aside>
+  </section>
+</main>
+<%- include('partials/footer') %>

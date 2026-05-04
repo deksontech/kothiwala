@@ -1,0 +1,112 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main>
+  <section class="city-premium-hero" style="background-image: linear-gradient(110deg, rgba(6,43,76,.97), rgba(0,81,91,.72)), url('<%= city.image %>')">
+    <div>
+      <p class="eyebrow">Kothiwala City Advisory</p>
+      <h1>Properties in <%= city.name %></h1>
+      <p><%= city.intro %> Compare verified projects, budget bands, possession timelines, and micro-markets with a calmer advisory-led experience.</p>
+      <div class="listing-hero-stats">
+        <span><strong><%= properties.length %></strong> matching projects</span>
+        <span><strong><%= city.localities.length %></strong> active localities</span>
+        <span><strong>+91 99996 24567</strong> advisor line</span>
+      </div>
+      <div class="city-quick-filters">
+        <a href="/properties/<%= city.slug %>?verified=on">Verified only</a>
+        <a href="/properties/<%= city.slug %>?partner=on">Authorised partner</a>
+        <a href="/properties/<%= city.slug %>?budget=80l-1-5cr">80L - 1.5Cr</a>
+        <a href="/properties/<%= city.slug %>?budget=3cr-plus">3Cr+</a>
+      </div>
+    </div>
+    <aside class="city-advisor-card">
+      <span>Shortlist Desk</span>
+      <h2><%= city.name %> buyer shortlist</h2>
+      <p>Tell us your preferred sector, budget, and possession timeline. We will help you compare the strongest matches.</p>
+      <a class="btn btn-gold" href="/contact">Request Shortlist</a>
+      <a class="btn btn-light" href="tel:+919999624567">Call Advisor</a>
+    </aside>
+  </section>
+
+  <section class="section city-locality-band">
+    <div class="section-head">
+      <p class="eyebrow">Top Localities</p>
+      <h2>Explore <%= city.name %> micro-markets</h2>
+      <a href="/corridors/<%= city.slug === 'gurgaon' ? 'golf-course-extension-road' : city.slug === 'noida' ? 'noida-expressway' : 'dwarka-expressway' %>">View corridor guide</a>
+    </div>
+    <div class="city-locality-pills">
+      <% city.localities.forEach(locality => { %><a href="/properties/<%= city.slug %>?q=<%= encodeURIComponent(locality) %>"><%= locality %></a><% }) %>
+    </div>
+  </section>
+
+  <section class="city-inventory-shell">
+    <button class="btn btn-blue filter-toggle" data-filter-toggle>Filters</button>
+    <aside class="filters listing-filter-panel city-filter-panel" data-filters>
+      <form action="/properties/<%= city.slug %>" method="get">
+        <div class="filter-title"><p class="eyebrow">Refine <%= city.name %></p><h2>Property Filters</h2></div>
+        <label>Locality or Project<input name="q" value="<%= query.q || '' %>" placeholder="Search sector, project, builder" data-autocomplete></label>
+        <label>Budget<select name="budget">
+          <option value="">Any budget</option>
+          <option value="under-80l" <%= query.budget === 'under-80l' ? 'selected' : '' %>>Under 80 Lakhs</option>
+          <option value="80l-1-5cr" <%= query.budget === '80l-1-5cr' ? 'selected' : '' %>>80 Lakhs - 1.5 Cr</option>
+          <option value="1-5cr-3cr" <%= query.budget === '1-5cr-3cr' ? 'selected' : '' %>>1.5 Cr - 3 Cr</option>
+          <option value="3cr-plus" <%= query.budget === '3cr-plus' ? 'selected' : '' %>>3 Cr+</option>
+        </select></label>
+        <label>Property Type<select name="type">
+          <option value="">Any type</option>
+          <% ['apartment','villa','builder-floor','penthouse','commercial-office','retail-shop'].forEach(type => { %><option value="<%= type %>" <%= query.type === type ? 'selected' : '' %>><%= type.split('-').map(word => word[0].toUpperCase() + word.slice(1)).join(' ') %></option><% }) %>
+        </select></label>
+        <label>Status<select name="status">
+          <option value="">Any status</option>
+          <% ['new-launch','under-construction','ready-to-move','possession-soon'].forEach(status => { %><option value="<%= status %>" <%= query.status === status ? 'selected' : '' %>><%= status.split('-').map(word => word[0].toUpperCase() + word.slice(1)).join(' ') %></option><% }) %>
+        </select></label>
+        <label>BHK<select name="bhk">
+          <option value="">Any BHK</option>
+          <% ['2-bhk','3-bhk','4-bhk','5-bhk'].forEach(bhk => { %><option value="<%= bhk %>" <%= query.bhk === bhk ? 'selected' : '' %>><%= bhk.toUpperCase().replace('-', ' ') %></option><% }) %>
+        </select></label>
+        <label class="check-field"><input name="verified" type="checkbox" <%= query.verified === 'on' ? 'checked' : '' %>> Verified only</label>
+        <label class="check-field"><input name="partner" type="checkbox" <%= query.partner === 'on' ? 'checked' : '' %>> Authorised partner inventory</label>
+        <button class="btn btn-gold" type="submit">Apply Filters</button>
+        <a class="btn btn-light" href="/properties/<%= city.slug %>">Reset</a>
+      </form>
+    </aside>
+
+    <div class="city-results-panel">
+      <div class="results-head city-results-head">
+        <div>
+          <p class="eyebrow">Curated <%= city.name %> Inventory</p>
+          <h2><%= properties.length %> projects found</h2>
+          <p>Filtered by budget, property type, status, RERA trust signals, and Kothiwala advisory readiness.</p>
+        </div>
+        <a class="btn btn-light" href="/compare">Compare selected</a>
+      </div>
+      <div class="listing-trust-strip">
+        <span>Current price guidance</span>
+        <span>Site visit assistance</span>
+        <span>Documentation review support</span>
+      </div>
+      <% const activeFilters = Object.entries(query || {}).filter(([key, value]) => value); %>
+      <% if (activeFilters.length) { %>
+        <div class="active-filter-row">
+          <span>Active filters</span>
+          <% activeFilters.forEach(([key, value]) => { const nextQuery = { ...(query || {}) }; delete nextQuery[key]; const qs = new URLSearchParams(nextQuery).toString(); %>
+            <a href="/properties/<%= city.slug %><%= qs ? '?' + qs : '' %>"><%= key.replace(/([A-Z])/g, ' $1').replace('-', ' ') %>: <%= String(value).replace(/-/g, ' ') %> x</a>
+          <% }) %>
+          <a class="clear" href="/properties/<%= city.slug %>">Clear all</a>
+        </div>
+      <% } %>
+      <% if (properties.length) { %>
+        <div class="listing-project-grid city-premium-grid"><% properties.forEach(property => { %><%- include('partials/listing-project-card', { property }) %><% }) %></div>
+      <% } else { %>
+        <div class="empty-state"><h2>No matching <%= city.name %> properties yet</h2><p>Try removing one filter or request a manual shortlist from Kothiwala.</p><a class="btn btn-gold" href="/contact">Request Shortlist</a></div>
+      <% } %>
+    </div>
+  </section>
+
+  <section class="section city-investment-panel">
+    <div class="section-head centered"><p class="eyebrow">Investment Case</p><h2>Why buyers compare <%= city.name %></h2></div>
+    <div class="benefit-grid"><% city.reasons.forEach(reason => { %><div class="benefit"><strong><%= reason %></strong><p>Useful for comparing lifestyle, connectivity, possession, rental demand, and long-term value.</p></div><% }) %></div>
+  </section>
+
+  <section class="section cta-inline"><h2>Looking in <%= city.name %>?</h2><a class="btn btn-gold" href="/contact">Request a city shortlist</a></section>
+</main>
+<%- include('partials/footer') %>

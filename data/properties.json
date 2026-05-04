@@ -1,0 +1,4082 @@
+[
+  {
+    "id": 25,
+    "slug": "eldeco-acclaim-sector-2-sohna",
+    "title": "Eldeco Acclaim",
+    "builder": "Eldeco Group",
+    "builderSlug": "eldeco-group",
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "locality": "Sector 2 Sohna",
+    "address": "Sector 2, Sohna Road, South of Gurgaon",
+    "propertyType": "Apartment",
+    "listingCategory": "New Launches",
+    "status": "Under Construction",
+    "priceMin": 9390600,
+    "priceMax": 9771300,
+    "configurations": [
+      "2 BHK",
+      "2 BHK + Study",
+      "3 BHK",
+      "3 BHK + SQ"
+    ],
+    "areaRange": "1,269 - 2,122 sq.ft.",
+    "carpetAreaRange": "726 - 1,276 sq.ft.",
+    "superAreaRange": "1,269 - 2,122 sq.ft.",
+    "possessionDate": "Phase-wise possession to be verified",
+    "reraNumber": "RERA details to be verified",
+    "overview": "Eldeco Acclaim is a verified Kothiwala listing for a residential apartment community in Sector 2 Sohna, South of Gurgaon. The project is positioned for buyers who want a quieter address near the Aravalli foothills while staying connected to Sohna Road, Golf Course Extension Road, KMP Expressway, and the wider Gurgaon corridor.",
+    "projectSummary": "Planned as the second phase of the larger Eldeco Accolade community, Eldeco Acclaim focuses on 2 and 3 bedroom homes with access to clubhouse, sports, leisure, retail, and open-space amenities. Kothiwala.com is the authorised channel partner for buyer enquiries, site visits, availability checks, and booking coordination.",
+    "projectPhases": [
+      "Overall community spread: 13 acres, as provided for this demo",
+      "Total towers: 8 towers across 2 phases",
+      "Phase 1: 4 towers marked as ready-to-move in provided notes",
+      "Phase 2: 4 towers marked as new launch / under construction in provided notes"
+    ],
+    "highlights": [
+      "13 acre residential community information provided for project discovery",
+      "8 tower layout split across two phases",
+      "Club Accolade clubhouse planned at approximately 15,000 sq.ft.",
+      "Resort-style swimming pool with deck and loungers",
+      "Sports facilities for badminton, basketball, tennis, squash, billiards, and table tennis",
+      "Homes planned for natural light and ventilation",
+      "Designated retail zone for daily convenience"
+    ],
+    "amenities": [
+      "Banquet Hall",
+      "Yoga Room",
+      "Cycling Track",
+      "Fully Loaded Gymnasium",
+      "Cricket Net",
+      "Games Room",
+      "Spa",
+      "Kids Play Zone",
+      "Tennis Court",
+      "Badminton Court",
+      "Library",
+      "Guest Suites",
+      "Swimming Pool",
+      "Clubhouse"
+    ],
+    "floorPlans": [
+      "2 BHK - 1,269 sq.ft. super area / 726 sq.ft. RERA carpet",
+      "2 BHK + Study - 1,457 sq.ft. super area / 849 sq.ft. RERA carpet",
+      "3 BHK - 1,751 sq.ft. super area / 1,062 sq.ft. RERA carpet",
+      "3 BHK + SQ - 2,122 sq.ft. super area / 1,276 sq.ft. RERA carpet"
+    ],
+    "gallery": [
+      "/images/eldeco-acclaim-gurgaon.jpg"
+    ],
+    "locationAdvantages": [
+      "GD Goenka World School and KR Mangalam University approx. 5 minutes as provided",
+      "IMT Sohna under-development corridor approx. 8-9 minutes as provided",
+      "Hospitals in the broader Gurgaon belt approx. 10-30 minutes as provided",
+      "Golf Course Extension Road approx. 20 minutes as provided",
+      "HUDA City Centre Metro Station approx. 25-30 minutes as provided",
+      "IGI Airport approx. 45 minutes as provided",
+      "Sohna Road, Subhash Chowk, and Badshahpur Chowk office corridors approx. 15-20 minutes as provided",
+      "Gurgaon Cyber City approx. 40-45 minutes as provided",
+      "Located near the Aravalli foothills",
+      "Located along Sohna Road, described in provided notes as a 6 lane corridor"
+    ],
+    "nearbyLandmarks": [
+      "GD Goenka World School - approx. 5 min",
+      "KR Mangalam University - approx. 5 min",
+      "IMT Sohna - approx. 8-9 min",
+      "Golf Course Extension Road - approx. 20 min",
+      "HUDA City Centre Metro Station - approx. 25-30 min",
+      "IGI Airport - approx. 45 min"
+    ],
+    "heroImage": "/images/eldeco-acclaim-gurgaon.jpg",
+    "featured": true,
+    "luxury": false,
+    "newLaunch": true,
+    "readyToMove": false,
+    "descriptionShort": "Verified 2 and 3 bedroom apartments in Sector 2 Sohna, South Gurgaon with Kothiwala as authorised channel partner.",
+    "verificationStatus": "Verified property",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for Eldeco Acclaim. Pricing, RERA, availability, possession, tower details, charges, payment plans, and booking terms can be confirmed through the Kothiwala sales team before documentation.",
+    "brochureUrl": "#",
+    "paymentPlan": [
+      "10% at booking",
+      "Construction linked instalments",
+      "Balance on offer of possession"
+    ],
+    "paymentPlans": [
+      {
+        "name": "CLP Payment Plan - AR Tower",
+        "rows": [
+          [
+            "At time of booking",
+            "10%"
+          ],
+          [
+            "Within 30 days of booking",
+            "10%"
+          ],
+          [
+            "Within 60 days of booking",
+            "10%"
+          ],
+          [
+            "On completion of 15th floor slab",
+            "15%"
+          ],
+          [
+            "On completion of top floor slab",
+            "15%"
+          ],
+          [
+            "On completion of bricks of the apartment",
+            "10%"
+          ],
+          [
+            "On completion of internal electrical conduit work",
+            "10%"
+          ],
+          [
+            "On completion of internal plaster",
+            "10%"
+          ],
+          [
+            "On completion of external plaster",
+            "5%"
+          ],
+          [
+            "On offer of possession",
+            "5%"
+          ]
+        ]
+      },
+      {
+        "name": "CLP Payment Plan - AC and AL Tower",
+        "rows": [
+          [
+            "At time of booking",
+            "10%"
+          ],
+          [
+            "Within 30 days of booking",
+            "10%"
+          ],
+          [
+            "Within 60 days of booking",
+            "10%"
+          ],
+          [
+            "On completion of structure or 5 months, whichever is later",
+            "30%"
+          ],
+          [
+            "On completion of brick work of the apartment",
+            "10%"
+          ],
+          [
+            "On completion of internal electrical conduit work",
+            "10%"
+          ],
+          [
+            "On completion of internal plaster",
+            "10%"
+          ],
+          [
+            "On completion of external plaster",
+            "5%"
+          ],
+          [
+            "On offer of possession",
+            "5%"
+          ]
+        ]
+      },
+      {
+        "name": "Possession Linked Payment Plan",
+        "rows": [
+          [
+            "At time of booking",
+            "10%"
+          ],
+          [
+            "Within 45 days of booking",
+            "15%"
+          ],
+          [
+            "Within 90 days of booking",
+            "25%"
+          ],
+          [
+            "Within 180 days of booking",
+            "25%"
+          ],
+          [
+            "On application of OC",
+            "15%"
+          ],
+          [
+            "On offer of possession",
+            "10%"
+          ]
+        ]
+      }
+    ],
+    "priceList": [
+      {
+        "tower": "Acclaim (L, C, R)",
+        "type": "2 BHK",
+        "unitSuperArea": "1,269 sq.ft.",
+        "reraCarpetArea": "726 sq.ft.",
+        "balconyArea": "155 sq.ft.",
+        "parkFacingPrice": "Rs 97,71,300",
+        "aravaliFacingPrice": "Rs 93,90,600",
+        "accommodation": "Dining/drawing, kitchen, 2 bedrooms, 2 toilets and balconies"
+      },
+      {
+        "tower": "Acclaim (L, C, R)",
+        "type": "2 BHK + Study",
+        "unitSuperArea": "1,457 sq.ft.",
+        "reraCarpetArea": "849 sq.ft.",
+        "balconyArea": "157 sq.ft.",
+        "parkFacingPrice": "Sold out",
+        "aravaliFacingPrice": "Sold out",
+        "accommodation": "Dining/drawing, kitchen, 2 bedrooms, study room, 2 toilets and balconies"
+      },
+      {
+        "tower": "Prestige (II)",
+        "type": "3 BHK",
+        "unitSuperArea": "1,751 sq.ft.",
+        "reraCarpetArea": "1,062 sq.ft.",
+        "balconyArea": "170 sq.ft.",
+        "parkFacingPrice": "Sold out",
+        "aravaliFacingPrice": "Sold out",
+        "accommodation": "Dining/drawing, kitchen, 3 bedrooms, 3 toilets and balconies"
+      },
+      {
+        "tower": "Prestige (II)",
+        "type": "3 BHK + SQ",
+        "unitSuperArea": "2,122 sq.ft.",
+        "reraCarpetArea": "1,276 sq.ft.",
+        "balconyArea": "223 sq.ft.",
+        "parkFacingPrice": "Sold out",
+        "aravaliFacingPrice": "Sold out",
+        "accommodation": "Dining/drawing, kitchen, 3 bedrooms, 4 toilets, servant room and balconies"
+      }
+    ],
+    "extraCharges": [
+      "Interest Free Maintenance Security: Rs 35 per sq.ft. on RERA carpet area as supplied",
+      "24 months advance maintenance: approx. Rs 2.80 per sq.ft. per month on unit super area, subject to change",
+      "Floor PLC: supplied notes mention floor-wise charges for AL, AC and AR towers",
+      "Private lawn and terrace charges, if applicable, must be verified before booking",
+      "GST, government charges, booking terms and final area statements must be verified before payment"
+    ],
+    "notes": [
+      "All areas and prices are indicative and should be matched with the latest official price sheet before booking.",
+      "Availability and sold-out status must be checked with the authorized sales office.",
+      "Detailed terms and conditions should be reviewed in the application form before booking.",
+      "The supplied notes mention power backup, EDC/IDC, external electrification, fire fighting charges, club charges and one car parking in the quoted price; verify before purchase."
+    ],
+    "mapAssets": {
+      "floorMap": "Floor map placeholder - upload verified floor plan asset",
+      "locationMap": "Location map placeholder - upload verified location map asset",
+      "sitePlan": "Site plan placeholder - upload verified master plan asset"
+    },
+    "towerCount": "8 towers across 2 phases",
+    "floorRange": "Tower-wise details to be verified",
+    "builderContact": "+91 99996 24567",
+    "coordinates": {
+      "lat": 28.2466,
+      "lng": 77.0651
+    },
+    "metaTitle": "Eldeco Acclaim in Sector 2 Sohna Gurgaon | Kothiwala.com",
+    "verified": true,
+    "authorisedChannelPartner": true,
+    "metaDescription": "Explore Eldeco Acclaim, a verified Kothiwala listing for 2 and 3 bedroom apartments in Sector 2 Sohna, Gurgaon.",
+    "priceLabel": "Rs. 93.90 Lakh Onwards*",
+    "priceUpdatedAt": "",
+    "availabilityUpdatedAt": "",
+    "reraCheckedAt": "",
+    "verifiedBy": "",
+    "priceSheetUrl": "",
+    "floorPlanImages": [],
+    "published": true
+  },
+  {
+    "id": 26,
+    "slug": "downtown-66-gurgaon",
+    "title": "Downtown 66",
+    "builder": "BPTP Realty",
+    "builderSlug": "bptp-realty",
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "locality": "Sector 66",
+    "address": "Sector 66, Golf Course Extension Road, Gurgaon",
+    "propertyType": "Apartment",
+    "listingCategory": "Luxury Homes",
+    "status": "New Launch",
+    "priceMin": 65000000,
+    "priceMax": 125000000,
+    "configurations": [
+      "3 BHK",
+      "4 BHK"
+    ],
+    "areaRange": "3,100 - 5,800 sq.ft.",
+    "possessionDate": "To be verified",
+    "reraNumber": "RERA details to be verified",
+    "overview": "Downtown 66 is presented as a premium demo listing for buyers exploring luxury residences around Golf Course Extension Road. Project details, pricing, RERA, and availability must be verified before any booking decision.",
+    "highlights": [
+      "Golf Course Extension Road address",
+      "Premium high-rise positioning",
+      "Large-format luxury homes"
+    ],
+    "amenities": [
+      "Clubhouse",
+      "Pool",
+      "Gym",
+      "Concierge",
+      "Security",
+      "Lounge"
+    ],
+    "floorPlans": [
+      "3 BHK - details to be verified",
+      "4 BHK - details to be verified"
+    ],
+    "gallery": [
+      "/images/downtown-66.webp"
+    ],
+    "locationAdvantages": [
+      "Golf Course Extension Road corridor",
+      "Sector 66 Gurgaon location",
+      "Access to premium social infrastructure"
+    ],
+    "nearbyLandmarks": [
+      "Golf Course Extension Road",
+      "Sohna Road",
+      "Southern Peripheral Road"
+    ],
+    "heroImage": "/images/downtown-66.webp",
+    "featured": true,
+    "luxury": true,
+    "newLaunch": true,
+    "readyToMove": false,
+    "descriptionShort": "Luxury demo listing in Sector 66, Gurgaon.",
+    "verificationStatus": "Unverified demo listing",
+    "verificationNotes": "This listing uses supplied hero artwork and placeholder details. Verify RERA, pricing, possession, and availability before publishing.",
+    "metaTitle": "Downtown 66 Gurgaon | Kothiwala.com",
+    "metaDescription": "Explore Downtown 66, an unverified demo luxury listing in Sector 66 Gurgaon."
+  },
+  {
+    "id": 27,
+    "slug": "elie-saab-residences-gurgaon",
+    "title": "Elie Saab Residences",
+    "builder": "Billionaires Block",
+    "builderSlug": "billionaires-block",
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "locality": "Sector 111",
+    "address": "Sector 111, Dwarka Expressway, Gurgaon",
+    "propertyType": "Apartment",
+    "listingCategory": "Luxury Homes",
+    "status": "New Launch",
+    "priceMin": 146000000,
+    "priceMax": 260000000,
+    "configurations": [
+      "4 BHK",
+      "5 BHK"
+    ],
+    "areaRange": "4,200 - 8,000 sq.ft.",
+    "possessionDate": "To be verified",
+    "reraNumber": "RERA details to be verified",
+    "overview": "Elie Saab Residences is included as a luxury demo listing for buyers comparing signature branded residences near Dwarka Expressway. All project facts require verification before launch use.",
+    "highlights": [
+      "Branded residence positioning",
+      "Dwarka Expressway access",
+      "Large-format luxury apartments"
+    ],
+    "amenities": [
+      "Clubhouse",
+      "Pool",
+      "Spa",
+      "Gym",
+      "Concierge",
+      "Valet",
+      "Security"
+    ],
+    "floorPlans": [
+      "4 BHK - details to be verified",
+      "5 BHK - details to be verified"
+    ],
+    "gallery": [
+      "/images/elie-saab-residences.webp"
+    ],
+    "locationAdvantages": [
+      "Sector 111 Gurgaon address",
+      "Dwarka Expressway corridor",
+      "Airport connectivity"
+    ],
+    "nearbyLandmarks": [
+      "Dwarka Expressway",
+      "Delhi border",
+      "IGI Airport corridor"
+    ],
+    "heroImage": "/images/elie-saab-residences.webp",
+    "featured": true,
+    "luxury": true,
+    "newLaunch": true,
+    "readyToMove": false,
+    "descriptionShort": "Luxury branded residence demo listing near Dwarka Expressway.",
+    "verificationStatus": "Unverified demo listing",
+    "verificationNotes": "This listing uses supplied hero artwork and placeholder details. Verify RERA, pricing, possession, and availability before publishing.",
+    "metaTitle": "Elie Saab Residences Gurgaon | Kothiwala.com",
+    "metaDescription": "Explore Elie Saab Residences, an unverified demo luxury listing in Gurgaon."
+  },
+  {
+    "id": 28,
+    "slug": "oberoi-three-sixty-north-gurgaon",
+    "title": "Oberoi Three Sixty North",
+    "builder": "Oberoi Realty",
+    "builderSlug": "oberoi-realty",
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "locality": "Sector 58",
+    "address": "Sector 58, Golf Course Extension Road, Gurgaon",
+    "propertyType": "Apartment",
+    "listingCategory": "Luxury Homes",
+    "status": "New Launch",
+    "priceMin": 230000000,
+    "priceMax": 420000000,
+    "configurations": [
+      "4 BHK",
+      "5 BHK"
+    ],
+    "areaRange": "5,500 - 10,000 sq.ft.",
+    "possessionDate": "To be verified",
+    "reraNumber": "RERA details to be verified",
+    "overview": "Oberoi Three Sixty North is shown as an ultra-luxury demo listing for users browsing large-format residences on Golf Course Extension Road. Verify all commercial and regulatory details before launch.",
+    "highlights": [
+      "Ultra-luxury high-rise positioning",
+      "Golf Course Extension Road access",
+      "Large-format apartment planning"
+    ],
+    "amenities": [
+      "Clubhouse",
+      "Pool",
+      "Wellness Suite",
+      "Gym",
+      "Concierge",
+      "Private Lounge",
+      "Security"
+    ],
+    "floorPlans": [
+      "4 BHK - details to be verified",
+      "5 BHK - details to be verified"
+    ],
+    "gallery": [
+      "/images/oberoi-360-north.webp"
+    ],
+    "locationAdvantages": [
+      "Sector 58 Gurgaon address",
+      "Golf Course Extension Road access",
+      "Premium business and leisure corridor"
+    ],
+    "nearbyLandmarks": [
+      "Golf Course Extension Road",
+      "Rapid Metro corridor",
+      "Cyber City corridor"
+    ],
+    "heroImage": "/images/oberoi-360-north.webp",
+    "featured": true,
+    "luxury": true,
+    "newLaunch": true,
+    "readyToMove": false,
+    "descriptionShort": "Ultra-luxury demo listing on Golf Course Extension Road.",
+    "verificationStatus": "Unverified demo listing",
+    "verificationNotes": "This listing uses supplied hero artwork and placeholder details. Verify RERA, pricing, possession, and availability before publishing.",
+    "metaTitle": "Oberoi Three Sixty North Gurgaon | Kothiwala.com",
+    "metaDescription": "Explore Oberoi Three Sixty North, an unverified demo ultra-luxury listing in Gurgaon."
+  },
+  {
+    "id": 29,
+    "slug": "central-park-flower-valley-cerise-floors-sohna",
+    "title": "Central Park Flower Valley Cerise Floors",
+    "builder": "Central Park",
+    "builderSlug": "central-park",
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "locality": "Sector 33 Sohna",
+    "address": "Sohna Road, Sector 33, Sohna, Haryana 122102, India",
+    "propertyType": "Builder Floor",
+    "listingCategory": "New Launches",
+    "status": "Under Construction",
+    "priceMin": 9780000,
+    "priceMax": 9780000,
+    "priceLabel": "Rs. 97.80 Lakh Onwards*",
+    "configurations": [
+      "2 BHK",
+      "2 BHK + Study"
+    ],
+    "areaRange": "1,210 - 1,255 sq.ft.",
+    "carpetAreaRange": "As per approved floor plan",
+    "superAreaRange": "1,210 - 1,255 sq.ft.",
+    "towerCount": "Low-rise cluster within a 125 acre township",
+    "floorRange": "Stilt + 4 floors",
+    "possessionDate": "Under Construction",
+    "reraNumber": "RERA approved - details available on request",
+    "overview": "Central Park Flower Valley Cerise Floors is a verified Kothiwala listing for low-rise independent-style residences in Sector 32-33 Sohna. The project is positioned for buyers who want the feel of a quieter township address with private floor living, parking convenience, and access to lifestyle amenities around South Gurgaon.",
+    "projectSummary": "Cerise Floors brings air-conditioned low-rise suites within the larger Flower Valley environment, with planned green spaces, wide internal movement, daily conveniences, sports academies, and leisure facilities. Kothiwala.com is the authorised channel partner for this inventory and can assist with current availability, site visits, pricing discussions, and booking coordination.",
+    "projectPhases": [
+      "Township spread of approximately 125 acres",
+      "Low-rise format with stilt plus four floors",
+      "Floor plan assets available for stilt, first, second, third, fourth, and terrace levels",
+      "Price starts at Rs. 97.80 lakh onwards*"
+    ],
+    "highlights": [
+      "Low-rise independent-suite format",
+      "Efficient layouts designed around usable space",
+      "Air-conditioned homes with modular kitchen provision as supplied",
+      "Basement lift and storage space noted in supplied facts",
+      "Covered car parking provision",
+      "Township-style green landscape and lifestyle setting",
+      "Security, CCTV surveillance, and power backup noted in supplied facts"
+    ],
+    "amenities": [
+      "Organic Farming",
+      "Multi-cuisine Restaurant",
+      "Cafe",
+      "Dance Academy",
+      "Golf Academy",
+      "Cricket Academy",
+      "Swimming Academy",
+      "Yoga Academy",
+      "Boxing Academy",
+      "Lawn Tennis Academy",
+      "Badminton Academy",
+      "Fitness Academy",
+      "Amusement Park",
+      "Foot Spa",
+      "Body Massage",
+      "Power Backup",
+      "CCTV Surveillance",
+      "Covered Parking"
+    ],
+    "floorPlans": [
+      "Stilt floor plan with parking and driveway",
+      "First floor plan - 1,210 sq.ft.",
+      "Second floor plan - 1,255 sq.ft.",
+      "Third floor plan - 1,210 sq.ft.",
+      "Fourth floor plan - 1,210 sq.ft.",
+      "Terrace floor plan with party terrace areas"
+    ],
+    "floorPlanImages": [
+      {
+        "title": "Stilt Floor Plan",
+        "image": "/images/central-park-cerise-stilt-floor-plan.jpg"
+      },
+      {
+        "title": "First Floor Plan - 1,210 sq.ft.",
+        "image": "/images/central-park-cerise-first-floor-plan.jpg"
+      },
+      {
+        "title": "Second Floor Plan - 1,255 sq.ft.",
+        "image": "/images/central-park-cerise-second-floor-plan.jpg"
+      },
+      {
+        "title": "Third Floor Plan - 1,210 sq.ft.",
+        "image": "/images/central-park-cerise-third-floor-plan.jpg"
+      },
+      {
+        "title": "Fourth Floor Plan - 1,210 sq.ft.",
+        "image": "/images/central-park-cerise-fourth-floor-plan.jpg"
+      },
+      {
+        "title": "Terrace Floor Plan",
+        "image": "/images/central-park-cerise-terrace-floor-plan.jpg"
+      }
+    ],
+    "gallery": [
+      "/images/central-park-cerise-floors-sohna.jpg",
+      "/images/central-park-cerise-first-floor-plan.jpg",
+      "/images/central-park-cerise-location-map.jpg"
+    ],
+    "locationAdvantages": [
+      "Upcoming elevated corridor from NH-8 and Rajiv Chowk referenced in supplied notes",
+      "Approx. 20 minutes from Central Park Resorts as supplied",
+      "Approx. 35 minutes from IGI Airport as supplied",
+      "Approx. 10 minutes from Golf Course Road as supplied",
+      "Approx. 20 minutes to established hospitals as supplied",
+      "Near the foothills of the Aravalli range",
+      "Close to Southern Peripheral Road, Golf Course Extension Road, NH-8, and Delhi-Mumbai corridor as supplied"
+    ],
+    "nearbyLandmarks": [
+      "Golf Course Road - approx. 10 min",
+      "Central Park Resorts - approx. 20 min",
+      "IGI Airport - approx. 35 min",
+      "Delhi-Mumbai corridor - approx. 1 km",
+      "Subhash Chowk Road - approx. 15 km",
+      "Southern Peripheral Road corridor"
+    ],
+    "heroImage": "/images/central-park-cerise-floors-sohna.jpg",
+    "featured": true,
+    "luxury": false,
+    "newLaunch": true,
+    "readyToMove": false,
+    "verified": true,
+    "authorisedChannelPartner": true,
+    "published": true,
+    "descriptionShort": "Verified low-rise 2 bedroom floors in Sector 33 Sohna with Kothiwala as authorised channel partner.",
+    "verificationStatus": "Verified property",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for Central Park Flower Valley Cerise Floors. Pricing, availability, payment milestones, PLC, taxes, IFMS, and booking terms can be confirmed through the Kothiwala sales team before final documentation.",
+    "priceList": [
+      {
+        "tower": "Classic Specification",
+        "type": "2 BHK / 2 BHK + Study",
+        "unitSuperArea": "1,210 sq.ft.",
+        "reraCarpetArea": "As per approved floor plan",
+        "balconyArea": "As per approved floor plan",
+        "parkFacingPrice": "Price on call",
+        "aravaliFacingPrice": "Price on call",
+        "accommodation": "Low-rise air-conditioned suite with party terrace and elevator access as applicable"
+      },
+      {
+        "tower": "Classic Specification",
+        "type": "2 BHK / 2 BHK + Study",
+        "unitSuperArea": "1,255 sq.ft.",
+        "reraCarpetArea": "As per approved floor plan",
+        "balconyArea": "As per approved floor plan",
+        "parkFacingPrice": "Price on call",
+        "aravaliFacingPrice": "Price on call",
+        "accommodation": "Low-rise air-conditioned suite with floor-wise plan variation"
+      }
+    ],
+    "extraCharges": [
+      "PLC: 2% each for applicable attributes such as corner, green-facing/adjoining, and wide-road-facing/adjoining units",
+      "Additional car park: Rs 2,25,000",
+      "IFMSD: Rs 75 per sq.ft.",
+      "Taxes, stamp duty, registration, and other government charges as actual",
+      "Classic to luxury specification upgrade: Rs 3,50,000 plus tax",
+      "Terrace cost: Rs 3,000 per sq.ft.; applicability depends on selected floor and unit"
+    ],
+    "paymentPlans": [
+      {
+        "name": "Possession Linked Payment Plan (20:80)",
+        "rows": [
+          [
+            "Token amount at booking",
+            "Rs 5,00,000"
+          ],
+          [
+            "Within 45 days from booking",
+            "20% of COP less token amount + taxes"
+          ],
+          [
+            "On application of occupation/completion certificate",
+            "75% of COP + taxes"
+          ],
+          [
+            "On offer of possession",
+            "5% of COP + tax + IFMS + stamp duty/registration + other charges"
+          ]
+        ]
+      },
+      {
+        "name": "Down Payment Plan (15:75:10)",
+        "rows": [
+          [
+            "Token amount at booking",
+            "Rs 5,00,000"
+          ],
+          [
+            "Within 30 days from booking",
+            "10% of COP less token amount + taxes"
+          ],
+          [
+            "Within 60 days of booking",
+            "85% of COP + taxes"
+          ],
+          [
+            "On offer of possession",
+            "5% of COP + tax + IFMS + stamp duty/registration + other charges"
+          ]
+        ]
+      }
+    ],
+    "notes": [
+      "Kothiwala.com is the authorised channel partner for this project inventory.",
+      "Final availability, payment schedule, PLC, statutory charges, and booking paperwork will be shared during the sales process.",
+      "Floor plan dimensions, saleable area, terrace area, and specifications may vary by unit and floor.",
+      "All transactions should follow the official booking process and project documentation."
+    ],
+    "mapAssets": {
+      "locationMap": {
+        "title": "Location Map",
+        "image": "/images/central-park-cerise-location-map.jpg"
+      },
+      "sitePlan": {
+        "title": "Site Plan",
+        "image": "/images/central-park-cerise-site-plan.jpg"
+      }
+    },
+    "builderContact": "+91 99996 24567",
+    "coordinates": {
+      "lat": 28.2472,
+      "lng": 77.0672
+    },
+    "metaTitle": "Central Park Flower Valley Cerise Floors Sohna | Kothiwala.com",
+    "metaDescription": "Explore Central Park Flower Valley Cerise Floors, a verified low-rise floors project in Sector 33 Sohna with Kothiwala.com as authorised channel partner."
+  },
+  {
+    "id": 30,
+    "slug": "eldeco-accolade-sector-2-sohna-gurgaon",
+    "title": "Eldeco Accolade",
+    "builder": "Eldeco Group",
+    "builderSlug": "eldeco-group",
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "locality": "Sector 2 Sohna",
+    "address": "Sohna - Gurgaon Road, Sohna Rural, Haryana 122103",
+    "propertyType": "Apartment",
+    "listingCategory": "Ready to Move",
+    "status": "Ready to Move",
+    "priceMin": 10100000,
+    "priceMax": 10100000,
+    "priceLabel": "Rs. 1.01 Cr Onwards*",
+    "configurations": [
+      "2 BHK",
+      "2 BHK + Study",
+      "3 BHK",
+      "4 BHK"
+    ],
+    "areaRange": "1,264 - 2,122 sq.ft.",
+    "carpetAreaRange": "As per approved plan",
+    "superAreaRange": "1,264 - 2,122 sq.ft.",
+    "towerCount": "8 towers across 2 phases",
+    "floorRange": "Tower-wise details available on request",
+    "possessionDate": "Ready to Move",
+    "reraNumber": "RERA details available on request",
+    "overview": "Eldeco Accolade is a verified ready-to-move residential community in Sector 2 Sohna, Gurgaon, spread across approximately 13 acres. The project offers 2 and 3 bedroom premium apartments with open views, generous balconies, natural light, clubhouse amenities, sports facilities, landscaped areas, and everyday convenience within the community.",
+    "projectSummary": "Kothiwala.com is the authorised channel partner for Eldeco Accolade. Buyers can connect with Kothiwala for current availability, final price sheets, floor-plan guidance, site visits, payment discussions, and booking coordination. The project is suited for families looking for a completed Sohna Road address with access toward KMP Expressway, Delhi-Mumbai Expressway, Golf Course Extension Road, and key Gurgaon corridors.",
+    "projectPhases": [
+      "Community spread across approximately 13 acres",
+      "8 tower development planned across two phases",
+      "Phase 1 marked ready to move as supplied",
+      "Phase 2 referenced as new launch / under construction in supplied project facts"
+    ],
+    "highlights": [
+      "Ready-to-move apartment community in Sector 2 Sohna",
+      "Approximately 13 acre project environment",
+      "Club Accolade clubhouse spread across approximately 15,000 sq.ft.",
+      "Resort-style swimming pool with pool deck and loungers",
+      "Sports options including floodlit badminton, half-court basketball, lawn tennis, squash, billiards, and table tennis",
+      "Well-ventilated homes planned for natural light",
+      "Retail zone planned for daily shopping convenience",
+      "Kothiwala is the authorised channel partner"
+    ],
+    "amenities": [
+      "Banquet Hall",
+      "Yoga Room",
+      "Cycling Track",
+      "Fully Loaded Gymnasium",
+      "Cricket Net",
+      "Games Room",
+      "Spa",
+      "Kids Play Zone",
+      "Tennis Court",
+      "Badminton Court",
+      "Library",
+      "Guest Suites",
+      "Swimming Pool",
+      "Clubhouse",
+      "Party Hall",
+      "Retail Zone",
+      "Basement Parking",
+      "Open Parking"
+    ],
+    "floorPlans": [
+      "2 BHK - 1,264 sq.ft.",
+      "2 BHK + Study - 1,454 sq.ft.",
+      "3 BHK - 1,751 sq.ft.",
+      "4 BHK - 2,122 sq.ft."
+    ],
+    "floorPlanImages": [
+      {
+        "title": "2 BHK Type D - 1,264 sq.ft.",
+        "image": "/images/eldeco-accolade-2-bhk-type-d.jpg"
+      },
+      {
+        "title": "2 BHK + Study Type C - 1,457 sq.ft.",
+        "image": "/images/eldeco-accolade-2-bhk-study-type-c.jpg"
+      },
+      {
+        "title": "3 BHK Type B - 1,751 sq.ft.",
+        "image": "/images/eldeco-accolade-3-bhk-type-b.jpg"
+      },
+      {
+        "title": "3 BHK + Servant Type A - 2,122 sq.ft.",
+        "image": "/images/eldeco-accolade-3-bhk-servant-type-a.jpg"
+      }
+    ],
+    "gallery": [
+      "/images/eldeco-accolade-gurgaon.jpg",
+      "/images/eldeco-accolade-2-bhk-type-d.jpg",
+      "/images/eldeco-accolade-location-map.jpg"
+    ],
+    "locationAdvantages": [
+      "Located on Sohna Road, described in supplied facts as a 6 lane highway",
+      "Connected toward KMP Expressway, Delhi-Mumbai Expressway, and Golf Course Extension Road",
+      "GD Goenka World School and KR Mangalam University approx. 5 minutes as supplied",
+      "IMT Sohna approx. 8-9 minutes as supplied",
+      "Hospitals including Medanta, Vardan, Muri, Artemis, Fortis, Max, and Paras within broader driving reach as supplied",
+      "HUDA City Centre Metro Station approx. 25 minutes as supplied",
+      "IGI Airport approx. 40 minutes as supplied",
+      "Office hubs around Sohna Road, Subhash Chowk, and Badshahpur Chowk approx. 15 minutes as supplied",
+      "Located near the foothills of the Aravalli range"
+    ],
+    "nearbyLandmarks": [
+      "GD Goenka World School - approx. 5 min",
+      "KR Mangalam University - approx. 5 min",
+      "IMT Sohna - approx. 8-9 min",
+      "HUDA City Centre Metro Station - approx. 25 min",
+      "IGI Airport - approx. 40 min",
+      "Golf Course Extension Road - approx. 20 min"
+    ],
+    "heroImage": "/images/eldeco-accolade-gurgaon.jpg",
+    "featured": true,
+    "luxury": false,
+    "newLaunch": false,
+    "readyToMove": true,
+    "verified": true,
+    "authorisedChannelPartner": true,
+    "published": true,
+    "descriptionShort": "Verified ready-to-move 2, 3, and 4 bedroom apartments in Sector 2 Sohna with Kothiwala as authorised channel partner.",
+    "verificationStatus": "Verified property",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for Eldeco Accolade. Current availability, final price sheet, RERA references, floor plans, statutory charges, and booking terms can be confirmed through the Kothiwala sales team before documentation.",
+    "priceUpdatedAt": "Available on request",
+    "availabilityUpdatedAt": "Inventory check available through Kothiwala",
+    "reraCheckedAt": "Available on request",
+    "verifiedBy": "Kothiwala verification desk",
+    "brochureUrl": "#",
+    "paymentPlan": [
+      "Payment plan available on request",
+      "Booking terms to be confirmed through Kothiwala",
+      "Taxes, stamp duty, maintenance, and statutory charges as applicable"
+    ],
+    "priceList": [
+      {
+        "tower": "Eldeco Accolade",
+        "type": "2 BHK",
+        "unitSuperArea": "1,264 sq.ft.",
+        "reraCarpetArea": "As per approved plan",
+        "balconyArea": "As per approved plan",
+        "parkFacingPrice": "Price on call",
+        "aravaliFacingPrice": "Price on call",
+        "accommodation": "2 bedroom apartment with living/dining, kitchen, toilets, and balconies"
+      },
+      {
+        "tower": "Eldeco Accolade",
+        "type": "2 BHK + Study",
+        "unitSuperArea": "1,454 sq.ft.",
+        "reraCarpetArea": "As per approved plan",
+        "balconyArea": "As per approved plan",
+        "parkFacingPrice": "Price on call",
+        "aravaliFacingPrice": "Price on call",
+        "accommodation": "2 bedroom plus study apartment with living/dining, kitchen, toilets, and balconies"
+      },
+      {
+        "tower": "Eldeco Accolade",
+        "type": "3 BHK",
+        "unitSuperArea": "1,751 sq.ft.",
+        "reraCarpetArea": "As per approved plan",
+        "balconyArea": "As per approved plan",
+        "parkFacingPrice": "Price on call",
+        "aravaliFacingPrice": "Price on call",
+        "accommodation": "3 bedroom apartment with living/dining, kitchen, toilets, and balconies"
+      },
+      {
+        "tower": "Eldeco Accolade",
+        "type": "4 BHK",
+        "unitSuperArea": "2,122 sq.ft.",
+        "reraCarpetArea": "As per approved plan",
+        "balconyArea": "As per approved plan",
+        "parkFacingPrice": "Price on call",
+        "aravaliFacingPrice": "Price on call",
+        "accommodation": "Large-format apartment with multiple bedrooms, toilets, and balconies"
+      }
+    ],
+    "extraCharges": [
+      "Final PLC, parking, maintenance, IFMS, taxes, stamp duty, and registration charges to be confirmed before booking",
+      "Payment terms and booking amount are available from the Kothiwala sales team",
+      "Final area statement and floor plan should be matched with official booking documents"
+    ],
+    "paymentPlans": [
+      {
+        "name": "Payment Plan",
+        "rows": [
+          [
+            "Booking amount",
+            "Available on request"
+          ],
+          [
+            "Agreement and milestone payments",
+            "As per official payment schedule"
+          ],
+          [
+            "Possession / final demand",
+            "As per final statement and statutory charges"
+          ]
+        ]
+      }
+    ],
+    "notes": [
+      "Kothiwala.com is the authorised channel partner for Eldeco Accolade.",
+      "The listing is treated as verified Kothiwala inventory, not demo content.",
+      "Prices start at Rs. 1.01 Cr onwards* as supplied; final quote depends on unit, floor, view, charges, and availability.",
+      "RERA references, current availability, and booking terms should be confirmed before payment."
+    ],
+    "mapAssets": {
+      "locationMap": {
+        "title": "Location Map",
+        "image": "/images/eldeco-accolade-location-map.jpg"
+      }
+    },
+    "builderContact": "+91 99996 24567",
+    "coordinates": {
+      "lat": 28.2469,
+      "lng": 77.0655
+    },
+    "metaTitle": "Eldeco Accolade Sector 2 Sohna Gurgaon | Kothiwala.com",
+    "metaDescription": "Explore Eldeco Accolade, a verified ready-to-move residential project in Sector 2 Sohna, Gurgaon with Kothiwala.com as authorised channel partner."
+  },
+  {
+    "id": 31,
+    "slug": "ireo-pride-park-sector-4-sohna",
+    "title": "IREO Pride Park",
+    "builder": "IREO",
+    "builderSlug": "ireo",
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "locality": "Sector 4 Sohna",
+    "address": "Sector 4, Sohna, Gurgaon",
+    "propertyType": "Residential Plot",
+    "listingCategory": "New Launches",
+    "status": "New Launch",
+    "priceMin": 132000,
+    "priceMax": 132000,
+    "priceLabel": "Rs. 1.32 Lacs Per Sq. Yard*",
+    "configurations": [
+      "118 sq. yd. plot",
+      "128 sq. yd. plot",
+      "179 sq. yd. plot"
+    ],
+    "areaRange": "118 - 179 sq. yd.",
+    "carpetAreaRange": "Plot sizes as per allotment",
+    "superAreaRange": "118 - 179 sq. yd.",
+    "towerCount": "Plotted gated community",
+    "floorRange": "DDJAY low-rise development guidelines",
+    "possessionDate": "New Launch",
+    "reraNumber": "HRERA No. 68 of 2024",
+    "overview": "IREO Pride Park is a verified new-launch plotted community in Sector 4 Sohna, planned for buyers who want to build a personalised home in a calmer South Gurgaon environment. The project combines residential plots, gated security, internal roads, green spaces, and access to the developing Sohna infrastructure corridor.",
+    "projectSummary": "Kothiwala.com is the authorised channel partner for IREO Pride Park. Buyers can connect with Kothiwala for current plot availability, price guidance, DDJAY-related planning details, site visits, payment discussions, and booking coordination. The project is positioned for end-users and investors evaluating Sohna plots with connectivity toward Gurugram-Sohna Elevated Road, Delhi-Mumbai Expressway, KMP Expressway, and IMT Sohna.",
+    "projectPhases": [
+      "Approx. 18.475 acre planned plotted community",
+      "Residential plot sizes from approx. 118 to 179 sq. yd.",
+      "DDJAY low-rise development benefits as per current guidelines",
+      "Stilt plus four floors referenced in supplied project facts, subject to applicable approvals"
+    ],
+    "highlights": [
+      "Located in Sector 4, Sohna",
+      "Prime plotted development in South Gurgaon",
+      "Approx. 18.475 acres of planned land parcel",
+      "Gated community with landscaped greens and internal roads",
+      "Plot sizes from approx. 118 to 179 sq. yd.",
+      "HRERA No. 68 of 2024",
+      "Close to Gurgaon-Sohna Road",
+      "Kothiwala is the authorised channel partner"
+    ],
+    "amenities": [
+      "Landscaped Parks",
+      "Green Zones",
+      "Children's Play Area",
+      "Jogging Track",
+      "Walking Track",
+      "Community Center",
+      "Open Sitting Areas",
+      "Indoor Games Area",
+      "Power Backup for Common Areas",
+      "Gated Entry",
+      "Security Surveillance",
+      "Rainwater Harvesting",
+      "Waste Management"
+    ],
+    "floorPlans": [
+      "Residential plots - approx. 118 sq. yd.",
+      "Residential plots - approx. 128 sq. yd.",
+      "Residential plots - approx. 179 sq. yd.",
+      "Site plan available for plot layout reference"
+    ],
+    "floorPlanImages": [
+      {
+        "title": "IREO Pride Park Site Plan",
+        "image": "/images/ireo-pride-park-site-plan.jpg"
+      }
+    ],
+    "gallery": [
+      "/images/ireo-pride-park-sohna.jpeg",
+      "/images/ireo-pride-park-gallery-1.webp",
+      "/images/ireo-pride-park-gallery-2.webp",
+      "/images/ireo-pride-park-gallery-3.webp",
+      "/images/ireo-pride-park-gallery-4.webp",
+      "/images/ireo-pride-park-location-map.jpg",
+      "/images/ireo-pride-park-site-plan.jpg"
+    ],
+    "locationAdvantages": [
+      "Located in Sector 4, Sohna",
+      "Close proximity to Gurgaon-Sohna Road",
+      "Easy access to Golf Course Extension Road",
+      "Well connected to NH-48 and Southern Peripheral Road",
+      "Approx. 30-35 minutes from Cyber City and Udyog Vihar as supplied",
+      "Near upcoming commercial hubs, IT parks, and industrial zones",
+      "Close to schools, hospitals, malls, and daily-need markets",
+      "Near Gurugram-Sohna Elevated Road connectivity",
+      "Connected toward Delhi-Mumbai Expressway and KMP Expressway corridors",
+      "Relevant for professionals around IMT Sohna"
+    ],
+    "nearbyLandmarks": [
+      "Gurgaon-Sohna Road corridor",
+      "Golf Course Extension Road access",
+      "NH-48 connectivity",
+      "Southern Peripheral Road",
+      "Cyber City - approx. 30-35 min",
+      "Udyog Vihar - approx. 30-35 min",
+      "GD Goenka World School",
+      "KR Mangalam University",
+      "Ryan International School",
+      "SCG Academy"
+    ],
+    "heroImage": "/images/ireo-pride-park-sohna.jpeg",
+    "featured": true,
+    "luxury": false,
+    "newLaunch": true,
+    "readyToMove": false,
+    "verified": true,
+    "authorisedChannelPartner": true,
+    "published": true,
+    "descriptionShort": "Verified new-launch residential plots in Sector 4 Sohna with Kothiwala as authorised channel partner.",
+    "verificationStatus": "Verified property",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for IREO Pride Park. Current plot availability, final price sheet, HRERA reference, payment terms, statutory charges, and booking documentation can be confirmed through the Kothiwala sales team before payment.",
+    "priceUpdatedAt": "Available on request",
+    "availabilityUpdatedAt": "Inventory check available through Kothiwala",
+    "reraCheckedAt": "HRERA No. 68 of 2024 captured",
+    "verifiedBy": "Kothiwala verification desk",
+    "brochureUrl": "#",
+    "paymentPlan": [
+      "Payment plan available on request",
+      "Booking terms to be confirmed through Kothiwala",
+      "Statutory charges, registration, and development charges as applicable"
+    ],
+    "priceList": [
+      {
+        "tower": "IREO Pride Park",
+        "type": "Residential Plot",
+        "unitSuperArea": "118 sq. yd.",
+        "reraCarpetArea": "Plot size as per allotment",
+        "balconyArea": "Not applicable",
+        "parkFacingPrice": "Rs. 1.32 lacs per sq. yd.*",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "Residential plot for personalised home development"
+      },
+      {
+        "tower": "IREO Pride Park",
+        "type": "Residential Plot",
+        "unitSuperArea": "128 sq. yd.",
+        "reraCarpetArea": "Plot size as per allotment",
+        "balconyArea": "Not applicable",
+        "parkFacingPrice": "Rs. 1.32 lacs per sq. yd.*",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "Residential plot under applicable DDJAY development guidelines"
+      },
+      {
+        "tower": "IREO Pride Park",
+        "type": "Residential Plot",
+        "unitSuperArea": "179 sq. yd.",
+        "reraCarpetArea": "Plot size as per allotment",
+        "balconyArea": "Not applicable",
+        "parkFacingPrice": "Rs. 1.32 lacs per sq. yd.*",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "Larger residential plot for independent home planning"
+      }
+    ],
+    "extraCharges": [
+      "Final plot cost depends on size, location, PLC, statutory charges, and availability",
+      "Stamp duty, registration, maintenance, development, and government charges as applicable",
+      "Construction permissions and floor development must follow applicable DDJAY and authority guidelines",
+      "Final booking terms should be reviewed in official documents before payment"
+    ],
+    "paymentPlans": [
+      {
+        "name": "Payment Plan",
+        "rows": [
+          [
+            "Booking amount",
+            "Available on request"
+          ],
+          [
+            "Agreement / allotment-linked demand",
+            "As per official payment schedule"
+          ],
+          [
+            "Final demand and registration",
+            "As per plot allotment, statutory charges, and booking documents"
+          ]
+        ]
+      }
+    ],
+    "notes": [
+      "Kothiwala.com is the authorised channel partner for IREO Pride Park.",
+      "The listing is treated as verified Kothiwala inventory, not demo content.",
+      "Price is stated as Rs. 1.32 lacs per sq. yard* as supplied; final quote depends on plot size, location, charges, and availability.",
+      "HRERA No. 68 of 2024 has been captured from supplied details.",
+      "DDJAY and construction rights should be confirmed through official project documentation before purchase."
+    ],
+    "mapAssets": {
+      "locationMap": {
+        "title": "IREO Pride Park Location Map",
+        "image": "/images/ireo-pride-park-location-map.jpg"
+      },
+      "sitePlan": {
+        "title": "IREO Pride Park Site Plan",
+        "image": "/images/ireo-pride-park-site-plan.jpg"
+      }
+    },
+    "builderContact": "+91 99996 24567",
+    "coordinates": {
+      "lat": 28.2486,
+      "lng": 77.0742
+    },
+    "metaTitle": "IREO Pride Park Sector 4 Sohna | Kothiwala.com",
+    "metaDescription": "Explore IREO Pride Park, verified new-launch residential plots in Sector 4 Sohna with Kothiwala.com as authorised channel partner."
+  },
+  {
+    "id": 32,
+    "slug": "ashiana-mulberry-moments-sector-2-sohna",
+    "title": "Ashiana Mulberry Moments",
+    "builder": "Ashiana Homes",
+    "builderSlug": "ashiana-homes",
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "locality": "Sector 2 Sohna",
+    "address": "Sector 2, Sohna, Gurgaon",
+    "propertyType": "Apartment",
+    "listingCategory": "New Launches",
+    "status": "New Launch",
+    "priceMin": 20400000,
+    "priceMax": 20400000,
+    "priceLabel": "Rs. 2.04 Cr Onwards*",
+    "configurations": [
+      "3 BHK",
+      "3 BHK + SQ",
+      "4 BHK"
+    ],
+    "areaRange": "1,850 sq.ft. onwards",
+    "carpetAreaRange": "1,013 - 1,272 sq.ft. RERA carpet as per selected plan",
+    "superAreaRange": "1,850 sq.ft. onwards",
+    "towerCount": "Phase-wise residential towers",
+    "floorRange": "Tower-wise details available on request",
+    "possessionDate": "New Launch",
+    "reraNumber": "HRERA No. 92 of 2025",
+    "overview": "Ashiana Mulberry Moments is a verified premium residential project in Sector 2 Sohna, South Gurgaon. The project offers luxury 3 bedroom apartments with smart-home features, modern specifications, spacious private sky decks, and a clubhouse-led lifestyle close to K.R. Mangalam University and the Sohna-Gurgaon corridor.",
+    "projectSummary": "Kothiwala.com is the authorised channel partner for Ashiana Mulberry Moments. Buyers can connect with Kothiwala for current availability, price guidance, floor-plan selection, site visits, payment discussions, and booking coordination. The project is positioned for buyers looking for a refined 3BHK address with home automation, premium interiors, and strong South Gurgaon connectivity.",
+    "projectPhases": [
+      "Premium residential project by Ashiana Homes",
+      "RERA-approved project with HRERA No. 92 of 2025",
+      "3 apartments on each floor as supplied",
+      "35,000 sq.ft. clubhouse referenced in supplied project facts",
+      "Terrace garden and Aravalli viewing decks referenced in supplied facts"
+    ],
+    "highlights": [
+      "Home automation system",
+      "IGBC Gold certified project as supplied",
+      "Digital main door locks and video door phones",
+      "3 apartments on each floor",
+      "22 x 8 ft private sky decks",
+      "Modular kitchen with chimney, hob, microwave and geyser provision as supplied",
+      "Wooden flooring in all bedrooms",
+      "35,000 sq.ft. clubhouse with modern amenities",
+      "Indoor badminton court",
+      "Spa zone with therapy room, jacuzzi tub and steam room",
+      "Terrace garden on 20th floor",
+      "Aravalli viewing decks on 19th floor",
+      "Home theatre with recliner seats",
+      "HRERA No. 92 of 2025"
+    ],
+    "amenities": [
+      "Reading Lounges",
+      "TV and Multimedia Rooms",
+      "Senior-friendly Dining Spaces",
+      "Card and Board Game Areas",
+      "Multi-activity Zones",
+      "Open Green Parks",
+      "Landscaped Gardens",
+      "Community Sit-outs",
+      "Senior-exclusive Zones",
+      "Reflexology Pathways",
+      "Temple Area",
+      "Outdoor Fitness Stations",
+      "24x7 Water Backup",
+      "Power Backup",
+      "High-speed Elevators",
+      "Professional Facility Management",
+      "Housekeeping Services",
+      "Indoor Badminton Court",
+      "Swimming Pool",
+      "Unisex Salon",
+      "Banquet Hall",
+      "Cafe"
+    ],
+    "floorPlans": [
+      "Prima - 3 BHK + 3T",
+      "Prima right wing unit plan",
+      "Magna - 3 BHK + 3T + SQ",
+      "Ultima - 3 BHK + 3T + SQ"
+    ],
+    "floorPlanImages": [
+      {
+        "title": "Prima - 3 BHK + 3T",
+        "image": "/images/ashiana-mulberry-moments-prima-3bhk-3t.jpg"
+      },
+      {
+        "title": "Magna - 3 BHK + 3T + SQ",
+        "image": "/images/ashiana-mulberry-moments-magna-3bhk-3t-sq.jpg"
+      },
+      {
+        "title": "Prima Unit Plan - Right Wing",
+        "image": "/images/ashiana-mulberry-moments-prima-right-wing.jpg"
+      },
+      {
+        "title": "Ultima - 3 BHK + 3T + SQ",
+        "image": "/images/ashiana-mulberry-moments-ultima-3bhk-3t-sq.jpg"
+      }
+    ],
+    "gallery": [
+      "/images/ashiana-mulberry-moments-sohna.webp",
+      "/images/ashiana-mulberry-moments-overview.webp",
+      "/images/ashiana-mulberry-moments-gallery-1.webp",
+      "/images/ashiana-mulberry-moments-gallery-2.webp",
+      "/images/ashiana-mulberry-moments-highlights.webp",
+      "/images/ashiana-mulberry-moments-location-map.jpg",
+      "/images/ashiana-mulberry-moments-site-plan.jpg"
+    ],
+    "locationAdvantages": [
+      "Opposite K.R. Mangalam University",
+      "Bang on Sohna Road",
+      "Approx. 15 minutes from Rajiv Chowk as supplied",
+      "A few minutes' drive to Airia Mall, WorldMark, and nearby shopping destinations",
+      "Close to Delhi-Mumbai Industrial Corridor",
+      "IMT Sohna approx. 5 minutes as supplied",
+      "Airport approx. 40 minutes as supplied",
+      "Cyber City approx. 15 minutes as supplied",
+      "Well connected to KMP Expressway",
+      "Main Sohna-Gurgaon Highway access"
+    ],
+    "nearbyLandmarks": [
+      "K.R. Mangalam University - opposite",
+      "IMT Sohna - approx. 5 min",
+      "Rajiv Chowk - approx. 15 min",
+      "Airia Mall",
+      "WorldMark",
+      "Delhi-Mumbai Industrial Corridor",
+      "KMP Expressway",
+      "Airport - approx. 40 min"
+    ],
+    "heroImage": "/images/ashiana-mulberry-moments-sohna.webp",
+    "featured": true,
+    "luxury": true,
+    "newLaunch": true,
+    "readyToMove": false,
+    "verified": true,
+    "authorisedChannelPartner": true,
+    "published": true,
+    "descriptionShort": "Verified premium 3BHK new-launch apartments in Sector 2 Sohna with Kothiwala as authorised channel partner.",
+    "verificationStatus": "Verified property",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for Ashiana Mulberry Moments. Current availability, final price sheet, HRERA reference, payment terms, statutory charges, and booking documentation can be confirmed through the Kothiwala sales team before payment.",
+    "priceUpdatedAt": "Available on request",
+    "availabilityUpdatedAt": "Inventory check available through Kothiwala",
+    "reraCheckedAt": "HRERA No. 92 of 2025 captured",
+    "verifiedBy": "Kothiwala verification desk",
+    "brochureUrl": "#",
+    "paymentPlan": [
+      "Payment plan available on request",
+      "Booking terms to be confirmed through Kothiwala",
+      "Taxes, stamp duty, maintenance, and statutory charges as applicable"
+    ],
+    "priceList": [
+      {
+        "tower": "Ashiana Mulberry Moments",
+        "type": "Prima - 3 BHK + 3T",
+        "unitSuperArea": "1,850 sq.ft. onwards",
+        "reraCarpetArea": "1,013 sq.ft.",
+        "balconyArea": "233 sq.ft.",
+        "parkFacingPrice": "Rs. 2.04 Cr onwards*",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "3 bedroom apartment with 3 toilets, drawing/dining, kitchen, utility and balconies"
+      },
+      {
+        "tower": "Ashiana Mulberry Moments",
+        "type": "Magna - 3 BHK + 3T + SQ",
+        "unitSuperArea": "Available on request",
+        "reraCarpetArea": "1,227 sq.ft.",
+        "balconyArea": "294 sq.ft.",
+        "parkFacingPrice": "Available on request",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "3 bedroom apartment with 3 toilets, servant quarter, drawing/dining, kitchen, utility and balconies"
+      },
+      {
+        "tower": "Ashiana Mulberry Moments",
+        "type": "Ultima - 3 BHK + 3T + SQ",
+        "unitSuperArea": "Available on request",
+        "reraCarpetArea": "1,272 sq.ft.",
+        "balconyArea": "295 sq.ft.",
+        "parkFacingPrice": "Available on request",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "Large-format 3 bedroom apartment with servant quarter and premium deck spaces"
+      }
+    ],
+    "extraCharges": [
+      "Final unit cost depends on configuration, floor, view, PLC, statutory charges, and availability",
+      "Stamp duty, registration, maintenance, IFMS, taxes, and government charges as applicable",
+      "Specifications, smart-home features, appliances, and inclusions should be matched with official booking documents",
+      "Final booking terms should be reviewed before payment"
+    ],
+    "paymentPlans": [
+      {
+        "name": "Payment Plan",
+        "rows": [
+          [
+            "Booking amount",
+            "Available on request"
+          ],
+          [
+            "Agreement / construction-linked demand",
+            "As per official payment schedule"
+          ],
+          [
+            "Final demand and possession",
+            "As per official statement and statutory charges"
+          ]
+        ]
+      }
+    ],
+    "notes": [
+      "Kothiwala.com is the authorised channel partner for Ashiana Mulberry Moments.",
+      "The listing is treated as verified Kothiwala inventory, not demo content.",
+      "Price is stated as Rs. 2.04 Cr onwards* as supplied; final quote depends on unit, floor, view, charges, and availability.",
+      "HRERA No. 92 of 2025 has been captured from supplied details.",
+      "All specifications, automation features, appliances, and amenities should be confirmed in official documents before booking."
+    ],
+    "mapAssets": {
+      "locationMap": {
+        "title": "Ashiana Mulberry Moments Location Map",
+        "image": "/images/ashiana-mulberry-moments-location-map.jpg"
+      },
+      "sitePlan": {
+        "title": "Ashiana Mulberry Moments Site Plan",
+        "image": "/images/ashiana-mulberry-moments-site-plan.jpg"
+      }
+    },
+    "builderContact": "+91 99996 24567",
+    "coordinates": {
+      "lat": 28.2476,
+      "lng": 77.0659
+    },
+    "metaTitle": "Ashiana Mulberry Moments Sector 2 Sohna | Kothiwala.com",
+    "metaDescription": "Explore Ashiana Mulberry Moments, verified premium 3BHK new-launch apartments in Sector 2 Sohna with Kothiwala.com as authorised channel partner."
+  },
+  {
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "featured": true,
+    "verified": true,
+    "authorisedChannelPartner": true,
+    "published": true,
+    "verificationStatus": "Verified property",
+    "priceUpdatedAt": "Available on request",
+    "availabilityUpdatedAt": "Inventory check available through Kothiwala",
+    "verifiedBy": "Kothiwala verification desk",
+    "brochureUrl": "#",
+    "builderContact": "+91 99996 24567",
+    "id": 33,
+    "slug": "lion-infra-green-valley-sector-35-sohna",
+    "title": "Lion Infra Green Valley",
+    "builder": "Lion Infra Developers",
+    "builderSlug": "lion-infra-developers",
+    "locality": "Sector 35 Sohna",
+    "address": "Sector 35, Sohna, Gurgaon",
+    "propertyType": "Residential Plot",
+    "listingCategory": "Ready to Move",
+    "status": "Ready to Move",
+    "priceMin": 14700000,
+    "priceMax": 16900000,
+    "priceLabel": "Rs. 1 Lakh / Sq. Yard*",
+    "configurations": [
+      "147 sq. yards",
+      "169 sq. yards",
+      "DDJAY Plots"
+    ],
+    "areaRange": "147 - 169 sq. yards",
+    "carpetAreaRange": "Plot sizes as per selected allotment",
+    "superAreaRange": "147 - 169 sq. yards",
+    "towerCount": "225 plots as supplied",
+    "floorRange": "Basement and terrace rights subject to DDJAY and official approvals",
+    "possessionDate": "Ready to Move",
+    "reraNumber": "HRERA No. 45 of 2019",
+    "overview": "Lion Infra Green Valley is a verified ready-to-move plotted community in Sector 35 Sohna, planned for buyers who want an independent home address in South Gurgaon with gated access, green surroundings, and DDJAY-linked flexibility.",
+    "projectSummary": "Kothiwala.com is the authorised channel partner for Lion Infra Green Valley. Buyers can connect with Kothiwala for plot availability, latest price guidance, site visits, DDJAY planning details, documentation support, and booking coordination.",
+    "projectPhases": [
+      "12.5-acre plotted community as supplied",
+      "225 plots with 40 plots allocated to Trehan Group as supplied",
+      "Ready open park and sports amenities referenced in supplied facts",
+      "Located opposite Central Park Flower Valley and Godrej Nature Plus",
+      "HRERA No. 45 of 2019 captured from supplied details"
+    ],
+    "highlights": [
+      "Fully gated society",
+      "Luxury clubhouse with gym, spa, sauna bath, and indoor games as supplied",
+      "Ready 1.5-acre open park",
+      "Kids play area and open gym",
+      "24x7 security system",
+      "100 percent power backup as supplied",
+      "Tennis court, cricket net, and badminton court",
+      "Evergreen landscaping",
+      "Rainwater harvesting through recharge pits",
+      "Meticulously planned layout zoning",
+      "Elevated corridor access for smoother travel"
+    ],
+    "amenities": [
+      "4-Level Clubhouse",
+      "Gym",
+      "Spa",
+      "Sauna Bath",
+      "Indoor Games",
+      "Open Park",
+      "Kids Play Area",
+      "Open Gym",
+      "Tennis Court",
+      "Cricket Net",
+      "Badminton Court",
+      "Jogging Track",
+      "Open Amphitheatre",
+      "24x7 Security",
+      "Power Backup",
+      "Rainwater Harvesting",
+      "Landscaped Greens"
+    ],
+    "floorPlans": [
+      "147 sq. yards plot",
+      "169 sq. yards plot",
+      "DDJAY plotted layout"
+    ],
+    "floorPlanImages": [],
+    "gallery": [
+      "/images/lion-infra-green-valley-sector-35-sohna.jpg",
+      "/images/lion-infra-green-valley-sector-35-sohna-location-map.webp",
+      "/images/lion-infra-green-valley-sector-35-sohna-site-plan.webp"
+    ],
+    "locationAdvantages": [
+      "Schools and universities including G.D. Goenka, Pathways School, and K.R. Mangalam nearby",
+      "Opposite Central Park Flower Valley and Godrej Nature Plus",
+      "Bang on Sohna Road and Delhi Mumbai Industrial Corridor as supplied",
+      "Approx. 13 minutes to NH-8 and Rajiv Chowk as supplied",
+      "Approx. 40 minutes to IGI Airport as supplied",
+      "Direct connectivity to Golf Course Road Extension and Peripheral Road",
+      "Close to healthcare, malls, schools, and Gurgaon commercial hubs"
+    ],
+    "nearbyLandmarks": [
+      "Central Park Flower Valley - opposite",
+      "Godrej Nature Plus - opposite",
+      "G.D. Goenka University",
+      "K.R. Mangalam University",
+      "KIIT College of Engineering",
+      "NH-8 and Rajiv Chowk - approx. 13 min",
+      "IGI Airport - approx. 40 min"
+    ],
+    "heroImage": "/images/lion-infra-green-valley-sector-35-sohna.jpg",
+    "luxury": false,
+    "newLaunch": false,
+    "readyToMove": true,
+    "descriptionShort": "Verified ready-to-move DDJAY plotted community in Sector 35 Sohna with Kothiwala as authorised channel partner.",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for Lion Infra Green Valley. Current plot availability, final price quote, HRERA reference, payment terms, statutory charges, and booking documentation can be confirmed through the Kothiwala sales team before payment.",
+    "reraCheckedAt": "HRERA No. 45 of 2019 captured",
+    "paymentPlan": [
+      "Payment plan available on request",
+      "Booking terms to be confirmed through Kothiwala",
+      "Taxes, stamp duty, registration, maintenance, and statutory charges as applicable"
+    ],
+    "priceList": [
+      {
+        "tower": "Lion Infra Green Valley",
+        "type": "Plot",
+        "unitSuperArea": "147 - 169 sq. yards",
+        "reraCarpetArea": "Plot area as per allotment",
+        "balconyArea": "Not applicable",
+        "parkFacingPrice": "Rs. 1 Lakh / Sq. Yard*",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "Residential plot under DDJAY-linked plotted development"
+      }
+    ],
+    "extraCharges": [
+      "Limited-time offer and discounts are subject to current availability and written confirmation",
+      "Final quote depends on plot size, location, PLC, statutory charges, and booking terms",
+      "Stamp duty, registration, maintenance, taxes, and government charges as applicable",
+      "Construction rights and DDJAY benefits should be verified from official project documents before purchase"
+    ],
+    "paymentPlans": [
+      {
+        "name": "Payment Plan",
+        "rows": [
+          [
+            "Booking amount",
+            "Available on request"
+          ],
+          [
+            "Allotment / agreement demand",
+            "As per official payment schedule"
+          ],
+          [
+            "Final demand and registration",
+            "As per plot allotment, statutory charges, and booking documents"
+          ]
+        ]
+      }
+    ],
+    "notes": [
+      "Kothiwala.com is the authorised channel partner for Lion Infra Green Valley.",
+      "The listing is treated as verified Kothiwala inventory, not demo content.",
+      "Price is stated as Rs. 1 Lakh per sq. yard* as supplied; final quote depends on plot size, location, charges, and availability.",
+      "HRERA No. 45 of 2019 has been captured from supplied details."
+    ],
+    "mapAssets": {
+      "locationMap": {
+        "title": "Lion Infra Green Valley Location Map",
+        "image": "/images/lion-infra-green-valley-sector-35-sohna-location-map.webp"
+      },
+      "sitePlan": {
+        "title": "Lion Infra Green Valley Site Plan",
+        "image": "/images/lion-infra-green-valley-sector-35-sohna-site-plan.webp"
+      }
+    },
+    "coordinates": {
+      "lat": 28.2369,
+      "lng": 77.0677
+    },
+    "metaTitle": "Lion Infra Green Valley Sector 35 Sohna | Kothiwala.com",
+    "metaDescription": "Explore Lion Infra Green Valley, verified ready-to-move DDJAY residential plots in Sector 35 Sohna with Kothiwala.com as authorised channel partner."
+  },
+  {
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "featured": true,
+    "verified": true,
+    "authorisedChannelPartner": true,
+    "published": true,
+    "verificationStatus": "Verified property",
+    "priceUpdatedAt": "Available on request",
+    "availabilityUpdatedAt": "Inventory check available through Kothiwala",
+    "verifiedBy": "Kothiwala verification desk",
+    "brochureUrl": "#",
+    "builderContact": "+91 99996 24567",
+    "id": 34,
+    "slug": "ashiana-mulberry-blossom-sector-2-sohna",
+    "title": "Ashiana Mulberry Blossom",
+    "builder": "Ashiana Homes",
+    "builderSlug": "ashiana-homes",
+    "locality": "Sector 2 Sohna",
+    "address": "Sohna - Gurgaon Road, Sohna Rural, Haryana 122103",
+    "propertyType": "Apartment",
+    "listingCategory": "Under Construction",
+    "status": "Under Construction",
+    "priceMin": 10000000,
+    "priceMax": 16000000,
+    "priceLabel": "Rs. 1.0 Cr Onwards*",
+    "configurations": [
+      "2 BHK",
+      "2 BHK + Study",
+      "3 BHK"
+    ],
+    "areaRange": "1,210 - 1,730 sq.ft.",
+    "carpetAreaRange": "697.83 - 994.16 sq.ft. carpet as per selected plan",
+    "superAreaRange": "1,210 - 1,730 sq.ft.",
+    "towerCount": "Phase-wise residential towers",
+    "floorRange": "Only 4 apartments per floor as supplied",
+    "possessionDate": "Under Construction",
+    "reraNumber": "HRERA No. 22 of 2018/7(3)/43/2024/03",
+    "overview": "Ashiana Mulberry Blossom is a verified under-construction residential address in Sector 2 Sohna, planned around 2 and 3 bedroom homes, open green spaces, a large clubhouse, and easy access to the Sohna-Gurgaon corridor.",
+    "projectSummary": "Kothiwala.com is the authorised channel partner for Ashiana Mulberry Blossom. Buyers can connect with Kothiwala for current availability, latest price guidance, floor-plan selection, site visits, payment discussions, and booking coordination.",
+    "projectPhases": [
+      "Located near KR Mangalam University and GD Goenka World School as supplied",
+      "2 BHK, 2 BHK + Study, and 3 BHK apartments",
+      "35,000 sq.ft. clubhouse referenced in supplied facts",
+      "Only 4 apartments per floor as supplied",
+      "Gold-rated environment permission referenced in supplied facts"
+    ],
+    "highlights": [
+      "Large windows and balconies",
+      "Extra-height furnished building entrance lobby",
+      "Multi-level security",
+      "Professional facility management",
+      "Homes designed for natural light and ventilation",
+      "Only 4 apartments per floor",
+      "Clubhouse with gym, pool table, kids zone, lounge, home theatre, and sports facilities",
+      "Two swimming pools as supplied",
+      "Terrace party lawn and banquet hall",
+      "Modular kitchen with hob as supplied",
+      "Wooden flooring in main bedroom as supplied",
+      "HRERA No. 22 of 2018/7(3)/43/2024/03"
+    ],
+    "amenities": [
+      "OXY Rich Zones in Clubhouse",
+      "Yoga Room",
+      "Cycling",
+      "Open-to-sky Fitness Stations",
+      "Cricket Net",
+      "Meditation Area",
+      "Steam and Massage Room",
+      "Kids Play Zone",
+      "Tennis Court",
+      "Mini Theatre",
+      "Festival Pavilion",
+      "Pet Park",
+      "Swimming Pool",
+      "Banquet Hall",
+      "Home Theatre",
+      "Kids Zone",
+      "Lounge",
+      "Clubhouse"
+    ],
+    "floorPlans": [
+      "2 BHK - 1,210 sq.ft.",
+      "2 BHK + Study - 1,465 sq.ft.",
+      "3 BHK - 1,730 sq.ft."
+    ],
+    "floorPlanImages": [
+      {
+        "title": "2 BHK - 1,210 sq.ft.",
+        "image": "/images/ashiana-mulberry-blossom-2bhk-1210.jpg"
+      },
+      {
+        "title": "2 BHK + Study - 1,465 sq.ft.",
+        "image": "/images/ashiana-mulberry-blossom-2bhk-study-1465.jpg"
+      },
+      {
+        "title": "3 BHK - 1,730 sq.ft.",
+        "image": "/images/ashiana-mulberry-blossom-3bhk-1730.jpg"
+      }
+    ],
+    "gallery": [
+      "/images/ashiana-mulberry-blossom-sohna.jpg",
+      "/images/ashiana-mulberry-blossom-2bhk-1210.jpg",
+      "/images/ashiana-mulberry-blossom-2bhk-study-1465.jpg",
+      "/images/ashiana-mulberry-blossom-3bhk-1730.jpg",
+      "/images/ashiana-mulberry-blossom-location-map.jpeg",
+      "/images/ashiana-mulberry-blossom-master-plan.jpg"
+    ],
+    "locationAdvantages": [
+      "Approx. 5 minutes from Mumbai Expressway as supplied",
+      "Approx. 5 minutes from IMT Sohna as supplied",
+      "Approx. 8 minutes from KMP Expressway as supplied",
+      "Approx. 10 minutes from Airia Mall as supplied",
+      "Approx. 15 minutes from Vatika Chowk as supplied",
+      "Approx. 18 minutes from Rajiv Chowk as supplied",
+      "Approx. 20 minutes from Medanta Hospital as supplied",
+      "Approx. 28 minutes from HUDA Metro Station as supplied",
+      "Approx. 35 minutes from Cyber City as supplied",
+      "Approx. 40 minutes from IGI Airport as supplied"
+    ],
+    "nearbyLandmarks": [
+      "KR Mangalam University",
+      "GD Goenka World School",
+      "IMT Sohna",
+      "Airia Mall",
+      "Vatika Chowk",
+      "Rajiv Chowk",
+      "Medanta Hospital",
+      "Cyber City",
+      "IGI Airport"
+    ],
+    "heroImage": "/images/ashiana-mulberry-blossom-sohna.jpg",
+    "luxury": false,
+    "newLaunch": false,
+    "readyToMove": false,
+    "descriptionShort": "Verified under-construction 2 and 3 BHK apartments in Sector 2 Sohna with Kothiwala as authorised channel partner.",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for Ashiana Mulberry Blossom. Current availability, final price sheet, HRERA reference, payment terms, statutory charges, and booking documentation can be confirmed through the Kothiwala sales team before payment.",
+    "reraCheckedAt": "HRERA reference captured from supplied details",
+    "paymentPlan": [
+      "Payment plan available on request",
+      "Booking terms to be confirmed through Kothiwala",
+      "Taxes, stamp duty, maintenance, and statutory charges as applicable"
+    ],
+    "priceList": [
+      {
+        "tower": "Ashiana Mulberry Blossom",
+        "type": "2 BHK - 3 BHK + 3T",
+        "unitSuperArea": "1,210 - 1,730 sq.ft.",
+        "reraCarpetArea": "697.83 - 994.16 sq.ft.",
+        "balconyArea": "194.18 - 269.10 sq.ft.",
+        "parkFacingPrice": "Rs. 1 - 1.6 Cr onwards*",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "2 and 3 bedroom apartments with living, dining, kitchen, toilets, and balconies"
+      }
+    ],
+    "extraCharges": [
+      "Limited-time offer and discounts are subject to current availability and written confirmation",
+      "Final quote depends on unit size, floor, view, PLC, statutory charges, and booking terms",
+      "Stamp duty, registration, maintenance, taxes, and government charges as applicable",
+      "Specifications and inclusions should be confirmed in official booking documents before payment"
+    ],
+    "paymentPlans": [
+      {
+        "name": "Payment Plan",
+        "rows": [
+          [
+            "Booking amount",
+            "Available on request"
+          ],
+          [
+            "Construction-linked demand",
+            "As per official payment schedule"
+          ],
+          [
+            "Final demand and possession",
+            "As per official statement and statutory charges"
+          ]
+        ]
+      }
+    ],
+    "notes": [
+      "Kothiwala.com is the authorised channel partner for Ashiana Mulberry Blossom.",
+      "The listing is treated as verified Kothiwala inventory, not demo content.",
+      "Price is stated as Rs. 1.0 Cr onwards* as supplied; final quote depends on unit, floor, view, charges, and availability.",
+      "HRERA reference has been captured from supplied details."
+    ],
+    "mapAssets": {
+      "locationMap": {
+        "title": "Ashiana Mulberry Blossom Location Map",
+        "image": "/images/ashiana-mulberry-blossom-location-map.jpeg"
+      },
+      "sitePlan": {
+        "title": "Ashiana Mulberry Blossom Master Plan",
+        "image": "/images/ashiana-mulberry-blossom-master-plan.jpg"
+      }
+    },
+    "coordinates": {
+      "lat": 28.2472,
+      "lng": 77.0654
+    },
+    "metaTitle": "Ashiana Mulberry Blossom Sector 2 Sohna | Kothiwala.com",
+    "metaDescription": "Explore Ashiana Mulberry Blossom, verified under-construction 2 and 3 BHK apartments in Sector 2 Sohna with Kothiwala.com as authorised channel partner."
+  },
+  {
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "featured": true,
+    "verified": true,
+    "authorisedChannelPartner": true,
+    "published": true,
+    "verificationStatus": "Verified property",
+    "priceUpdatedAt": "Available on request",
+    "availabilityUpdatedAt": "Inventory check available through Kothiwala",
+    "verifiedBy": "Kothiwala verification desk",
+    "brochureUrl": "#",
+    "builderContact": "+91 99996 24567",
+    "id": 35,
+    "slug": "godrej-serenity-sector-33-sohna",
+    "title": "Godrej Serenity",
+    "builder": "Godrej Properties",
+    "builderSlug": "godrej-properties",
+    "locality": "Sector 33 Sohna",
+    "address": "Sohna - Gurgaon Road, Sector 33, Gurugram, Haryana",
+    "propertyType": "Apartment",
+    "listingCategory": "Under Construction",
+    "status": "Under Construction",
+    "priceMin": 9559000,
+    "priceMax": 17900000,
+    "priceLabel": "Rs. 95.59 Lakh Onwards*",
+    "configurations": [
+      "2 BHK",
+      "2 BHK + XL",
+      "3 BHK",
+      "3 BHK + Utility"
+    ],
+    "areaRange": "1,300 - 1,996 sq.ft.",
+    "carpetAreaRange": "Configuration-wise details available on request",
+    "superAreaRange": "1,300 - 1,996 sq.ft.",
+    "towerCount": "Godrej Nature Plus tower inventory",
+    "floorRange": "Tower-wise details available on request",
+    "possessionDate": "Under Construction",
+    "reraNumber": "RERA details available on request",
+    "overview": "Godrej Serenity is a verified under-construction residential project in Sector 33 Sohna, offering 2 and 3 bedroom luxury apartments planned around fresh-air technology, landscaped greens, wellness amenities, and South Gurgaon connectivity.",
+    "projectSummary": "Kothiwala.com is the authorised channel partner for Godrej Serenity. Buyers can connect with Kothiwala for current availability, latest price guidance, site visits, payment-plan details, floor-plan guidance, and booking coordination.",
+    "projectPhases": [
+      "Located within the Godrej Nature Plus ecosystem as supplied",
+      "18.7-acre land parcel referenced in supplied facts",
+      "5.7 acres of green area as supplied",
+      "More than 40 wellness features referenced in supplied facts",
+      "17,500 sq.ft. clubhouse referenced in supplied facts"
+    ],
+    "highlights": [
+      "5.7 acres of green area",
+      "92,000 sq.ft. club amenity space as supplied",
+      "Virus-free homes concept as supplied",
+      "1-tap drinking water as supplied",
+      "CTFA fresh-air technology as supplied",
+      "Weather-controlled smart water taps as supplied",
+      "5-acre central garden",
+      "800+ trees",
+      "40+ wellness activities",
+      "Garden-facing and sun-filled home planning"
+    ],
+    "amenities": [
+      "Yoga Deck",
+      "Meditation Room",
+      "Reflexology Path",
+      "Fragrance Pathway",
+      "Jogging Track",
+      "Cycling Track",
+      "Nature Trail",
+      "Spa",
+      "Sauna",
+      "Workout Center",
+      "Organic Cafe",
+      "Social Plaza",
+      "Amphitheatre",
+      "Celebration Lawn",
+      "Koi Pond",
+      "Bird Feeding Zone",
+      "Hammock Zone",
+      "Themed Gardens",
+      "Gymnasium",
+      "Juice Bar",
+      "Interactive Fountain",
+      "Wading Pool",
+      "Mini Theatre",
+      "Tennis Court",
+      "Cricket",
+      "Basketball",
+      "Badminton",
+      "Skating",
+      "Swimming Pool",
+      "Water Volleyball",
+      "Dance Academy"
+    ],
+    "floorPlans": [
+      "2 BHK Type A - 1,311 sq.ft.",
+      "2 BHK Type B - 1,406 sq.ft.",
+      "2 BHK Type C - 1,383 sq.ft.",
+      "3 BHK - 1,640 sq.ft.",
+      "3 BHK Type B - 1,671 sq.ft.",
+      "3 BHK + Utility - 1,996 sq.ft."
+    ],
+    "floorPlanImages": [],
+    "gallery": [
+      "/images/godrej-serenity-gurgaon.png",
+      "/images/godrej-serenity-location-map.jpg",
+      "/images/godrej-serenity-master-plan.jpg"
+    ],
+    "locationAdvantages": [
+      "Approx. 35 minutes from IGI Airport as supplied",
+      "Approx. 10 minutes from Golf Course Extension Road as supplied",
+      "Located in the foothills of Aravalli",
+      "Retail, education, healthcare, and hotels nearby",
+      "Connectivity to NH-8 through upcoming elevated corridor from Rajiv Chowk as supplied",
+      "Close to Vatika Chowk and SPR",
+      "Near GD Goenka World School, KR Mangalam University, Ryan International School, and Pathways World School",
+      "Access toward Gurgaon, Delhi, and Manesar"
+    ],
+    "nearbyLandmarks": [
+      "Golf Course Extension Road - approx. 10 min",
+      "IGI Airport - approx. 35 min",
+      "Vatika Chowk",
+      "SPR",
+      "Max Hospital",
+      "Fortis Hospital",
+      "GD Goenka World School",
+      "KR Mangalam University",
+      "Ryan International School",
+      "Pathways World School"
+    ],
+    "heroImage": "/images/godrej-serenity-gurgaon.png",
+    "luxury": true,
+    "newLaunch": false,
+    "readyToMove": false,
+    "descriptionShort": "Verified under-construction wellness-led apartments in Sector 33 Sohna with Kothiwala as authorised channel partner.",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for Godrej Serenity. Current availability, final price sheet, RERA reference, payment terms, statutory charges, and booking documentation can be confirmed through the Kothiwala sales team before payment.",
+    "reraCheckedAt": "Available on request",
+    "paymentPlan": [
+      "Payment plan available on request",
+      "Booking terms to be confirmed through Kothiwala",
+      "Taxes, stamp duty, maintenance, and statutory charges as applicable"
+    ],
+    "priceList": [
+      {
+        "tower": "Godrej Serenity",
+        "type": "2 BHK Type A",
+        "unitSuperArea": "1,311 sq.ft.",
+        "reraCarpetArea": "Available on request",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "Rs. 1.04 Cr all inclusive",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "2 bedroom apartment"
+      },
+      {
+        "tower": "Godrej Serenity",
+        "type": "2 BHK Type B",
+        "unitSuperArea": "1,406 sq.ft.",
+        "reraCarpetArea": "Available on request",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "Rs. 1.12 Cr all inclusive",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "2 bedroom apartment"
+      },
+      {
+        "tower": "Godrej Serenity",
+        "type": "2 BHK Type C",
+        "unitSuperArea": "1,383 sq.ft.",
+        "reraCarpetArea": "Available on request",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "Rs. 1.10 Cr all inclusive",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "2 bedroom apartment"
+      },
+      {
+        "tower": "Godrej Serenity",
+        "type": "3 BHK",
+        "unitSuperArea": "1,640 sq.ft.",
+        "reraCarpetArea": "Available on request",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "Rs. 1.31 Cr all inclusive",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "3 bedroom apartment"
+      },
+      {
+        "tower": "Godrej Serenity",
+        "type": "3 BHK Type B",
+        "unitSuperArea": "1,671 sq.ft.",
+        "reraCarpetArea": "Available on request",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "Rs. 1.50 Cr all inclusive",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "3 bedroom apartment"
+      },
+      {
+        "tower": "Godrej Serenity",
+        "type": "3 BHK + Utility",
+        "unitSuperArea": "1,996 sq.ft.",
+        "reraCarpetArea": "Available on request",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "Rs. 1.79 Cr all inclusive",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "3 bedroom apartment with utility"
+      }
+    ],
+    "extraCharges": [
+      "Final quote depends on unit size, floor, view, PLC, statutory charges, and booking terms",
+      "Stamp duty, registration, maintenance, taxes, and government charges as applicable",
+      "Wellness features, CTFA technology, inclusions, and specifications should be confirmed in official booking documents",
+      "Current RERA details to be confirmed through Kothiwala before booking"
+    ],
+    "paymentPlans": [
+      {
+        "name": "Payment Plan",
+        "rows": [
+          [
+            "Booking amount",
+            "Available on request"
+          ],
+          [
+            "Construction-linked demand",
+            "As per official payment schedule"
+          ],
+          [
+            "Final demand and possession",
+            "As per official statement and statutory charges"
+          ]
+        ]
+      }
+    ],
+    "notes": [
+      "Kothiwala.com is the authorised channel partner for Godrej Serenity.",
+      "The listing is treated as verified Kothiwala inventory, not demo content.",
+      "Price is stated as Rs. 95.59 Lakh onwards* as supplied; final quote depends on unit, floor, view, charges, and availability.",
+      "RERA and current approvals can be confirmed through Kothiwala before payment."
+    ],
+    "mapAssets": {
+      "locationMap": {
+        "title": "Godrej Serenity Location Map",
+        "image": "/images/godrej-serenity-location-map.jpg"
+      },
+      "sitePlan": {
+        "title": "Godrej Serenity Master Plan",
+        "image": "/images/godrej-serenity-master-plan.jpg"
+      }
+    },
+    "coordinates": {
+      "lat": 28.2388,
+      "lng": 77.0648
+    },
+    "metaTitle": "Godrej Serenity Sector 33 Sohna | Kothiwala.com",
+    "metaDescription": "Explore Godrej Serenity, verified under-construction 2 and 3 BHK wellness apartments in Sector 33 Sohna with Kothiwala.com as authorised channel partner."
+  },
+  {
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "featured": true,
+    "verified": true,
+    "authorisedChannelPartner": true,
+    "published": true,
+    "verificationStatus": "Verified property",
+    "priceUpdatedAt": "Available on request",
+    "availabilityUpdatedAt": "Inventory check available through Kothiwala",
+    "verifiedBy": "Kothiwala verification desk",
+    "brochureUrl": "#",
+    "builderContact": "+91 99996 24567",
+    "id": 36,
+    "slug": "ashiana-anmol-sector-33-sohna",
+    "title": "Ashiana Anmol",
+    "builder": "Ashiana Homes",
+    "builderSlug": "ashiana-homes",
+    "locality": "Sector 33 Sohna",
+    "address": "Sohna Road, Sector 33, Sohna, Haryana 122102",
+    "propertyType": "Apartment",
+    "listingCategory": "Under Construction",
+    "status": "Under Construction",
+    "priceMin": 7802000,
+    "priceMax": 12500000,
+    "priceLabel": "Rs. 78.02 Lakh Onwards",
+    "configurations": [
+      "2 BHK",
+      "3 BHK"
+    ],
+    "areaRange": "1,275 - 1,960 sq.ft.",
+    "carpetAreaRange": "791 - 1,268 sq.ft. as per selected plan",
+    "superAreaRange": "1,275 - 1,960 sq.ft.",
+    "towerCount": "14 towers as supplied",
+    "floorRange": "G + 14 floors",
+    "possessionDate": "Under Construction",
+    "reraNumber": "HARERA: 26 of 2017 and 57 of 2019",
+    "overview": "Ashiana Anmol is a verified family-focused residential project in Sector 33 Sohna, designed around kid-centric spaces, landscaped greens, learning zones, sports amenities, and practical 2 and 3 bedroom homes.",
+    "projectSummary": "Kothiwala.com is the authorised channel partner for Ashiana Anmol. Buyers can connect with Kothiwala for current availability, latest price guidance, floor-plan selection, site visits, payment discussions, and booking coordination.",
+    "projectPhases": [
+      "13.33-acre development as supplied",
+      "Kid-centric community planning with Live and Learn programming as supplied",
+      "G + 14 floor high-rise apartments",
+      "14 towers and 918 units referenced in supplied facts",
+      "HARERA references captured from supplied details"
+    ],
+    "highlights": [
+      "Kid-centric homes focused on learning and confidence",
+      "Live and Learn programming referenced in supplied facts",
+      "Landscaped greens, water bodies, and walking trails",
+      "4 apartments on each floor as supplied",
+      "Large balconies",
+      "24x7 security with guards",
+      "CCTV and intercom facility",
+      "Modular kitchen as supplied",
+      "Open and basement parking",
+      "Power backup and piped LPG gas"
+    ],
+    "amenities": [
+      "G + 14 Floors",
+      "24x7 Security",
+      "CCTV Facility",
+      "Intercom Facility",
+      "Modular Kitchen",
+      "Skating Rink",
+      "Cricket Pitch with Net",
+      "Lawn Tennis",
+      "Amphitheatre",
+      "Half Basketball Court",
+      "Learning Hub",
+      "Shops",
+      "Landscape Park",
+      "Walking Tracks",
+      "Water Bodies",
+      "Open Parking",
+      "Basement Parking",
+      "Piped LPG Gas",
+      "Power Backup",
+      "Swimming Pool",
+      "Kids Pool",
+      "Gymnasium",
+      "Billiards",
+      "Media Hall",
+      "Table Tennis",
+      "Indoor Badminton",
+      "Kids Play Room",
+      "Party Hall"
+    ],
+    "floorPlans": [
+      "2 BHK - Magnolia",
+      "3 BHK - Lavender",
+      "3 BHK + staff - Tulip"
+    ],
+    "floorPlanImages": [
+      {
+        "title": "2 BHK Floor Plan",
+        "image": "/images/ashiana-anmol-2bhk-floor-plan.png"
+      },
+      {
+        "title": "3 BHK Floor Plan",
+        "image": "/images/ashiana-anmol-3bhk-floor-plan.jpg"
+      },
+      {
+        "title": "3 BHK Type 1 Floor Plan",
+        "image": "/images/ashiana-anmol-3bhk-type-1-floor-plan.jpg"
+      }
+    ],
+    "gallery": [
+      "/images/ashiana-anmol-sohna.jpg",
+      "/images/ashiana-anmol-kitchen.jpg",
+      "/images/ashiana-anmol-gallery-living.jpg",
+      "/images/ashiana-anmol-gallery-bedroom.jpg",
+      "/images/ashiana-anmol-gallery-lounge.png",
+      "/images/ashiana-anmol-gallery-study.jpg",
+      "/images/ashiana-anmol-gallery-kids-room.png",
+      "/images/ashiana-anmol-gallery-bathroom.jpg",
+      "/images/ashiana-anmol-gallery-study-desk.jpg",
+      "/images/ashiana-anmol-gym.jpg",
+      "/images/ashiana-anmol-gallery-gym-2.jpg",
+      "/images/ashiana-anmol-gallery-badminton.jpg",
+      "/images/ashiana-anmol-gallery-tennis.png",
+      "/images/ashiana-anmol-play-area.jpg",
+      "/images/ashiana-anmol-gallery-kids-zone.png",
+      "/images/ashiana-anmol-pool-game.jpg",
+      "/images/ashiana-anmol-gallery-party-hall.png",
+      "/images/ashiana-anmol-gallery-amphitheatre.png",
+      "/images/ashiana-anmol-gallery-clubhouse-pool.jpg"
+    ],
+    "locationAdvantages": [
+      "Close to Sohna Road",
+      "Approx. 15 km from Golf Course Extension Road as supplied",
+      "Approx. 45 minutes from IGI Airport as supplied",
+      "Near Ryan International School, GD Goenka World School, DPS Maruti Kunj, and Pathways World School",
+      "Approx. 13 km from KMP Expressway as supplied",
+      "Approx. 10 km from HUDA City Centre Metro Station as supplied",
+      "Approx. 20 km from Rajiv Chowk as supplied",
+      "Approx. 2 km from Sohna Bypass Road as supplied"
+    ],
+    "nearbyLandmarks": [
+      "Sohna Road",
+      "Golf Course Extension Road",
+      "IGI Airport",
+      "Ryan International School",
+      "GD Goenka World School",
+      "DPS Maruti Kunj",
+      "Pathways World School",
+      "KMP Expressway",
+      "HUDA City Centre Metro Station",
+      "Rajiv Chowk",
+      "Sohna Bypass Road"
+    ],
+    "heroImage": "/images/ashiana-anmol-sohna.jpg",
+    "luxury": false,
+    "newLaunch": false,
+    "readyToMove": false,
+    "descriptionShort": "Verified family-focused 2 and 3 BHK homes in Sector 33 Sohna with Kothiwala as authorised channel partner.",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for Ashiana Anmol. Current availability, final price sheet, HARERA reference, payment terms, statutory charges, and booking documentation can be confirmed through the Kothiwala sales team before payment.",
+    "reraCheckedAt": "HARERA references captured from supplied details",
+    "paymentPlan": [
+      "Payment plan available on request",
+      "Booking terms to be confirmed through Kothiwala",
+      "Taxes, stamp duty, maintenance, and statutory charges as applicable"
+    ],
+    "priceList": [
+      {
+        "tower": "Ashiana Anmol",
+        "type": "2 BHK / 3 BHK",
+        "unitSuperArea": "1,275 - 1,960 sq.ft.",
+        "reraCarpetArea": "791 - 1,268 sq.ft. as per selected plan",
+        "balconyArea": "159 - 210 sq.ft. as per selected plan",
+        "parkFacingPrice": "Rs. 78.02 Lakh onwards",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "2 and 3 bedroom apartments with living, dining, kitchen, toilets, and balconies"
+      }
+    ],
+    "extraCharges": [
+      "Final quote depends on unit size, floor, view, PLC, statutory charges, and booking terms",
+      "Stamp duty, registration, maintenance, taxes, and government charges as applicable",
+      "Furnishing, fixtures, and amenity access should be confirmed in official booking documents",
+      "Current possession and availability should be checked through Kothiwala before payment"
+    ],
+    "paymentPlans": [
+      {
+        "name": "Payment Plan",
+        "rows": [
+          [
+            "Booking amount",
+            "Available on request"
+          ],
+          [
+            "Agreement / construction-linked demand",
+            "As per official payment schedule"
+          ],
+          [
+            "Final demand and possession",
+            "As per official statement and statutory charges"
+          ]
+        ]
+      }
+    ],
+    "notes": [
+      "Kothiwala.com is the authorised channel partner for Ashiana Anmol.",
+      "The listing is treated as verified Kothiwala inventory, not demo content.",
+      "Price is stated as Rs. 78.02 Lakh onwards as supplied; final quote depends on unit, floor, view, charges, and availability.",
+      "HARERA 26 of 2017 and 57 of 2019 have been captured from supplied details."
+    ],
+    "mapAssets": {
+      "locationMap": {
+        "title": "Ashiana Anmol Location Map",
+        "image": "/images/ashiana-anmol-location-map.jpg"
+      },
+      "sitePlan": {
+        "title": "Ashiana Anmol Site Map",
+        "image": "/images/ashiana-anmol-site-map.jpg"
+      }
+    },
+    "coordinates": {
+      "lat": 28.2384,
+      "lng": 77.0657
+    },
+    "metaTitle": "Ashiana Anmol Sector 33 Sohna | Kothiwala.com",
+    "metaDescription": "Explore Ashiana Anmol, verified family-focused 2 and 3 BHK homes in Sector 33 Sohna with Kothiwala.com as authorised channel partner.",
+    "priceSheetUrl": ""
+  },
+  {
+    "id": 37,
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "verified": true,
+    "verificationStatus": "Verified by Kothiwala",
+    "verifiedBy": "Kothiwala advisory team",
+    "authorisedChannelPartner": true,
+    "published": true,
+    "featured": true,
+    "priceUpdatedAt": "Available through Kothiwala",
+    "availabilityUpdatedAt": "Inventory check available through Kothiwala",
+    "reraCheckedAt": "Available on request",
+    "brochureUrl": "#",
+    "builderContact": "+91 99996 24567",
+    "slug": "godrej-nature-plus-sector-33-sohna",
+    "title": "Godrej Nature Plus",
+    "builder": "Godrej Properties",
+    "builderSlug": "godrej-properties",
+    "locality": "Sector 33 Sohna",
+    "address": "Sohna Road, Sector 33, Sohna, Haryana",
+    "propertyType": "Apartment",
+    "listingCategory": "Under Construction",
+    "status": "Under Construction",
+    "priceMin": 19000000,
+    "priceMax": 29900000,
+    "priceLabel": "Rs. 1.90 Cr Onwards",
+    "configurations": [
+      "2 BHK",
+      "2 BHK + Terrace",
+      "3 BHK",
+      "3 BHK + Utility"
+    ],
+    "areaRange": "1,385 - 1,996 sq.ft.",
+    "carpetAreaRange": "76.44 - 129.42 sq.m.",
+    "superAreaRange": "1,385 - 1,996 sq.ft.",
+    "towerCount": "13 towers as supplied",
+    "floorRange": "G+21 as supplied",
+    "possessionDate": "Under Construction",
+    "reraNumber": "RERA details available on request",
+    "overview": "Godrej Nature Plus is a verified Kothiwala authorised listing in Sector 33 Sohna, planned as a wellness-led residential address with 2 and 3 bedroom homes, landscaped greens, health-focused amenities, and South Gurgaon connectivity.",
+    "projectSummary": "The development is positioned for buyers who want premium apartment living near the Aravalli side of Sohna Road, with access to open greens, clubhouse amenities, security infrastructure, and Godrej Nature Plus planning features.",
+    "projectPhases": [
+      "17-acre land parcel as supplied",
+      "13 towers as supplied",
+      "900+ units referenced in supplied facts",
+      "G+21 tower height as supplied",
+      "5-acre private health park as supplied"
+    ],
+    "highlights": [
+      "2, 3 and 3.5 BHK premium residences",
+      "High ceiling height",
+      "Gated community",
+      "Modern club with luxury amenities",
+      "5-tier security",
+      "Separate parking area",
+      "100% power backup",
+      "Garden-facing home planning"
+    ],
+    "amenities": [
+      "Banquet Hall",
+      "Yoga Room",
+      "Cycling Track",
+      "Fully Loaded Gymnasium",
+      "Cricket Net",
+      "Games Room",
+      "Spa",
+      "Kids Play Zone",
+      "Tennis Court",
+      "Badminton Court",
+      "Library",
+      "Guest Suites",
+      "Swimming Pool",
+      "Health Park"
+    ],
+    "floorPlans": [
+      "2 BHK - 1,385 sq.ft.",
+      "2 BHK + Terrace - 1,528 sq.ft.",
+      "3 BHK - 1,557 sq.ft.",
+      "3 BHK + Utility - 1,996 sq.ft."
+    ],
+    "floorPlanImages": [
+      {
+        "title": "2 BHK - 92.44 sq.m.",
+        "image": "/images/godrej-nature-plus-2bhk-92.jpg"
+      },
+      {
+        "title": "2 BHK with Private Deck - 106.94 sq.m.",
+        "image": "/images/godrej-nature-plus-2bhk-private-deck-106.jpg"
+      },
+      {
+        "title": "2 BHK with Private Deck - 121.06 sq.m.",
+        "image": "/images/godrej-nature-plus-2bhk-private-deck-121.jpg"
+      },
+      {
+        "title": "3 BHK with Utility Type A - 129.42 sq.m.",
+        "image": "/images/godrej-nature-plus-3bhk-utility-a.jpg"
+      },
+      {
+        "title": "3 BHK with Utility Type B - 129.03 sq.m.",
+        "image": "/images/godrej-nature-plus-3bhk-utility-b.jpg"
+      }
+    ],
+    "gallery": [
+      "/images/godrej-nature-plus-sohna.jpg",
+      "/images/godrej-nature-plus-location-map.jpg",
+      "/images/godrej-nature-plus-master-plan.jpg"
+    ],
+    "locationAdvantages": [
+      "Approx. 35 minutes from IGI Airport as supplied",
+      "Approx. 10 minutes from Golf Course Extension Road as supplied",
+      "Located near the Aravalli foothills",
+      "Retail, education, healthcare and hotels nearby",
+      "Connectivity toward NH-8 via the developing Sohna corridor",
+      "Close to Vatika Chowk and SPR"
+    ],
+    "nearbyLandmarks": [
+      "Golf Course Extension Road",
+      "IGI Airport",
+      "Vatika Chowk",
+      "SPR",
+      "Max Hospital",
+      "Fortis Hospital",
+      "GD Goenka World School",
+      "KR Mangalam University"
+    ],
+    "heroImage": "/images/godrej-nature-plus-sohna.jpg",
+    "luxury": true,
+    "newLaunch": false,
+    "readyToMove": false,
+    "descriptionShort": "Verified wellness-led apartments in Sector 33 Sohna with Kothiwala as authorised channel partner.",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for Godrej Nature Plus. Current availability, price sheet, RERA reference, payment terms, statutory charges, and booking documentation can be confirmed through the Kothiwala team.",
+    "paymentPlan": [
+      "Payment plan available on request",
+      "Booking terms to be confirmed through Kothiwala",
+      "Taxes, stamp duty, maintenance, and statutory charges as applicable"
+    ],
+    "priceList": [
+      {
+        "tower": "Godrej Nature Plus",
+        "type": "2 BHK",
+        "unitSuperArea": "1,385 sq.ft.",
+        "reraCarpetArea": "Available on request",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "Rs. 1.90 Cr onwards",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "2 bedroom apartment"
+      },
+      {
+        "tower": "Godrej Nature Plus",
+        "type": "2 BHK + Terrace",
+        "unitSuperArea": "1,528 sq.ft.",
+        "reraCarpetArea": "Available on request",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "Rs. 2 Cr onwards",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "2 bedroom apartment with terrace"
+      },
+      {
+        "tower": "Godrej Nature Plus",
+        "type": "3 BHK",
+        "unitSuperArea": "1,557 sq.ft.",
+        "reraCarpetArea": "Available on request",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "Rs. 2.22 Cr onwards",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "3 bedroom apartment"
+      },
+      {
+        "tower": "Godrej Nature Plus",
+        "type": "3 BHK + Utility",
+        "unitSuperArea": "1,996 sq.ft.",
+        "reraCarpetArea": "Available on request",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "Rs. 2.99 Cr onwards",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "3 bedroom apartment with utility"
+      }
+    ],
+    "mapAssets": {
+      "locationMap": {
+        "title": "Location Map",
+        "image": "/images/godrej-nature-plus-location-map.jpg"
+      },
+      "sitePlan": {
+        "title": "Master Plan",
+        "image": "/images/godrej-nature-plus-master-plan.jpg"
+      }
+    },
+    "notes": [
+      "Prices and availability are subject to confirmation at the time of enquiry.",
+      "Kothiwala is the authorised channel partner for this listing."
+    ],
+    "metaTitle": "Godrej Nature Plus in Sector 33 Sohna | Kothiwala.com",
+    "metaDescription": "Explore Godrej Nature Plus, Sector 33 Sohna apartments with floor plans, price guidance, location map, amenities, and Kothiwala authorised enquiry support."
+  },
+  {
+    "id": 38,
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "verified": true,
+    "verificationStatus": "Verified by Kothiwala",
+    "verifiedBy": "Kothiwala advisory team",
+    "authorisedChannelPartner": true,
+    "published": true,
+    "featured": true,
+    "priceUpdatedAt": "Available through Kothiwala",
+    "availabilityUpdatedAt": "Inventory check available through Kothiwala",
+    "reraCheckedAt": "Available on request",
+    "brochureUrl": "#",
+    "builderContact": "+91 99996 24567",
+    "slug": "central-park-flower-valley-clover-floors-sector-33-sohna",
+    "title": "Central Park Flower Valley Clover Floors",
+    "builder": "Central Park",
+    "builderSlug": "central-park",
+    "locality": "Sector 33 Sohna",
+    "address": "Sohna Road, Sector 33, Sohna, Haryana 122102",
+    "propertyType": "Builder Floor",
+    "listingCategory": "Under Construction",
+    "status": "Under Construction",
+    "priceMin": 16000000,
+    "priceMax": 0,
+    "priceLabel": "Rs. 1.60 Crore Onwards",
+    "configurations": [
+      "4 BHK"
+    ],
+    "areaRange": "2,350 sq.ft.",
+    "carpetAreaRange": "Available on request",
+    "superAreaRange": "2,350 sq.ft.",
+    "towerCount": "Low-rise floor community",
+    "floorRange": "1st to 4th floor as supplied",
+    "possessionDate": "Under Construction",
+    "reraNumber": "RERA details available on request",
+    "overview": "Central Park Flower Valley Clover Floors is a verified Kothiwala authorised listing for spacious low-rise 4 BHK floors in Sector 33 Sohna, designed around independent floor living, covered stilt parking, elevator access, and a luxury Flower Valley lifestyle setting.",
+    "projectSummary": "The project is positioned for buyers seeking larger-format independent floors with smart-home convenience, optional basement or terrace benefits, and a more private residential format within South Gurgaon.",
+    "projectPhases": [
+      "400 sq. yd. luxury floor format as supplied",
+      "4 BHK homes around 2,350 sq.ft.",
+      "Covered stilt parking with elevator access",
+      "Optional basement and terrace references as supplied"
+    ],
+    "highlights": [
+      "Independent personal floors",
+      "Fully air-conditioned home concept as supplied",
+      "Smart controls for lights and ACs",
+      "Covered stilt parking",
+      "Elevator access",
+      "Large 4 BHK floor format",
+      "Flower Valley ecosystem amenities"
+    ],
+    "amenities": [
+      "Smart Home Features",
+      "Air Conditioning",
+      "Covered Stilt Parking",
+      "Elevator",
+      "Club Access",
+      "Landscaped Greens",
+      "Security",
+      "Power Backup",
+      "Terrace Options",
+      "Basement Option"
+    ],
+    "floorPlans": [
+      "4 BHK - 2,350 sq.ft. super area"
+    ],
+    "floorPlanImages": [
+      {
+        "title": "4 BHK Floor Plan",
+        "image": "/images/central-park-clover-floors-4bhk.jpg"
+      },
+      {
+        "title": "Classic Specification",
+        "image": "/images/central-park-clover-floors-specification.jpg"
+      }
+    ],
+    "gallery": [
+      "/images/central-park-clover-floors-sohna.jpg",
+      "/images/central-park-clover-floors-4bhk.jpg",
+      "/images/central-park-clover-floors-site-plan.jpg"
+    ],
+    "locationAdvantages": [
+      "Located on Sohna Road in Sector 33",
+      "South Gurgaon growth corridor",
+      "Connectivity toward Golf Course Extension Road",
+      "Access toward Delhi-Mumbai Expressway and KMP corridor through Sohna region",
+      "Educational and healthcare ecosystem in the broader Sohna-Gurgaon belt"
+    ],
+    "nearbyLandmarks": [
+      "Sohna Road",
+      "Sector 33 Sohna",
+      "Golf Course Extension Road corridor",
+      "Central Park Flower Valley ecosystem"
+    ],
+    "heroImage": "/images/central-park-clover-floors-sohna.jpg",
+    "luxury": true,
+    "newLaunch": false,
+    "readyToMove": false,
+    "descriptionShort": "Verified 4 BHK low-rise luxury floors in Central Park Flower Valley with Kothiwala as authorised channel partner.",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for Central Park Flower Valley Clover Floors. Latest price, availability, floor choice, statutory charges, and booking documents can be confirmed through Kothiwala.",
+    "extraCharges": [
+      "Basement price reference: 1,905 sq.ft. at Rs. 2,775 per sq.ft. as supplied",
+      "PLC references and car parking charges as applicable",
+      "Club membership, EDC/IDC, power backup, IFMS, GST, stamp duty and registration charges as applicable"
+    ],
+    "paymentPlans": [
+      {
+        "name": "Possession Linked Payment Plan",
+        "rows": [
+          [
+            "At booking",
+            "Token amount Rs. 5,00,000"
+          ],
+          [
+            "Within 45 days",
+            "10% of COP less token amount plus taxes"
+          ],
+          [
+            "Within 90 days",
+            "26% of COP plus taxes"
+          ],
+          [
+            "On OC application",
+            "59% of COP plus taxes"
+          ],
+          [
+            "On possession offer",
+            "5% of COP plus IFMS, stamp duty, registration and other charges"
+          ]
+        ]
+      },
+      {
+        "name": "Down Payment Plan",
+        "rows": [
+          [
+            "At booking",
+            "Token amount Rs. 5,00,000"
+          ],
+          [
+            "Within 30 days",
+            "10% of COP less token amount plus taxes"
+          ],
+          [
+            "Within 90 days",
+            "85% of COP plus taxes"
+          ],
+          [
+            "On possession offer",
+            "5% of COP plus IFMS, stamp duty, registration and other charges"
+          ]
+        ]
+      }
+    ],
+    "priceList": [
+      {
+        "tower": "Classic Specification",
+        "type": "4 BHK - 1st Floor",
+        "unitSuperArea": "2,350 sq.ft.",
+        "reraCarpetArea": "Available on request",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "BSP Rs. 7,550 psf",
+        "aravaliFacingPrice": "DPP Rs. 6,170 psf",
+        "accommodation": "4 BHK floor"
+      },
+      {
+        "tower": "Classic Specification",
+        "type": "4 BHK - 2nd Floor",
+        "unitSuperArea": "2,350 sq.ft.",
+        "reraCarpetArea": "Available on request",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "BSP Rs. 7,750 psf",
+        "aravaliFacingPrice": "DPP Rs. 6,400 psf",
+        "accommodation": "4 BHK floor"
+      },
+      {
+        "tower": "Classic Specification",
+        "type": "4 BHK - 3rd Floor",
+        "unitSuperArea": "2,350 sq.ft.",
+        "reraCarpetArea": "Available on request",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "BSP Rs. 7,750 psf",
+        "aravaliFacingPrice": "DPP Rs. 6,400 psf",
+        "accommodation": "4 BHK floor"
+      },
+      {
+        "tower": "Classic Specification",
+        "type": "4 BHK - 4th Floor",
+        "unitSuperArea": "2,350 sq.ft.",
+        "reraCarpetArea": "Available on request",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "BSP Rs. 7,850 psf",
+        "aravaliFacingPrice": "DPP Rs. 6,500 psf",
+        "accommodation": "4 BHK floor"
+      }
+    ],
+    "mapAssets": {
+      "locationMap": {
+        "title": "Location Map",
+        "image": "/images/central-park-clover-floors-location-map.jpg"
+      },
+      "sitePlan": {
+        "title": "Site Plan",
+        "image": "/images/central-park-clover-floors-site-plan.jpg"
+      },
+      "specification": {
+        "title": "Classic Specification",
+        "image": "/images/central-park-clover-floors-specification.jpg"
+      }
+    },
+    "notes": [
+      "Prices and floor availability are subject to confirmation.",
+      "Kothiwala is the authorised channel partner for this listing."
+    ],
+    "metaTitle": "Central Park Flower Valley Clover Floors | Kothiwala.com",
+    "metaDescription": "Explore Central Park Flower Valley Clover Floors in Sector 33 Sohna with price guidance, floor plan, specifications, location map, and Kothiwala authorised support."
+  },
+  {
+    "id": 39,
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "verified": true,
+    "verificationStatus": "Verified by Kothiwala",
+    "verifiedBy": "Kothiwala advisory team",
+    "authorisedChannelPartner": true,
+    "published": true,
+    "featured": true,
+    "priceUpdatedAt": "Available through Kothiwala",
+    "availabilityUpdatedAt": "Inventory check available through Kothiwala",
+    "reraCheckedAt": "Available on request",
+    "brochureUrl": "#",
+    "builderContact": "+91 99996 24567",
+    "slug": "chd-y-suites-sector-34-sohna",
+    "title": "CHD Y Suites",
+    "builder": "CHD Developers",
+    "builderSlug": "chd-developers",
+    "locality": "Sector 34 Sohna",
+    "address": "Sohna-Gurgaon Road, Sector 34, Sohna, Gurugram, Haryana 122001",
+    "propertyType": "Apartment",
+    "listingCategory": "Under Construction",
+    "status": "Under Construction",
+    "priceMin": 5081687,
+    "priceMax": 7500000,
+    "priceLabel": "Rs. 50.81 Lakh Onwards",
+    "configurations": [
+      "1 BHK Serviced Suite"
+    ],
+    "areaRange": "709 sq.ft.",
+    "carpetAreaRange": "351.59 sq.ft.",
+    "superAreaRange": "709 sq.ft.",
+    "towerCount": "Phase-wise tower details as supplied",
+    "floorRange": "Tower-wise details available on request",
+    "possessionDate": "Under Construction",
+    "reraNumber": "HRERA 159 of 2017",
+    "overview": "CHD Y Suites is a verified Kothiwala authorised listing in Sector 34 Sohna, planned as a smart serviced-suite development with retail, commercial, entertainment and daily-lifestyle conveniences in one mixed-use address.",
+    "projectSummary": "The project offers flexible 1 BHK serviced suites with options positioned for living, office use, or both, supported by a commercial licence reference, managed services, security, and a social-hub style environment.",
+    "projectPhases": [
+      "License No. 17 of 2014 as supplied",
+      "HRERA registration 159 of 2017 as supplied",
+      "Commercial colony area 10.025 acres as supplied",
+      "Current development 8.37 acres as supplied",
+      "Phase-wise tower split as supplied"
+    ],
+    "highlights": [
+      "1 BHK serviced suites",
+      "Option for smart furnished suites",
+      "Commercial licence flexibility as supplied",
+      "Retail and daily convenience ecosystem",
+      "3-tier security with CCTV and access cards",
+      "Pay-per-use services such as housekeeping and concierge",
+      "Eco-friendly landscape features"
+    ],
+    "amenities": [
+      "Banquet Hall",
+      "Yoga Room",
+      "Cycling Track",
+      "Fully Loaded Gymnasium",
+      "Cricket Net",
+      "Games Room",
+      "Spa",
+      "Kids Play Zone",
+      "Tennis Court",
+      "Badminton Court",
+      "Library",
+      "Guest Suites",
+      "Jogging Track",
+      "Reflecting Pool",
+      "Golf Putting",
+      "Rooftop Gym"
+    ],
+    "floorPlans": [
+      "Yolo Suite - 709 sq.ft.",
+      "Vanilla Suite - 709 sq.ft.",
+      "Classic Suite - 709 sq.ft."
+    ],
+    "floorPlanImages": [],
+    "gallery": [
+      "/images/chd-y-suites-sohna.jpg",
+      "/images/chd-y-suites-location-map.png",
+      "/images/chd-y-suites-site-plan.png"
+    ],
+    "locationAdvantages": [
+      "Located at Sector 34 Sohna, South Gurgaon",
+      "Approx. 10 minutes from Vatika Chowk as supplied",
+      "Approx. 15 minutes from Rajiv Chowk as supplied",
+      "Proximity to Delhi-Mumbai Expressway corridor as supplied",
+      "Along the upcoming Gurgaon-Sohna elevated corridor as supplied"
+    ],
+    "nearbyLandmarks": [
+      "Vatika Chowk - approx. 10 min",
+      "Rajiv Chowk - approx. 15 min",
+      "Gurgaon-Sohna corridor",
+      "Delhi-Mumbai Expressway corridor"
+    ],
+    "heroImage": "/images/chd-y-suites-sohna.jpg",
+    "luxury": false,
+    "newLaunch": false,
+    "readyToMove": false,
+    "descriptionShort": "Verified smart serviced suites in Sector 34 Sohna with Kothiwala as authorised channel partner.",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for CHD Y Suites. Price, availability, payment plan, taxes, parking, club membership, and statutory charges can be confirmed with the Kothiwala team.",
+    "extraCharges": [
+      "Booking amount: 10% of cost of property as supplied",
+      "IFMS at Rs. 50 per sq.ft. extra at possession as supplied",
+      "Club membership and parking optional charges as supplied",
+      "PLC, stamp duty, registration and statutory dues as applicable"
+    ],
+    "paymentPlans": [
+      {
+        "name": "Possession Linked Payment Plan",
+        "rows": [
+          [
+            "At booking",
+            "10% of cost of property plus taxes"
+          ],
+          [
+            "Within 60 days / agreement",
+            "15% of cost plus applicable club and parking components"
+          ],
+          [
+            "Within 90 days",
+            "64% of cost plus IFMS and taxes"
+          ],
+          [
+            "On possession offer",
+            "Balance club, parking and other charges plus taxes"
+          ]
+        ]
+      },
+      {
+        "name": "Construction Linked Payment Plan",
+        "rows": [
+          [
+            "At booking",
+            "10% of cost of property plus taxes"
+          ],
+          [
+            "Within 75 days",
+            "15% of cost plus applicable club and parking components"
+          ],
+          [
+            "4th floor roof slab",
+            "10% of cost plus taxes"
+          ],
+          [
+            "6th floor roof slab",
+            "10% of cost plus taxes"
+          ],
+          [
+            "8th floor roof slab",
+            "10% of cost plus taxes"
+          ],
+          [
+            "10th floor roof slab",
+            "10% of cost plus taxes"
+          ],
+          [
+            "Top floor roof slab",
+            "10% of cost plus taxes"
+          ],
+          [
+            "Brick work",
+            "10% of cost plus taxes"
+          ],
+          [
+            "External plaster",
+            "5% of cost plus taxes"
+          ],
+          [
+            "Internal fitouts",
+            "5% of cost plus taxes"
+          ],
+          [
+            "Possession offer",
+            "5% plus IFMS, club, parking and other charges"
+          ]
+        ]
+      }
+    ],
+    "priceList": [
+      {
+        "tower": "Possession Linked Plan",
+        "type": "Yolo",
+        "unitSuperArea": "709 sq.ft.",
+        "reraCarpetArea": "351.59 sq.ft.",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "Rs. 75,00,000 total with GST",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "1 BHK smart suite"
+      },
+      {
+        "tower": "Possession Linked Plan",
+        "type": "Vanilla",
+        "unitSuperArea": "709 sq.ft.",
+        "reraCarpetArea": "351.59 sq.ft.",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "Rs. 63,00,000 total with GST",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "1 BHK finished suite"
+      },
+      {
+        "tower": "Construction Linked Plan",
+        "type": "Classic",
+        "unitSuperArea": "709 sq.ft.",
+        "reraCarpetArea": "351.59 sq.ft.",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "Rs. 53,50,000 total with GST",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "1 BHK premium suite"
+      }
+    ],
+    "mapAssets": {
+      "locationMap": {
+        "title": "Location Map",
+        "image": "/images/chd-y-suites-location-map.png"
+      },
+      "sitePlan": {
+        "title": "Site Plan",
+        "image": "/images/chd-y-suites-site-plan.png"
+      }
+    },
+    "notes": [
+      "Prices are subject to change and final confirmation.",
+      "Kothiwala is the authorised channel partner for this listing."
+    ],
+    "metaTitle": "CHD Y Suites in Sector 34 Sohna | Kothiwala.com",
+    "metaDescription": "Explore CHD Y Suites smart serviced suites in Sector 34 Sohna with price guidance, payment plans, location map, site plan, and Kothiwala authorised support."
+  },
+  {
+    "id": 40,
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "verified": true,
+    "verificationStatus": "Verified by Kothiwala",
+    "verifiedBy": "Kothiwala advisory team",
+    "authorisedChannelPartner": true,
+    "published": true,
+    "featured": true,
+    "priceUpdatedAt": "Available through Kothiwala",
+    "availabilityUpdatedAt": "Inventory check available through Kothiwala",
+    "reraCheckedAt": "Available on request",
+    "brochureUrl": "#",
+    "builderContact": "+91 99996 24567",
+    "slug": "paras-ekam-roseview-2-sector-5-sohna",
+    "title": "Paras Ekam Roseview 2",
+    "builder": "Paras Buildtech",
+    "builderSlug": "paras-buildtech",
+    "locality": "Sector 5 Sohna",
+    "address": "Sector 5, Sohna, Gurgaon, Haryana",
+    "propertyType": "Plot",
+    "listingCategory": "Under Construction",
+    "status": "Under Construction",
+    "priceMin": 65000,
+    "priceMax": 65000,
+    "priceLabel": "Rs. 65,000 Per Sq. Yards",
+    "configurations": [
+      "Residential Plot",
+      "3 BHK Independent Floor"
+    ],
+    "areaRange": "128 - 179 sq. yards",
+    "carpetAreaRange": "Floor details available on request",
+    "superAreaRange": "1,227 sq.ft. floor plan reference",
+    "towerCount": "Low-rise Stilt + 4 structure as supplied",
+    "floorRange": "Stilt + 4 as supplied",
+    "possessionDate": "Under Construction",
+    "reraNumber": "HARERA 38 of 2019",
+    "overview": "Paras Ekam Roseview 2 is a verified Kothiwala authorised listing in Sector 5 Sohna, offering residential plots and independent floor options in a low-rise DDJAY-style community with green spaces, internal roads and security-led planning.",
+    "projectSummary": "The project is positioned for buyers seeking either a plot to build on or a 3 BHK independent floor format within the growing South Gurgaon corridor.",
+    "projectPhases": [
+      "Phase 1 possession delivered as supplied",
+      "Phase 2 launched as supplied",
+      "15-acre project area as supplied",
+      "Plot sizes from 128 to 179 sq. yards as supplied",
+      "Stilt + 4 independent floors as supplied"
+    ],
+    "highlights": [
+      "Residential plots and independent floors",
+      "3 BHK + 3 toilet floor format",
+      "Gated community",
+      "Controlled entry and exit",
+      "Three-tier security",
+      "Wide internal roads",
+      "Underground electricity",
+      "Traffic management",
+      "DDJAY plotted development references"
+    ],
+    "amenities": [
+      "Gated Community",
+      "Controlled Entry and Exit",
+      "CCTV",
+      "Three Tier Security",
+      "Wide Internal Roads",
+      "Street Lighting",
+      "Pedestrian Walkways",
+      "Cricket Pitch",
+      "Skating Rink",
+      "Kids Play Area",
+      "Yoga and Meditation Area",
+      "Senior Citizen Benches",
+      "Jogging Track",
+      "Outdoor Gym",
+      "Water Body",
+      "Amphitheater"
+    ],
+    "floorPlans": [
+      "3 BHK + 3 Toilet - 1,227 sq.ft. reference",
+      "Plots - 128 to 179 sq. yards"
+    ],
+    "floorPlanImages": [
+      {
+        "title": "Floor Plans",
+        "image": "/images/paras-ekam-roseview-2-floor-plans.jpg"
+      }
+    ],
+    "gallery": [
+      "/images/paras-ekam-roseview-2-sohna.jpg",
+      "/images/paras-ekam-roseview-2-floor-plans.jpg",
+      "/images/paras-ekam-roseview-2-site-plan.jpg"
+    ],
+    "locationAdvantages": [
+      "Sector 5 Sohna location",
+      "Connectivity toward Golf Course Extension Road",
+      "Connectivity toward Dwarka Expressway, NH-8 and Rajiv Chowk as supplied",
+      "IGI Airport approx. 40 km as supplied",
+      "Near schools, hospitals, residential societies and local markets in the broader region"
+    ],
+    "nearbyLandmarks": [
+      "Sector 5 Sohna",
+      "Golf Course Extension Road corridor",
+      "NH-8 corridor",
+      "Rajiv Chowk",
+      "IGI Airport approx. 40 km"
+    ],
+    "heroImage": "/images/paras-ekam-roseview-2-sohna.jpg",
+    "luxury": false,
+    "newLaunch": true,
+    "readyToMove": false,
+    "descriptionShort": "Verified plots and independent floors in Sector 5 Sohna with Kothiwala as authorised channel partner.",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for Paras Ekam Roseview 2. Current plot availability, floor inventory, payment plan, charges, RERA documentation, and booking steps can be confirmed through Kothiwala.",
+    "extraCharges": [
+      "EDC/IDC charges as supplied",
+      "GST and possession charges as applicable",
+      "Registration, stamp duty and taxes as applicable",
+      "PLC park-facing and corner charges as supplied"
+    ],
+    "paymentPlans": [
+      {
+        "name": "Down Payment Plan",
+        "rows": [
+          [
+            "On booking",
+            "10% of total cost"
+          ],
+          [
+            "Within 30 days",
+            "40% of total cost"
+          ],
+          [
+            "Within 60 days",
+            "40% of total cost"
+          ],
+          [
+            "On possession offer",
+            "10% of total cost plus possession charge"
+          ]
+        ]
+      }
+    ],
+    "priceList": [
+      {
+        "tower": "Paras Ekam Roseview 2",
+        "type": "BSP",
+        "unitSuperArea": "128 - 179 sq. yards",
+        "reraCarpetArea": "Plot area",
+        "balconyArea": "Not applicable",
+        "parkFacingPrice": "Rs. 65,000 per sq. yard",
+        "aravaliFacingPrice": "PLC park facing 10%",
+        "accommodation": "Residential plots"
+      },
+      {
+        "tower": "Paras Ekam Roseview 2",
+        "type": "Independent Floor",
+        "unitSuperArea": "1,227 sq.ft. reference",
+        "reraCarpetArea": "Available on request",
+        "balconyArea": "Available on request",
+        "parkFacingPrice": "Price on request",
+        "aravaliFacingPrice": "Available on request",
+        "accommodation": "3 BHK + 3 toilet floor"
+      }
+    ],
+    "mapAssets": {
+      "locationMap": {
+        "title": "Location Map",
+        "image": "/images/paras-ekam-roseview-2-location-map.png"
+      },
+      "sitePlan": {
+        "title": "Site Plan",
+        "image": "/images/paras-ekam-roseview-2-site-plan.jpg"
+      }
+    },
+    "notes": [
+      "Prices and plot inventory are subject to confirmation.",
+      "Kothiwala is the authorised channel partner for this listing."
+    ],
+    "metaTitle": "Paras Ekam Roseview 2 in Sector 5 Sohna | Kothiwala.com",
+    "metaDescription": "Explore Paras Ekam Roseview 2 plots and independent floors in Sector 5 Sohna with floor plan, price guidance, site plan, location map, and authorised Kothiwala support."
+  },
+  {
+    "id": 1201,
+    "slug": "paras-ekam-homes-roseview-sector-5-sohna",
+    "title": "Paras Ekam Homes",
+    "builder": "Paras Buildtech",
+    "builderSlug": "paras-buildtech",
+    "locality": "Sector 5 Sohna",
+    "address": "Sector 5 Sohna, Gurugram, Haryana 122102",
+    "propertyType": "Plot",
+    "listingCategory": "Ready To Move",
+    "status": "Ready to Move",
+    "priceMin": 42500,
+    "priceMax": 42500,
+    "priceLabel": "Rs. 42,500 Per Sq.Yards",
+    "configurations": [
+      "Residential Plots"
+    ],
+    "areaRange": "100 - 179 sq. yards",
+    "superAreaRange": "100 - 179 sq. yards",
+    "possessionDate": "Ready to Move",
+    "reraNumber": "HARERA 38 of 2019",
+    "licenseNumber": "LC 3712",
+    "projectArea": "15 acres",
+    "plotCount": "288 plots",
+    "overview": "Paras Ekam Homes Roseview is a verified Kothiwala authorised plotted community in Sector 5 Sohna, planned for buyers who want an independent plot with green landscape planning, gated access, and practical South Gurgaon connectivity.",
+    "projectSummary": "The project offers residential plots in a low-density setting with landscaped streets, themed greens, security infrastructure, and DDJAY-style flexibility for buyers planning a custom home in Sohna.",
+    "projectPhases": [
+      "15-acre plotted community as supplied",
+      "288 plots as supplied",
+      "Plot sizes from 100 to 179 sq. yards",
+      "HARERA 38 of 2019 as supplied",
+      "License LC 3712 as supplied"
+    ],
+    "highlights": [
+      "Gated plotted community",
+      "Controlled entry and exit",
+      "CCTV at entry and exit points",
+      "Three-tier security",
+      "Wide internal roads",
+      "Pedestrian walkways",
+      "Underground electricity",
+      "Landscaped streets and gardens"
+    ],
+    "amenities": [
+      "Gated Community",
+      "Controlled Entry/Exit",
+      "CCTV Surveillance",
+      "Three Tier Security",
+      "Wide Internal Roads",
+      "Pedestrian Walkways",
+      "Traffic Management",
+      "Underground Electricity",
+      "Sewage Lines",
+      "Street Lighting",
+      "Themed Gardens",
+      "Outdoor Sitting Areas"
+    ],
+    "floorPlans": [
+      "Plots - 100 to 179 sq. yards"
+    ],
+    "floorPlanImages": [],
+    "gallery": [
+      "/images/paras-ekam-homes-sohna.jpg",
+      "/images/paras-ekam-homes-location-map.png",
+      "/images/paras-ekam-homes-site-plan.png"
+    ],
+    "locationAdvantages": [
+      "Quick access toward NH248A as supplied",
+      "Approx. 15 minutes from KMP Expressway as supplied",
+      "Approx. 20 minutes from Golf Course Road as supplied",
+      "Approx. 45 minutes from IGI Airport as supplied",
+      "Education and healthcare options nearby",
+      "Damdama Lake and resort belt within the wider Sohna region"
+    ],
+    "nearbyLandmarks": [
+      "NH248A",
+      "KMP Expressway",
+      "Golf Course Road",
+      "IGI Airport",
+      "Damdama Lake",
+      "GD Goenka World School",
+      "KR Mangalam University"
+    ],
+    "heroImage": "/images/paras-ekam-homes-sohna.jpg",
+    "luxury": false,
+    "newLaunch": false,
+    "readyToMove": true,
+    "descriptionShort": "Verified ready-to-move plotted community in Sector 5 Sohna with Kothiwala as authorised channel partner.",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for Paras Ekam Homes. Current plot availability, exact facing, PLC, EDC/IDC, possession charges and booking documentation can be confirmed with the Kothiwala team.",
+    "priceList": [
+      {
+        "particular": "BSP",
+        "rate": "Rs. 42,500 per sq. yard"
+      },
+      {
+        "particular": "PLC - Park Facing",
+        "rate": "10%"
+      },
+      {
+        "particular": "PLC - Corner",
+        "rate": "5%"
+      }
+    ],
+    "paymentPlans": [
+      {
+        "title": "Time Linked Payment Plan",
+        "rows": [
+          [
+            "On Booking",
+            "10% of total cost"
+          ],
+          [
+            "Within 30 days of booking",
+            "40% of total cost"
+          ],
+          [
+            "On or before 31 December 2021",
+            "50% of total cost + possession charge"
+          ]
+        ]
+      },
+      {
+        "title": "Down Payment Plan",
+        "rows": [
+          [
+            "On Booking",
+            "10% of total cost"
+          ],
+          [
+            "Within 45 days of booking",
+            "85% of total cost"
+          ],
+          [
+            "On offer of possession",
+            "5% of total cost + possession charge"
+          ]
+        ]
+      }
+    ],
+    "extraCharges": [
+      "EDC/IDC charges as supplied",
+      "GST as applicable",
+      "Possession charges, registration and stamp duty as applicable"
+    ],
+    "notes": [
+      "Presented as a real authorised Kothiwala listing based on supplied project information.",
+      "Final pricing and plot inventory should be confirmed before booking."
+    ],
+    "mapAssets": [
+      {
+        "title": "Location Map",
+        "image": "/images/paras-ekam-homes-location-map.png"
+      },
+      {
+        "title": "Site Plan",
+        "image": "/images/paras-ekam-homes-site-plan.png"
+      }
+    ],
+    "whyBuy": [
+      "Ready-to-move plotted option in Sector 5 Sohna",
+      "Gated community planning with practical infrastructure",
+      "Flexible plot sizes for custom home planning"
+    ],
+    "advisorNote": "A suitable shortlist for buyers seeking an independent plot in Sohna with a relatively accessible ticket size and Kothiwala-led site visit support.",
+    "metaTitle": "Paras Ekam Homes in Sector 5 Sohna | Kothiwala.com",
+    "metaDescription": "Explore Paras Ekam Homes Roseview plotted community in Sector 5 Sohna with Kothiwala authorised channel partner guidance.",
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "featured": true,
+    "verified": true,
+    "authorisedChannelPartner": true,
+    "reraChecked": true,
+    "documentationAvailable": true,
+    "siteVisitAvailable": true,
+    "priceUpdatedAt": "2026-04-20",
+    "availabilityUpdatedAt": "2026-04-20",
+    "reraCheckedAt": "2026-04-20",
+    "verifiedBy": "Kothiwala Advisory Team",
+    "builderContact": "+91 99996 24567",
+    "published": true
+  },
+  {
+    "id": 1202,
+    "slug": "rambha-corona-greens-sector-5-sohna",
+    "title": "Rambha Corona Greens",
+    "builder": "Rambha Constructions",
+    "builderSlug": "rambha-constructions",
+    "locality": "Sector 5 Sohna",
+    "address": "Sohna, Haryana",
+    "propertyType": "Plot",
+    "listingCategory": "Under Construction",
+    "status": "Under Construction",
+    "priceMin": 31000,
+    "priceMax": 31000,
+    "priceLabel": "Rs. 31,000 Per Sq.Yards",
+    "configurations": [
+      "Residential Plots"
+    ],
+    "areaRange": "87 - 179 sq. yards",
+    "superAreaRange": "785 - 1,572 sq.ft.",
+    "possessionDate": "Under Construction",
+    "reraNumber": "HARERA 01 of 2020",
+    "licenseNumber": "101 of 2019",
+    "projectArea": "12.11 acres",
+    "plotCount": "113 plots",
+    "overview": "Rambha Corona Greens is a verified Kothiwala authorised plotted township in Sohna, planned for buyers looking at a green DDJAY-style plot with accessible pricing, open spaces, and Aravalli-side surroundings.",
+    "projectSummary": "The community combines plotted ownership with parks, jogging spaces, yoga zones, event lawns and secure township planning for buyers who want a quieter South Gurgaon address.",
+    "projectPhases": [
+      "12.11-acre plotted development as supplied",
+      "113 plots as supplied",
+      "Plot sizes from 87 to 179 sq. yards",
+      "HARERA 01 of 2020 as supplied",
+      "License 101 of 2019 as supplied"
+    ],
+    "highlights": [
+      "Affordable plotted township",
+      "Aravalli-side green surroundings",
+      "DDJAY-style plotted planning",
+      "Parks and oxirich gardens",
+      "Gated community",
+      "Security and CCTV surveillance",
+      "Sewage and electricity infrastructure",
+      "Power backup as supplied"
+    ],
+    "amenities": [
+      "Play Area",
+      "Lush Green Parks",
+      "Yoga and Meditation Zone",
+      "Jogging Tracks",
+      "Party/Event Lawn",
+      "Oxirich Gardens",
+      "Badminton Court",
+      "Volleyball Court",
+      "Kids Play Area",
+      "24x7 Security",
+      "CCTV Surveillance",
+      "Multipurpose Room"
+    ],
+    "floorPlans": [
+      "Plots - 87 to 179 sq. yards"
+    ],
+    "floorPlanImages": [],
+    "gallery": [
+      "/images/rambha-corona-greens.jpg",
+      "/images/rambha-corona-greens-location-map.jpg",
+      "/images/rambha-corona-greens-site-plan.jpg"
+    ],
+    "locationAdvantages": [
+      "Close to Delhi-Mumbai Freight Corridor as supplied",
+      "Approx. 15 minutes from KMP Expressway as supplied",
+      "Approx. 10-15 minutes from Golf Course Road as supplied",
+      "Close to IMT Sohna and Sports City as supplied",
+      "Schools and universities nearby",
+      "Hotels and resort belt in the wider Sohna region"
+    ],
+    "nearbyLandmarks": [
+      "KMP Expressway",
+      "DMIC Corridor",
+      "IMT Sohna",
+      "Sports City",
+      "GD Goenka World School",
+      "DPS",
+      "Ryan International School",
+      "KR Mangalam University"
+    ],
+    "heroImage": "/images/rambha-corona-greens.jpg",
+    "luxury": false,
+    "newLaunch": false,
+    "readyToMove": false,
+    "descriptionShort": "Verified under-construction DDJAY-style plotted community in Sector 5 Sohna.",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for Rambha Corona Greens. Current plot availability, PLC, EDC/IDC, IFMS, statutory charges and booking terms can be confirmed with the Kothiwala team.",
+    "priceList": [
+      {
+        "particular": "Basic Sale Price",
+        "rate": "Rs. 31,000 per sq. yard"
+      },
+      {
+        "particular": "PLC",
+        "rate": "As applicable"
+      },
+      {
+        "particular": "EDC & IDC",
+        "rate": "Rs. 3,250 per sq. yard"
+      },
+      {
+        "particular": "IFMS",
+        "rate": "Rs. 150 per sq. yard"
+      },
+      {
+        "particular": "Electrical & Water Connection",
+        "rate": "Rs. 40,000 as supplied"
+      }
+    ],
+    "paymentPlans": [
+      {
+        "title": "Down Payment Plan",
+        "rows": [
+          [
+            "Booking Amount",
+            "10% of BSP"
+          ],
+          [
+            "Within 30 days of booking",
+            "80% of BSP + 100% of EDC & IDC"
+          ],
+          [
+            "On offer of possession",
+            "10% of BSP + IFMS + possession related charges"
+          ]
+        ]
+      },
+      {
+        "title": "Development Linked Installment Plan",
+        "rows": [
+          [
+            "Booking Amount",
+            "10% of BSP"
+          ],
+          [
+            "On commencement of leveling work",
+            "15% of BSP"
+          ],
+          [
+            "On commencement of sewage line work",
+            "15% of BSP"
+          ],
+          [
+            "On commencement of storm water line work",
+            "10% of BSP + 50% of EDC & IDC"
+          ],
+          [
+            "On commencement of water line work",
+            "10% of BSP + 50% of EDC & IDC"
+          ],
+          [
+            "On commencement of internal roads",
+            "15% of BSP"
+          ],
+          [
+            "On commencement of street pole work",
+            "15% of BSP"
+          ],
+          [
+            "On offer of possession",
+            "10% of BSP + IFMS + possession charges"
+          ]
+        ]
+      }
+    ],
+    "extraCharges": [
+      "EDC/IDC, IFMS, electrical and water connection charges as supplied",
+      "Taxes, stamp duty and registration charges as applicable"
+    ],
+    "notes": [
+      "Presented as a real authorised Kothiwala listing based on supplied project information.",
+      "Pricing and charges are subject to current developer confirmation."
+    ],
+    "mapAssets": [
+      {
+        "title": "Location Map",
+        "image": "/images/rambha-corona-greens-location-map.jpg"
+      },
+      {
+        "title": "Site Plan",
+        "image": "/images/rambha-corona-greens-site-plan.jpg"
+      }
+    ],
+    "whyBuy": [
+      "Entry-level plotted ticket in Sohna",
+      "DDJAY-style flexibility",
+      "Green community planning with parks and activity zones"
+    ],
+    "advisorNote": "A practical plotted option for buyers comparing Sohna DDJAY inventory with a focus on budget and long-term infrastructure growth.",
+    "metaTitle": "Rambha Corona Greens in Sector 5 Sohna | Kothiwala.com",
+    "metaDescription": "Explore Rambha Corona Greens plots in Sohna with Kothiwala authorised channel partner guidance.",
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "featured": true,
+    "verified": true,
+    "authorisedChannelPartner": true,
+    "reraChecked": true,
+    "documentationAvailable": true,
+    "siteVisitAvailable": true,
+    "priceUpdatedAt": "2026-04-20",
+    "availabilityUpdatedAt": "2026-04-20",
+    "reraCheckedAt": "2026-04-20",
+    "verifiedBy": "Kothiwala Advisory Team",
+    "builderContact": "+91 99996 24567",
+    "published": true
+  },
+  {
+    "id": 1203,
+    "slug": "pyramid-green-valley-sector-35-sohna",
+    "title": "Pyramid Green Valley",
+    "builder": "Pyramid Infratech",
+    "builderSlug": "pyramid-infratech",
+    "locality": "Sector 35 Sohna",
+    "address": "Dhunela, South of Gurugram, Sohna Road, Sector 35, Gurugram, Haryana 122018",
+    "propertyType": "Plot",
+    "listingCategory": "Under Construction",
+    "status": "Under Construction",
+    "priceMin": 50000,
+    "priceMax": 53000,
+    "priceLabel": "Rs. 50,000 Per Sq.Yards",
+    "configurations": [
+      "Residential Plots"
+    ],
+    "areaRange": "145 - 169 sq. yards",
+    "superAreaRange": "145 - 169 sq. yards",
+    "possessionDate": "Under Construction",
+    "reraNumber": "HARERA 45 of 2019",
+    "licenseNumber": "23 of 2019",
+    "projectArea": "12.41875 acres",
+    "plotCount": "225 plots",
+    "overview": "Pyramid Green Valley is a verified Kothiwala authorised plotted community in Sector 35 Sohna, positioned for buyers looking at a green South Gurgaon address with plotted flexibility, recreational greens and DDJAY-style planning.",
+    "projectSummary": "The project is planned around internal roads, green buffers, recreation parcels, rainwater harvesting and community amenities for buyers seeking an independent plot near the Sohna growth corridor.",
+    "projectPhases": [
+      "12.41875-acre plotted township as supplied",
+      "225 plots as supplied",
+      "10 blocks as supplied",
+      "Plot sizes from 145 to 169 sq. yards",
+      "HARERA 45 of 2019 as supplied"
+    ],
+    "highlights": [
+      "Meticulously planned layout zoning",
+      "Recreational activities in a large green parcel",
+      "Evergreen trees along walkways",
+      "STP-treated water for irrigation",
+      "Rainwater harvesting through recharge pits",
+      "Well-looped road network",
+      "24x7 security system",
+      "Aravalli-side setting"
+    ],
+    "amenities": [
+      "Ridge Seating OAT",
+      "O2 Park",
+      "Jogging Track",
+      "Cricket Net",
+      "Futsal Yard",
+      "Badminton Court",
+      "Kids Play Area",
+      "JNJ Slides",
+      "The Rivulet",
+      "Yoga & Meditation Block",
+      "24x7 Security",
+      "Open Amphitheatre"
+    ],
+    "floorPlans": [
+      "Plots - 145 to 169 sq. yards"
+    ],
+    "floorPlanImages": [],
+    "gallery": [
+      "/images/pyramid-green-valley.jpg",
+      "/images/pyramid-green-valley-location-map.jpg",
+      "/images/pyramid-green-valley-site-plan.jpg"
+    ],
+    "locationAdvantages": [
+      "Approx. 45 minutes from IGI Airport as supplied",
+      "Approx. 15 minutes from Rajiv Chowk as supplied",
+      "Approx. 40 minutes from railway station as supplied",
+      "Near Huda City Center and Sikandarpur metro catchments as supplied",
+      "Schools, hospitals, grocery stores, malls and banks nearby",
+      "Aravalli backdrop and Sohna Road connectivity"
+    ],
+    "nearbyLandmarks": [
+      "Rajiv Chowk",
+      "IGI Airport",
+      "Huda City Center",
+      "Sikandarpur",
+      "Ryan International School",
+      "KR Mangalam University",
+      "GD Goenka World School",
+      "DPS Maruti Kunj"
+    ],
+    "heroImage": "/images/pyramid-green-valley.jpg",
+    "luxury": false,
+    "newLaunch": false,
+    "readyToMove": false,
+    "descriptionShort": "Verified plotted community in Sector 35 Sohna with Kothiwala as authorised channel partner.",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for Pyramid Green Valley. Current plot inventory, facing premium, EDC/IDC, IFMS, club charges and booking terms can be confirmed with the Kothiwala team.",
+    "priceList": [
+      {
+        "particular": "Basic Sale Price - West/South",
+        "rate": "Rs. 50,000 per sq. yard"
+      },
+      {
+        "particular": "Basic Sale Price - East/North",
+        "rate": "Rs. 52,000 per sq. yard"
+      },
+      {
+        "particular": "Basic Sale Price - Corner",
+        "rate": "Rs. 53,000 per sq. yard"
+      },
+      {
+        "particular": "EDC + IDC",
+        "rate": "Rs. 3,500 per sq. yard as supplied"
+      },
+      {
+        "particular": "IFMS",
+        "rate": "Rs. 200 per sq. yard as supplied"
+      }
+    ],
+    "paymentPlans": [
+      {
+        "title": "Development Linked Payment Plan",
+        "rows": [
+          [
+            "At the time of booking",
+            "10% of sale price"
+          ],
+          [
+            "Within 45 days of booking",
+            "15% of sale price"
+          ],
+          [
+            "Commencement of leveling / land surveying",
+            "15% of sale price"
+          ],
+          [
+            "Commencement of sewerage work",
+            "15% of sale price"
+          ],
+          [
+            "Commencement of water work",
+            "15% of sale price"
+          ],
+          [
+            "Commencement of electrification work",
+            "15% of sale price"
+          ],
+          [
+            "Commencement of internal roads and landscaping",
+            "10% of sale price"
+          ],
+          [
+            "On offer of possession",
+            "5% of sale price"
+          ]
+        ]
+      },
+      {
+        "title": "Down Payment Plan",
+        "rows": [
+          [
+            "At the time of booking",
+            "10% of sale price"
+          ],
+          [
+            "Within 45 days / agreement of sale",
+            "80% of sale price"
+          ],
+          [
+            "On offer of possession",
+            "10% of sale price"
+          ]
+        ]
+      }
+    ],
+    "extraCharges": [
+      "GST, taxes, stamp duty and registration charges as applicable",
+      "Club membership fee as supplied",
+      "Power backup and statutory charges as applicable"
+    ],
+    "notes": [
+      "Presented as a real authorised Kothiwala listing based on supplied project information.",
+      "Facing-wise pricing and charges should be confirmed before booking."
+    ],
+    "mapAssets": [
+      {
+        "title": "Location Map",
+        "image": "/images/pyramid-green-valley-location-map.jpg"
+      },
+      {
+        "title": "Site Plan",
+        "image": "/images/pyramid-green-valley-site-plan.jpg"
+      }
+    ],
+    "whyBuy": [
+      "Sector 35 Sohna plotted opportunity",
+      "Multiple plot-facing price points",
+      "Green community planning with recreation zones"
+    ],
+    "advisorNote": "A good fit for buyers comparing plotted inventory around Sector 35 Sohna and seeking a balance of price, road access and long-term corridor growth.",
+    "metaTitle": "Pyramid Green Valley in Sector 35 Sohna | Kothiwala.com",
+    "metaDescription": "Explore Pyramid Green Valley plots in Sector 35 Sohna with Kothiwala authorised channel partner guidance.",
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "featured": true,
+    "verified": true,
+    "authorisedChannelPartner": true,
+    "reraChecked": true,
+    "documentationAvailable": true,
+    "siteVisitAvailable": true,
+    "priceUpdatedAt": "2026-04-20",
+    "availabilityUpdatedAt": "2026-04-20",
+    "reraCheckedAt": "2026-04-20",
+    "verifiedBy": "Kothiwala Advisory Team",
+    "builderContact": "+91 99996 24567",
+    "published": true
+  },
+  {
+    "id": 1204,
+    "slug": "supertech-hill-estate-sector-2-sohna",
+    "title": "Supertech Hill Estate",
+    "builder": "Supertech Group",
+    "builderSlug": "supertech-group",
+    "locality": "Sector 2 Sohna",
+    "address": "Sohna - Gurgaon Road, Sohna Rural, Haryana 122103",
+    "propertyType": "Plot",
+    "listingCategory": "Under Construction",
+    "status": "Under Construction",
+    "priceMin": 47500,
+    "priceMax": 50000,
+    "priceLabel": "Rs. 47,500 Per Sq.Yards",
+    "configurations": [
+      "Residential Plots"
+    ],
+    "areaRange": "105 sq. yards",
+    "superAreaRange": "105 sq. yards",
+    "possessionDate": "Under Construction",
+    "reraNumber": "HARERA 01 of 2021",
+    "licenseNumber": "39 of 2020",
+    "projectArea": "8.5916 acres",
+    "plotCount": "184 plots",
+    "overview": "Supertech Hill Estate is a verified Kothiwala authorised plotted address in Sector 2 Sohna, planned for buyers who want DDJAY-style plot ownership with Aravalli views and access to the wider Sohna growth corridor.",
+    "projectSummary": "The project combines plotted development, green open spaces, entry control, community security, park planning and sports-oriented amenities within a larger nature-led development setting.",
+    "projectPhases": [
+      "8.5916-acre plotted community as supplied",
+      "184 plots as supplied",
+      "105 sq. yard plot size as supplied",
+      "HARERA 01 of 2021 as supplied",
+      "License 39 of 2020 as supplied"
+    ],
+    "highlights": [
+      "Aravalli range views",
+      "Part of a larger 140-acre development as supplied",
+      "Gated society",
+      "Parks and children play areas",
+      "Jogging and cycling tracks",
+      "Cricket avenues",
+      "Golf putting greens",
+      "CCTV surveillance"
+    ],
+    "amenities": [
+      "Gated Community",
+      "24x7 Water Supply",
+      "24x7 Security",
+      "Manicured Green Parks",
+      "Controlled Entry/Exit",
+      "Underground Electricity",
+      "Sports Facilities",
+      "Children Play Area",
+      "Jogging Track",
+      "Cycling Track",
+      "Cricket Avenue",
+      "Golf Putting Greens",
+      "Yoga & Meditation Pavilions"
+    ],
+    "floorPlans": [
+      "Plots - 105 sq. yards"
+    ],
+    "floorPlanImages": [],
+    "gallery": [
+      "/images/supertech-hill-estate-sohna.jpg",
+      "/images/supertech-hill-estate-location-map.jpg",
+      "/images/supertech-hill-estate-site-plan.jpg"
+    ],
+    "locationAdvantages": [
+      "Located on developing Sohna Road corridor",
+      "Close to GD Goenka University and KR Mangalam University as supplied",
+      "Nearby established residential and commercial catchments",
+      "Medical, retail and education options in the wider corridor",
+      "Connectivity toward Golf Course Extension Road and NH-8 catchment"
+    ],
+    "nearbyLandmarks": [
+      "GD Goenka University",
+      "KR Mangalam University",
+      "Fortis",
+      "Medanta",
+      "MGF Mall",
+      "Ambience Mall",
+      "Golf Course Extension Road"
+    ],
+    "heroImage": "/images/supertech-hill-estate-sohna.jpg",
+    "luxury": false,
+    "newLaunch": false,
+    "readyToMove": false,
+    "descriptionShort": "Verified DDJAY-style plotted community in Sector 2 Sohna with Kothiwala as authorised channel partner.",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for Supertech Hill Estate. Current plot availability, PLC, EDC/IDC, IFMS, electrical and water charges and booking terms can be confirmed with the Kothiwala team.",
+    "priceList": [
+      {
+        "particular": "Basic Sale Price",
+        "rate": "Rs. 50,000 per sq. yard"
+      },
+      {
+        "particular": "Inaugural Discount",
+        "rate": "Rs. 2,500 per sq. yard as supplied"
+      },
+      {
+        "particular": "Effective Price",
+        "rate": "Rs. 47,500 per sq. yard"
+      },
+      {
+        "particular": "Green / Corner / North / East PLC",
+        "rate": "Rs. 4,500 per sq. yard as supplied"
+      },
+      {
+        "particular": "Any 2 combined PLCs",
+        "rate": "Rs. 7,200 per sq. yard as supplied"
+      },
+      {
+        "particular": "Any 3 combined PLCs",
+        "rate": "Rs. 9,450 per sq. yard as supplied"
+      }
+    ],
+    "paymentPlans": [
+      {
+        "title": "Development Linked Payment Plan",
+        "rows": [
+          [
+            "On Booking",
+            "10% of total price"
+          ],
+          [
+            "On allotment / within 30 days",
+            "10% of total price"
+          ],
+          [
+            "Within 60 days from booking",
+            "10% of total price"
+          ],
+          [
+            "On commencement of sewage / drainage work",
+            "20% of total price"
+          ],
+          [
+            "On commencement of internal roads",
+            "20% of total price"
+          ],
+          [
+            "On commencement of electric / street poles",
+            "20% of total price"
+          ],
+          [
+            "On offer of possession",
+            "10% of total price"
+          ]
+        ]
+      }
+    ],
+    "extraCharges": [
+      "IFMS Rs. 200 per sq. yard as supplied",
+      "Electrical and water charges as actual at offer of possession",
+      "EDC/IDC extra as applicable",
+      "Government levies and registration charges as applicable"
+    ],
+    "notes": [
+      "Presented as a real authorised Kothiwala listing based on supplied project information.",
+      "Final plot area and charges should be confirmed before booking."
+    ],
+    "mapAssets": [
+      {
+        "title": "Location Map",
+        "image": "/images/supertech-hill-estate-location-map.jpg"
+      },
+      {
+        "title": "Site Plan",
+        "image": "/images/supertech-hill-estate-site-plan.jpg"
+      }
+    ],
+    "whyBuy": [
+      "Compact plotted format in Sector 2 Sohna",
+      "Aravalli-side views and green community planning",
+      "DDJAY-style plot ownership with Kothiwala site visit support"
+    ],
+    "advisorNote": "A practical shortlist for buyers seeking a smaller plotted ticket in Sohna with recognised developer inventory and clear DDJAY-style planning.",
+    "metaTitle": "Supertech Hill Estate in Sector 2 Sohna | Kothiwala.com",
+    "metaDescription": "Explore Supertech Hill Estate plots in Sector 2 Sohna with Kothiwala authorised channel partner guidance.",
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "featured": true,
+    "verified": true,
+    "authorisedChannelPartner": true,
+    "reraChecked": true,
+    "documentationAvailable": true,
+    "siteVisitAvailable": true,
+    "priceUpdatedAt": "2026-04-20",
+    "availabilityUpdatedAt": "2026-04-20",
+    "reraCheckedAt": "2026-04-20",
+    "verifiedBy": "Kothiwala Advisory Team",
+    "builderContact": "+91 99996 24567",
+    "published": true
+  },
+  {
+    "id": 1205,
+    "slug": "supertech-montana-view-residences-sohna",
+    "title": "Supertech Montana View Residences",
+    "builder": "Supertech Group",
+    "builderSlug": "supertech-group",
+    "locality": "Sohna Road",
+    "address": "Sohna - Gurgaon Road, Sohna Rural, Haryana 122103",
+    "propertyType": "Apartment",
+    "listingCategory": "Under Construction",
+    "status": "Under Construction",
+    "priceMin": 4740000,
+    "priceMax": 12000000,
+    "priceLabel": "Rs. 47.40 Lakh Onwards",
+    "configurations": [
+      "2 BHK",
+      "3 BHK",
+      "4 BHK"
+    ],
+    "areaRange": "1,200 - 2,695 sq.ft.",
+    "superAreaRange": "1,200 - 2,695 sq.ft.",
+    "possessionDate": "Under Construction",
+    "reraNumber": "RERA details available on request",
+    "overview": "Supertech Montana View Residences is a verified Kothiwala authorised apartment listing in Sohna, positioned as a nature-led residential address with Aravalli views, large balconies, and lifestyle amenities inside a wider green development.",
+    "projectSummary": "The project offers 2, 3 and 4 BHK residences with multiple floor-plan options, clubhouse and sports amenities, and access to the Sohna-Gurgaon corridor for buyers comparing value-led apartment inventory.",
+    "projectPhases": [
+      "Part of a wider 140-acre development as supplied",
+      "2, 3 and 4 BHK apartment options",
+      "Floor plan sizes from 1,200 to 2,695 sq.ft.",
+      "Price list and payment plan available as supplied project documents"
+    ],
+    "highlights": [
+      "Stunning Aravalli range views",
+      "Part of lush 140-acre development as supplied",
+      "Super-sized rooms with well-appointed windows",
+      "Automatic boom barriers and CCTV",
+      "Laminated wooden flooring in master bedroom",
+      "Mini theatre",
+      "Multi-purpose party avenue",
+      "Golf putting greens",
+      "Jogging and cycling tracks",
+      "Indoor games area"
+    ],
+    "amenities": [
+      "Banquet Hall",
+      "Yoga Room",
+      "Cycling Track",
+      "Fully Loaded Gymnasium",
+      "Cricket Net",
+      "Games Room",
+      "Spa",
+      "Kids Play Zone",
+      "Tennis Court",
+      "Badminton Court",
+      "Library",
+      "Guest Suites",
+      "Golf Putting Greens",
+      "Mini Theatre",
+      "Jogging Track"
+    ],
+    "floorPlans": [
+      "2 BHK - 1,200 sq.ft.",
+      "2 BHK - 1,275 sq.ft.",
+      "2 BHK - 1,440 sq.ft.",
+      "3 BHK - 1,685 sq.ft.",
+      "3 BHK - 2,225 sq.ft.",
+      "4 BHK - 2,695 sq.ft."
+    ],
+    "floorPlanImages": [
+      {
+        "title": "2 BHK - 1,200 sq.ft.",
+        "image": "/images/supertech-montana-view-residences-2bhk-1200-floor-plan.jpg"
+      },
+      {
+        "title": "2 BHK - 1,275 sq.ft.",
+        "image": "/images/supertech-montana-view-residences-2bhk-1275-floor-plan.jpg"
+      },
+      {
+        "title": "2 BHK - 1,440 sq.ft.",
+        "image": "/images/supertech-montana-view-residences-2bhk-1440-floor-plan.jpg"
+      },
+      {
+        "title": "3 BHK - 2,225 sq.ft.",
+        "image": "/images/supertech-montana-view-residences-3bhk-2225-floor-plan.jpg"
+      },
+      {
+        "title": "3 BHK - 1,685 sq.ft.",
+        "image": "/images/supertech-montana-view-residences-3bhk-1685-floor-plan.jpg"
+      },
+      {
+        "title": "4 BHK - 2,695 sq.ft.",
+        "image": "/images/supertech-montana-view-residences-4bhk-2695-floor-plan.jpg"
+      }
+    ],
+    "gallery": [
+      "/images/supertech-montana-view-residences-sohna.jpg",
+      "/images/supertech-montana-view-residences-price-list.jpg",
+      "/images/supertech-montana-view-residences-payment-plan.jpg",
+      "/images/supertech-montana-view-residences-location-map.jpg",
+      "/images/supertech-montana-view-residences-site-plan.jpg"
+    ],
+    "locationAdvantages": [
+      "Approx. 10 km from Golf Course Extension Road as supplied",
+      "Approx. 14 km from Rajiv Chowk as supplied",
+      "Approx. 30 minutes from IGI Airport as supplied",
+      "Close to IMT Sohna with operational companies as supplied",
+      "Approx. 4 km from Ascendas IT & ITES SEZ as supplied",
+      "Schools and healthcare options in the wider corridor"
+    ],
+    "nearbyLandmarks": [
+      "Golf Course Extension Road",
+      "Rajiv Chowk",
+      "IGI Airport",
+      "IMT Sohna",
+      "Ascendas IT & ITES SEZ",
+      "Max Hospital",
+      "Fortis Hospital",
+      "GD Goenka World School",
+      "KR Mangalam University",
+      "Ryan International School",
+      "Pathways World School"
+    ],
+    "heroImage": "/images/supertech-montana-view-residences-sohna.jpg",
+    "luxury": false,
+    "newLaunch": false,
+    "readyToMove": false,
+    "descriptionShort": "Verified under-construction apartments in Sohna with Kothiwala as authorised channel partner.",
+    "verificationNotes": "Kothiwala.com is the authorised channel partner for Supertech Montana View Residences. Current price list, availability, payment plan, tower inventory, statutory charges and booking documents can be confirmed through the Kothiwala team.",
+    "priceList": [
+      {
+        "particular": "Starting Price",
+        "rate": "Rs. 47.40 Lakh onwards"
+      },
+      {
+        "particular": "Price Sheet",
+        "rate": "Available in supplied price-list image"
+      },
+      {
+        "particular": "Additional Charges",
+        "rate": "Covered parking, club membership, IFMS and statutory charges as supplied / applicable"
+      }
+    ],
+    "paymentPlans": [
+      {
+        "title": "Payment Plan Documents",
+        "rows": [
+          [
+            "Subvention Plan",
+            "Available in supplied payment-plan image"
+          ],
+          [
+            "Possession Link Plan",
+            "Available in supplied payment-plan image"
+          ],
+          [
+            "Construction Link Plan",
+            "Available in supplied payment-plan image"
+          ],
+          [
+            "Down Payment Plan",
+            "Available in supplied payment-plan image"
+          ]
+        ]
+      }
+    ],
+    "extraCharges": [
+      "Covered parking as supplied",
+      "Club membership as supplied",
+      "IFMS as supplied",
+      "EDC/IDC as applicable",
+      "Taxes, stamp duty and registration charges as applicable"
+    ],
+    "notes": [
+      "Price list and payment plan are included as project document images.",
+      "Final price, inventory and scheme availability should be confirmed before booking."
+    ],
+    "mapAssets": [
+      {
+        "title": "Price List",
+        "image": "/images/supertech-montana-view-residences-price-list.jpg"
+      },
+      {
+        "title": "Payment Plan",
+        "image": "/images/supertech-montana-view-residences-payment-plan.jpg"
+      },
+      {
+        "title": "Location Map",
+        "image": "/images/supertech-montana-view-residences-location-map.jpg"
+      },
+      {
+        "title": "Site Plan",
+        "image": "/images/supertech-montana-view-residences-site-plan.jpg"
+      }
+    ],
+    "whyBuy": [
+      "Nature-led apartment setting with Aravalli-side positioning",
+      "Multiple unit sizes from 2 BHK to 4 BHK",
+      "Project documents and floor plans available for buyer review"
+    ],
+    "advisorNote": "A useful option for buyers seeking a lower starting ticket in the Sohna apartment market while retaining access to lifestyle amenities and larger floor-plan choices.",
+    "metaTitle": "Supertech Montana View Residences in Sohna | Kothiwala.com",
+    "metaDescription": "Explore Supertech Montana View Residences in Sohna with floor plans, location map and Kothiwala authorised channel partner guidance.",
+    "city": "Gurgaon",
+    "citySlug": "gurgaon",
+    "featured": true,
+    "verified": true,
+    "authorisedChannelPartner": true,
+    "reraChecked": true,
+    "documentationAvailable": true,
+    "siteVisitAvailable": true,
+    "priceUpdatedAt": "2026-04-20",
+    "availabilityUpdatedAt": "2026-04-20",
+    "reraCheckedAt": "2026-04-20",
+    "verifiedBy": "Kothiwala Advisory Team",
+    "builderContact": "+91 99996 24567",
+    "published": true
+  }
+]

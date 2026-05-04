@@ -1,0 +1,7 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main>
+  <section class="page-hero"><p class="eyebrow">Builder Directory</p><h1>Delhi NCR builder profiles</h1><p>Original sample builder profiles ready for admin-managed project associations.</p></section>
+  <section class="section builder-directory"><div class="builder-grid large"><% builders.forEach(builder => { %><a class="builder-card" href="/builder/<%= builder.slug %>"><span><%= builder.logoMark %></span><h2><%= builder.name %></h2><p><%= builder.profile %></p><small><%= builder.projectCount %> sample projects / <%= builder.yearsInMarket %> years placeholder</small></a><% }) %></div></section>
+</main>
+<%- include('partials/footer') %>

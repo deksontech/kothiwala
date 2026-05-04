@@ -1,0 +1,39 @@
+<form class="search-panel" action="/properties" method="get">
+  <label>City
+    <select name="city">
+      <option value="">Any city</option>
+      <% cities.forEach(city => { %><option value="<%= city.slug %>"><%= city.name %></option><% }) %>
+    </select>
+  </label>
+  <label>Locality<input type="text" name="q" placeholder="Sector, locality, project" data-autocomplete></label>
+  <label>Budget
+    <select name="budget">
+      <option value="">Any budget</option>
+      <option value="under-80l">Under 80 Lakhs</option>
+      <option value="80l-1-5cr">80 Lakhs - 1.5 Cr</option>
+      <option value="1-5cr-3cr">1.5 Cr - 3 Cr</option>
+      <option value="3cr-plus">3 Cr+</option>
+    </select>
+  </label>
+  <label>Property Type
+    <select name="type">
+      <option value="">Any type</option>
+      <option value="apartment">Apartment</option>
+      <option value="villa">Villa</option>
+      <option value="builder-floor">Builder Floor</option>
+      <option value="penthouse">Penthouse</option>
+      <option value="commercial-office">Commercial Office</option>
+      <option value="retail-shop">Retail Shop</option>
+    </select>
+  </label>
+  <label>Status
+    <select name="status">
+      <option value="">Any status</option>
+      <option value="new-launch">New Launch</option>
+      <option value="under-construction">Under Construction</option>
+      <option value="ready-to-move">Ready to Move</option>
+      <option value="possession-soon">Possession Soon</option>
+    </select>
+  </label>
+  <button class="btn btn-gold" type="submit">Search</button>
+</form>

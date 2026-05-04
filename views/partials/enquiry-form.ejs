@@ -1,0 +1,9 @@
+<form class="enquiry-form" action="/enquire" method="post">
+  <input type="hidden" name="source" value="<%= typeof source !== 'undefined' ? source : 'website' %>">
+  <label>Name<input name="name" type="text" placeholder="Your name" required></label>
+  <label>Phone<input name="phone" type="tel" placeholder="+91" required></label>
+  <label>Email<input name="email" type="email" placeholder="you@example.com"></label>
+  <label>Interested In<input name="interestedIn" type="text" value="<%= typeof interestedIn !== 'undefined' ? interestedIn : '' %>" placeholder="City, project, or budget"></label>
+  <label>Message<textarea name="message" rows="4" placeholder="Tell us what you are looking for"></textarea></label>
+  <button class="btn btn-gold" type="submit">Request Callback</button>
+</form>

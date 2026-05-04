@@ -1,0 +1,19 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main>
+  <section class="page-hero">
+    <p class="eyebrow">Kothiwala Advisory</p>
+    <h1>Property guidance for Delhi NCR buyers.</h1>
+    <p>Practical guides for choosing corridors, reading RERA details, comparing payment plans, and shortlisting with confidence.</p>
+  </section>
+  <section class="section advisory-grid">
+    <% posts.forEach(post => { %>
+      <a class="advisory-card" href="/advisory/<%= post.slug %>">
+        <span><%= post.category %></span>
+        <h2><%= post.title %></h2>
+        <p><%= post.intro %></p>
+      </a>
+    <% }) %>
+  </section>
+</main>
+<%- include('partials/footer') %>

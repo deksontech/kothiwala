@@ -1,0 +1,32 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main class="admin-page">
+  <section class="page-hero admin-hero"><p class="eyebrow">Properties</p><h1>Manage property records</h1><p>Add, edit, and delete local JSON property inventory.</p></section>
+  <section class="section admin-layout">
+    <%- include('partials/admin-nav') %>
+    <div class="admin-workspace">
+      <div class="admin-toolbar"><h2><%= properties.length %> properties</h2><a class="btn btn-gold" href="/admin/properties/new">Add Property</a></div>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead><tr><th>Project</th><th>City</th><th>Price</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody>
+            <% properties.forEach(property => { %>
+              <tr>
+                <td><strong><%= property.title %></strong><span><%= property.builder %></span></td>
+                <td><%= property.locality %>, <%= property.city %></td>
+                <td><%= priceRange(property) %></td>
+                <td><span class="table-pill"><%= property.status %></span></td>
+                <td class="table-actions">
+                  <a href="/property/<%= property.slug %>" target="_blank" rel="noreferrer">View</a>
+                  <a href="/admin/properties/<%= property.id %>/edit">Edit</a>
+                  <form action="/admin/properties/<%= property.id %>/delete" method="post" onsubmit="return confirm('Delete this property?')"><button type="submit">Delete</button></form>
+                </td>
+              </tr>
+            <% }) %>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+<%- include('partials/footer') %>

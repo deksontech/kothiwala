@@ -1,0 +1,38 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main class="admin-page">
+  <section class="page-hero admin-hero">
+    <p class="eyebrow">Admin Dashboard</p>
+    <h1>Manage Kothiwala.com&reg; inventory</h1>
+    <p>Add verified property records, maintain builder profiles, and review buyer enquiries from one clean workspace.</p>
+    <% if (typeof query !== 'undefined' && query.saved) { %><div class="notice">Update saved successfully.</div><% } %>
+  </section>
+  <section class="section admin-layout">
+    <%- include('partials/admin-nav') %>
+    <div class="admin-workspace">
+      <div class="admin-stat-grid">
+        <a href="/admin/properties"><span>Properties</span><strong><%= properties.length %></strong></a>
+        <a href="/admin/builders"><span>Builders</span><strong><%= builders.length %></strong></a>
+        <a href="/admin/enquiries"><span>Enquiries</span><strong><%= enquiries.length %></strong></a>
+        <a href="/admin/submissions"><span>Pending Partner Review</span><strong><%= submissions.filter(item => item.status === 'pending-review').length %></strong></a>
+        <a href="/admin/settings"><span>Maintenance</span><strong><%= settings.maintenanceMode ? 'On' : 'Off' %></strong></a>
+        <a href="/admin/properties/new"><span>Quick Action</span><strong>Add Listing</strong></a>
+      </div>
+      <div class="admin-card">
+        <h2>Import approved property JSON</h2>
+        <p>Paste only data you own, licensed data, or records you have permission to publish.</p>
+        <form action="/admin/import-json" method="post" class="admin-form">
+          <textarea name="inventoryJson" rows="14"><%= JSON.stringify(inventorySchema.sampleImport, null, 2) %></textarea>
+          <button class="btn btn-blue" type="submit">Import JSON</button>
+        </form>
+      </div>
+      <div class="admin-card">
+        <h2>Import-ready fields</h2>
+        <div class="schema-tags">
+          <% inventorySchema.requiredFields.concat(inventorySchema.recommendedFields).forEach(field => { %><span><%= field %></span><% }) %>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<%- include('partials/footer') %>

@@ -1,0 +1,48 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main class="admin-page">
+  <section class="page-hero admin-hero">
+    <p class="eyebrow">Site Settings</p>
+    <h1>Control launch access</h1>
+    <p>Switch maintenance mode on or off without editing server code or deployment settings.</p>
+    <% if (typeof query !== 'undefined' && query.saved) { %><div class="notice">Settings updated successfully.</div><% } %>
+  </section>
+
+  <section class="section admin-layout">
+    <%- include('partials/admin-nav') %>
+    <div class="admin-workspace">
+      <div class="admin-card maintenance-admin-card">
+        <div>
+          <p class="eyebrow"><%= settings.maintenanceMode ? 'Currently Private' : 'Currently Public' %></p>
+          <h2>Maintenance mode is <%= settings.maintenanceMode ? 'On' : 'Off' %></h2>
+          <p>
+            When this is on, public visitors see the maintenance page. Logged-in admins can still preview the complete website.
+          </p>
+        </div>
+
+        <form action="/admin/settings/maintenance" method="post" class="admin-form maintenance-toggle-form">
+          <label class="switch-field">
+            <input type="checkbox" name="maintenanceMode" <%= settings.maintenanceMode ? 'checked' : '' %>>
+            <span></span>
+            <strong>Keep website under maintenance</strong>
+          </label>
+          <button class="btn btn-gold" type="submit">Save Maintenance Setting</button>
+        </form>
+      </div>
+
+      <div class="admin-card">
+        <h2>How this behaves</h2>
+        <div class="schema-tags">
+          <span>Public homepage blocked</span>
+          <span>Admin login allowed</span>
+          <span>Admin preview allowed</span>
+          <span>Robots blocked while private</span>
+        </div>
+        <p class="admin-help-text">
+          After switching maintenance on, log out and open <strong>/</strong> in a fresh browser or incognito window to confirm the public view is blocked.
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+<%- include('partials/footer') %>
