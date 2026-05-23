@@ -1,0 +1,134 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<main>
+  <section class="listing-hero premium-listing-hero land-premium-hero">
+    <div>
+      <p class="eyebrow">Land Advisory</p>
+      <h1><%= pageTitle %></h1>
+      <p><%= intro %></p>
+      <div class="listing-hero-stats">
+        <span><strong><%= properties.length %></strong> active opportunities</span>
+        <span><strong><%= allProperties.filter(p => p.propertyType === 'Land Parcel').length %></strong> direct land mandates</span>
+        <span><strong><%= allProperties.filter(p => p.propertyType !== 'Land Parcel').length %></strong> plotted communities</span>
+      </div>
+      <div class="listing-hero-chips">
+        <a href="/land?verified=on">Verified only</a>
+        <a href="/land?partner=on">Authorised partner</a>
+        <a href="/land?status=ready-to-move">Ready to move plots</a>
+        <a href="/land?status=under-construction">Under construction</a>
+        <a href="/land?type=land-parcel">Land parcels</a>
+      </div>
+    </div>
+    <aside class="listing-lead-card">
+      <span>Land shortlist support</span>
+      <h2>Need help comparing plots vs direct land deals?</h2>
+      <p>We can help you separate plotted communities, DDJAY options, and larger land parcels before documentation review and site visits.</p>
+      <a class="btn btn-gold" href="/contact">Request Callback</a>
+      <a class="listing-call-link" href="tel:+919999624567">Call +91 99996 24567</a>
+    </aside>
+  </section>
+
+  <section class="listing-shell">
+    <button class="btn btn-blue filter-toggle" data-filter-toggle>Filters</button>
+    <aside class="filters listing-filter-panel" data-filters>
+      <form action="/land" method="get">
+        <div class="filter-title">
+          <p class="eyebrow">Refine</p>
+          <h2>Land Filters</h2>
+        </div>
+        <label>City<select name="city"><option value="">Any city</option><% cities.forEach(city => { %><option value="<%= city.slug %>" <%= query.city === city.slug ? 'selected' : '' %>><%= city.name %></option><% }) %></select></label>
+        <label>Location or Project<input name="q" value="<%= query.q || '' %>" placeholder="Search sector, road, plotted community" data-autocomplete></label>
+        <label>Budget<select name="budget">
+          <option value="">Any budget</option>
+          <option value="under-80l" <%= query.budget === 'under-80l' ? 'selected' : '' %>>Under 80 Lakhs</option>
+          <option value="80l-1-5cr" <%= query.budget === '80l-1-5cr' ? 'selected' : '' %>>80 Lakhs - 1.5 Cr</option>
+          <option value="1-5cr-3cr" <%= query.budget === '1-5cr-3cr' ? 'selected' : '' %>>1.5 Cr - 3 Cr</option>
+          <option value="3cr-plus" <%= query.budget === '3cr-plus' ? 'selected' : '' %>>3 Cr+</option>
+        </select></label>
+        <label>Opportunity Type<select name="type">
+          <option value="">Any land type</option>
+          <option value="plot" <%= query.type === 'plot' ? 'selected' : '' %>>Plot</option>
+          <option value="residential-plot" <%= query.type === 'residential-plot' ? 'selected' : '' %>>Residential Plot</option>
+          <option value="land-parcel" <%= query.type === 'land-parcel' ? 'selected' : '' %>>Land Parcel</option>
+        </select></label>
+        <label>Status<select name="status">
+          <option value="">Any status</option>
+          <option value="new-launch" <%= query.status === 'new-launch' ? 'selected' : '' %>>New Launch</option>
+          <option value="under-construction" <%= query.status === 'under-construction' ? 'selected' : '' %>>Under Construction</option>
+          <option value="ready-to-move" <%= query.status === 'ready-to-move' ? 'selected' : '' %>>Ready to Move</option>
+        </select></label>
+        <label class="check-field"><input name="verified" type="checkbox" <%= query.verified === 'on' ? 'checked' : '' %>> Verified only</label>
+        <label class="check-field"><input name="partner" type="checkbox" <%= query.partner === 'on' ? 'checked' : '' %>> Authorised partner inventory</label>
+        <button class="btn btn-gold" type="submit">Apply Filters</button>
+        <a class="btn btn-light" href="/land">Reset</a>
+      </form>
+    </aside>
+
+    <div class="results listing-results">
+      <div class="results-head">
+        <div>
+          <p class="eyebrow">Curated Land Inventory</p>
+          <h2><%= properties.length %> land opportunities found</h2>
+          <p>Compare plotted communities, direct land parcels, advisory readiness, and current pricing structure before moving into diligence.</p>
+        </div>
+        <form action="/land" method="get">
+          <% Object.entries(query || {}).forEach(([key, value]) => { if (key !== 'sort' && value) { %>
+            <input type="hidden" name="<%= key %>" value="<%= value %>">
+          <% } }) %>
+          <select name="sort" onchange="this.form.submit()">
+            <option value="featured" <%= (query.sort || 'featured') === 'featured' ? 'selected' : '' %>>Featured</option>
+            <option value="price-low" <%= query.sort === 'price-low' ? 'selected' : '' %>>Price low to high</option>
+            <option value="price-high" <%= query.sort === 'price-high' ? 'selected' : '' %>>Price high to low</option>
+            <option value="newest" <%= query.sort === 'newest' ? 'selected' : '' %>>Newest</option>
+          </select>
+        </form>
+      </div>
+
+      <div class="listing-trust-strip">
+        <span>Land-use context and positioning</span>
+        <span>Price and availability guidance</span>
+        <span>Site visit and documentation support</span>
+      </div>
+
+      <% const activeFilters = Object.entries(query || {}).filter(([key, value]) => value && key !== 'sort'); %>
+      <% if (activeFilters.length) { %>
+        <div class="active-filter-row">
+          <span>Active filters</span>
+          <% activeFilters.forEach(([key, value]) => { const nextQuery = { ...(query || {}) }; delete nextQuery[key]; const qs = new URLSearchParams(nextQuery).toString(); %>
+            <a href="/land<%= qs ? '?' + qs : '' %>"><%= key.replace(/([A-Z])/g, ' $1').replace('-', ' ') %>: <%= String(value).replace(/-/g, ' ') %> x</a>
+          <% }) %>
+          <a class="clear" href="/land">Clear all</a>
+        </div>
+      <% } %>
+
+      <% if (properties.length) { %>
+        <div class="listing-project-grid">
+          <% properties.forEach(property => { %>
+            <%- include('partials/listing-project-card', { property }) %>
+          <% }) %>
+        </div>
+      <% } else { %>
+        <div class="empty-state">
+          <h2>No matching land opportunities yet</h2>
+          <p>Try widening your filters or let Kothiwala.com help with a manual land shortlist.</p>
+          <a class="btn btn-blue" href="/land">View all land inventory</a>
+        </div>
+      <% } %>
+    </div>
+
+    <aside class="listing-side-rail">
+      <div class="rail-card">
+        <p class="eyebrow">Land Advisory</p>
+        <h3>Plots, parcels, and corridor-led land opportunities</h3>
+        <p>Use this page when you want to compare plotted townships, direct land parcels, and development potential in one place.</p>
+        <a class="btn btn-blue" href="/contact">Talk to Advisor</a>
+      </div>
+      <div class="rail-card dark">
+        <h3>Before going live on a land deal</h3>
+        <p>We recommend checking title flow, exact location pin, land-use support, pricing validity, and owner-approved public wording.</p>
+        <a class="btn btn-gold" href="/contact">Request Diligence Support</a>
+      </div>
+    </aside>
+  </section>
+</main>
+<%- include('partials/footer') %>

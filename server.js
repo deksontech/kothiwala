@@ -500,6 +500,11 @@ function filterProperties(query = {}, base = publicProperties()) {
   return results;
 }
 
+function isLandOpportunity(property) {
+  return ['Plot', 'Residential Plot', 'Land Parcel'].includes(property.propertyType)
+    || /plot|land/i.test(String(property.listingCategory || ''));
+}
+
 function renderPage(res, view, data) {
   res.render(view, {
     meta: {
@@ -543,7 +548,7 @@ app.get('/', (req, res) => {
       { label: 'Commercial Projects', badge: 'Hot', href: '/commercial-properties', image: 'https://images.unsplash.com/photo-1497366858526-0766cadbe8fa?auto=format&fit=crop&w=900&q=80' },
       { label: 'SCO & Retail', badge: 'New', href: '/commercial-properties?type=retail-shop', image: 'https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=80' },
       { label: 'Builder & Independent Floor', badge: 'Featured', href: '/properties?type=builder-floor', image: 'https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=900&q=80' },
-      { label: 'Plots In Gurgaon', badge: 'Best Value', href: '/properties/gurgaon?q=plots', image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80' },
+      { label: 'Land & Plotted Deals', badge: 'Best Value', href: '/land', image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80' },
       { label: 'Luxury Villas', badge: 'Premium', href: '/luxury-homes?type=villa', image: 'https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=900&q=80' },
       { label: 'Industrial Plots', badge: 'Investment', href: '/commercial-properties?q=industrial', image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80' }
     ],
@@ -589,6 +594,21 @@ app.get('/new-launches', (req, res) => categoryPage(req, res, 'new-launch', 'New
 app.get('/ready-to-move', (req, res) => categoryPage(req, res, 'ready-to-move', 'Ready to Move Properties', 'Completed and near-immediate possession homes across Delhi NCR.'));
 app.get('/luxury-homes', (req, res) => categoryPage(req, res, 'luxury', 'Luxury Homes', 'Premium apartments, villas, penthouses, and low-density homes across Delhi NCR.'));
 app.get('/commercial-properties', (req, res) => categoryPage(req, res, null, 'Commercial Properties', 'Office suites and retail shops for Delhi NCR investors.', p => ['Commercial Office', 'Retail Shop'].includes(p.propertyType)));
+app.get('/land', (req, res) => {
+  const landBase = publicProperties().filter(isLandOpportunity);
+  const landProperties = filterProperties(req.query, landBase);
+  renderPage(res, 'land', {
+    properties: landProperties,
+    allProperties: landBase,
+    query: req.query,
+    pageTitle: 'Land Opportunities',
+    intro: 'Explore plotted communities, land parcels, and development-led opportunities across Gurgaon and Sohna with clearer land-use context, pricing guidance, and advisory support.',
+    meta: {
+      title: 'Land Opportunities | Kothiwala.com',
+      description: 'Explore plots, plotted communities, and land parcels across Gurgaon and Sohna with Kothiwala.com advisory support.'
+    }
+  });
+});
 
 Object.entries(localityPages).forEach(([route, page]) => {
   app.get(route, (req, res) => {
@@ -1035,7 +1055,7 @@ app.get('/robots.txt', (req, res) => {
 });
 
 app.get('/sitemap.xml', (req, res) => {
-  const urls = ['/', '/properties', ...Object.keys(cityInfo).map(slug => `/properties/${slug}`), '/new-launches', '/ready-to-move', '/luxury-homes', '/commercial-properties', '/builders', '/about', '/contact', '/post-property', '/advisory', '/compare', '/privacy-policy', '/terms-and-conditions', '/disclaimer', ...Object.keys(localityPages), ...Object.keys(corridorPages).map(slug => `/corridors/${slug}`), ...advisoryPosts.map(post => `/advisory/${post.slug}`), ...publicProperties().map(p => `/property/${p.slug}`), ...builders.map(b => `/builder/${b.slug}`)];
+  const urls = ['/', '/properties', '/land', ...Object.keys(cityInfo).map(slug => `/properties/${slug}`), '/new-launches', '/ready-to-move', '/luxury-homes', '/commercial-properties', '/builders', '/about', '/contact', '/post-property', '/advisory', '/compare', '/privacy-policy', '/terms-and-conditions', '/disclaimer', ...Object.keys(localityPages), ...Object.keys(corridorPages).map(slug => `/corridors/${slug}`), ...advisoryPosts.map(post => `/advisory/${post.slug}`), ...publicProperties().map(p => `/property/${p.slug}`), ...builders.map(b => `/builder/${b.slug}`)];
   res.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(url => `<url><loc>${BASE_URL}${url}</loc><changefreq>weekly</changefreq></url>`).join('')}</urlset>`);
 });
 
@@ -1049,7 +1069,5 @@ app.use((req, res) => {
 app.listen(PORT, () => {
   console.log(`Kothiwala.com running at http://localhost:${PORT}`);
 });
-
-
 
 

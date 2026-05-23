@@ -3986,6 +3986,40 @@ table tbody tr:hover {
     right: 12px;
     transform: none;
   }
+
+  .portal-card-track,
+  .home-card-grid,
+  .recommended-image-grid,
+  .dream-category-grid {
+    align-items: stretch;
+    flex-wrap: nowrap;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .portal-card-track .portal-project-card.unified-property-card,
+  .home-card-grid .portal-project-card.unified-property-card,
+  .recommended-image-card,
+  .dream-category-card,
+  .dream-category-card.wide {
+    flex: 0 0 clamp(248px, 82vw, 330px);
+    width: clamp(248px, 82vw, 330px);
+    min-width: clamp(248px, 82vw, 330px);
+    max-width: clamp(248px, 82vw, 330px);
+    scroll-snap-align: start;
+  }
+
+  .portal-card-track .portal-project-card.unified-property-card,
+  .home-card-grid .portal-project-card.unified-property-card {
+    min-height: 100%;
+  }
+
+  .home-card-grid .portal-project-card.unified-property-card h3,
+  .portal-card-track .portal-project-card.unified-property-card h3 {
+    white-space: normal;
+    word-break: break-word;
+  }
 }
 
 .premium-listing-hero {
@@ -9598,5 +9632,72 @@ textarea:focus {
   .property-brochure-page .premium-detail-layout .insight-panel,
   .property-brochure-page .premium-detail-layout .verification-disclaimer {
     padding: 22px 18px 22px 20px;
+  }
+}
+
+@media (max-width: 760px) {
+  .portal-card-track,
+  .home-card-grid,
+  .recommended-image-grid,
+  .dream-category-grid {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    gap: 14px !important;
+    padding: 10px 2px 18px !important;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .portal-card-track::-webkit-scrollbar,
+  .home-card-grid::-webkit-scrollbar,
+  .recommended-image-grid::-webkit-scrollbar,
+  .dream-category-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .portal-card-track > .portal-project-card.unified-property-card,
+  .home-card-grid > .portal-project-card.unified-property-card,
+  .recommended-image-grid > .recommended-image-card,
+  .dream-category-grid > .dream-category-card,
+  .dream-category-grid > .dream-category-card.wide {
+    flex: 0 0 min(82vw, 330px) !important;
+    width: min(82vw, 330px) !important;
+    min-width: min(82vw, 330px) !important;
+    max-width: min(82vw, 330px) !important;
+    scroll-snap-align: start;
+  }
+
+  .portal-card-track > .portal-project-card.unified-property-card,
+  .home-card-grid > .portal-project-card.unified-property-card {
+    display: flex !important;
+    flex-direction: column !important;
+    min-height: 100%;
+  }
+
+  .portal-card-track > .portal-project-card.unified-property-card .portal-project-media,
+  .home-card-grid > .portal-project-card.unified-property-card .portal-project-media {
+    height: 176px !important;
+    min-height: 176px !important;
+  }
+
+  .portal-card-track > .portal-project-card.unified-property-card .portal-project-body,
+  .home-card-grid > .portal-project-card.unified-property-card .portal-project-body {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .portal-card-track > .portal-project-card.unified-property-card h3,
+  .home-card-grid > .portal-project-card.unified-property-card h3 {
+    white-space: normal !important;
+    word-break: break-word;
+  }
+
+  .whatsapp-float {
+    right: 14px;
+    bottom: 86px;
+    padding: 11px 14px;
   }
 }

@@ -323,5 +323,20 @@
     "speciality": "Luxury residential apartments",
     "metaTitle": "Tulip Infratech | Kothiwala.com",
     "metaDescription": "View Tulip Infratech project information and Kothiwala.com authorised inventory across Gurugram."
+  },
+  {
+    "id": 22,
+    "slug": "private-land-mandate",
+    "name": "Private Land Mandate",
+    "logoMark": "LM",
+    "profile": "Select land-parcel opportunities on Kothiwala.com are represented as direct advisory mandates, where Kothiwala.com? helps buyers review location fit, land use positioning, document readiness, and introduction workflow before commercial engagement.",
+    "yearsInMarket": 0,
+    "projectCount": 1,
+    "activeCities": [
+      "Gurgaon"
+    ],
+    "speciality": "Strategic land parcels and institutional opportunities",
+    "metaTitle": "Private Land Mandate | Kothiwala.com",
+    "metaDescription": "View strategic land parcel opportunities presented through Kothiwala.com advisory support in Gurugram."
   }
 ]
