@@ -293,5 +293,35 @@
     "logoMark": "SG",
     "profile": "Supertech Group inventory on Kothiwala.com is handled as authorised channel partner stock for verified enquiries, availability checks, and project walkthrough support.",
     "speciality": "Residential apartments and plotted communities"
+  },
+  {
+    "id": 20,
+    "slug": "signature-global",
+    "name": "Signature Global",
+    "logoMark": "SG",
+    "profile": "Signature Global inventory on Kothiwala.com is presented for buyer discovery, pricing guidance, site visits, and booking coordination through Kothiwala.com as an authorised channel partner where applicable.",
+    "yearsInMarket": 0,
+    "projectCount": 1,
+    "activeCities": [
+      "Gurgaon"
+    ],
+    "speciality": "Premium residential developments",
+    "metaTitle": "Signature Global | Kothiwala.com",
+    "metaDescription": "View Signature Global project information and Kothiwala.com advisory support for Gurugram properties."
+  },
+  {
+    "id": 21,
+    "slug": "tulip-infratech",
+    "name": "Tulip Infratech",
+    "logoMark": "TI",
+    "profile": "Tulip Infratech inventory on Kothiwala.com is handled with Kothiwala.com? as an authorised channel partner for luxury buyer enquiries, inventory checks, brochure access, pricing guidance, and site visit coordination across Gurugram.",
+    "yearsInMarket": 20,
+    "projectCount": 3,
+    "activeCities": [
+      "Gurgaon"
+    ],
+    "speciality": "Luxury residential apartments",
+    "metaTitle": "Tulip Infratech | Kothiwala.com",
+    "metaDescription": "View Tulip Infratech project information and Kothiwala.com authorised inventory across Gurugram."
   }
 ]

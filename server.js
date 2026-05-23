@@ -8,7 +8,7 @@ const BASE_URL = (process.env.BASE_URL || `http://localhost:${PORT}`).replace(/\
 const rawProperties = require('./data/properties.json');
 const builders = require('./data/builders.json');
 const inventorySchema = require('./data/inventory-schema.json');
-const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'admin123';
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'Ollie@5517';
 const ADMIN_COOKIE = 'kothiwala_admin';
 const DEFAULT_MAINTENANCE_MODE = ['1', 'true', 'yes', 'on'].includes(String(process.env.MAINTENANCE_MODE || '').toLowerCase());
 const GA_MEASUREMENT_ID = process.env.GA_MEASUREMENT_ID || '';
@@ -518,10 +518,12 @@ function renderPage(res, view, data) {
 
 app.get('/', (req, res) => {
   const visibleProperties = publicProperties();
+  const spotlightProject = visibleProperties.find(p => p.spotlight) || visibleProperties.find(p => p.featured);
   const gurgaonProperties = visibleProperties.filter(p => p.citySlug === 'gurgaon');
   const commercialProperties = visibleProperties.filter(p => ['Commercial Office', 'Retail Shop'].includes(p.propertyType));
   renderPage(res, 'home', {
     properties: visibleProperties,
+    spotlightProject,
     featured: visibleProperties.filter(p => p.featured).slice(0, 6),
     heroSlides: [
       { title: 'Downtown 66', location: 'Sector 66, Golf Course Extension Road, Gurgaon', price: 'Rs 6.5 Cr onwards', image: '/images/downtown-66.webp', slug: 'downtown-66-gurgaon' },
@@ -1047,7 +1049,6 @@ app.use((req, res) => {
 app.listen(PORT, () => {
   console.log(`Kothiwala.com running at http://localhost:${PORT}`);
 });
-
 
 
 

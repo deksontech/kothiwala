@@ -43,15 +43,15 @@
       <a href="/properties/noida?q=Sector 150">Noida Sector 150</a>
       <a href="/properties/delhi?q=Dwarka">Delhi Dwarka</a>
     </div>
-    <% if (featured.length) { %>
-      <a class="hero-promo-banner" href="/property/<%= featured[0].slug %>">
-        <img src="<%= featured[0].heroImage %>" alt="<%= featured[0].title %> promotional visual">
+    <% if (spotlightProject) { %>
+      <a class="hero-promo-banner homepage-spotlight-banner" href="/property/<%= spotlightProject.slug %>">
+        <img src="<%= spotlightProject.heroImage %>" alt="<%= spotlightProject.title %> promotional visual">
         <div>
           <p class="eyebrow">Spotlight project</p>
-          <h2><%= featured[0].title %></h2>
-          <p><%= featured[0].configurations.join(' and ') %> premium residences in <%= featured[0].locality %>, <%= featured[0].city %></p>
+          <h2><%= spotlightProject.title %></h2>
+          <p><%= spotlightProject.configurations.join(' and ') %> premium residences in <%= spotlightProject.locality %>, <%= spotlightProject.city %></p>
         </div>
-        <strong><%= priceRange(featured[0]) %></strong>
+        <strong><%= priceRange(spotlightProject) %></strong>
       </a>
     <% } %>
   </section>

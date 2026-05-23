@@ -27,7 +27,7 @@ npm run dev
 Open:
 
 ```text
-http://localhost:3001
+http://localhost:3000
 ```
 
 Production-style local run:
@@ -45,19 +45,19 @@ Copy `.env.example` values into your Hostinger Node app environment settings.
 NODE_ENV=production
 PORT=3000
 BASE_URL=https://kothiwala.com
-ADMIN_PASSWORD=replace-with-a-long-unique-password
+ADMIN_PASSWORD=Ollie@5517
 MAINTENANCE_MODE=true
 GA_MEASUREMENT_ID=
 ```
 
 Important:
 
-- `ADMIN_PASSWORD` is required for production. The app will refuse to start in production with the demo password.
+- `ADMIN_PASSWORD` should be set in production so you can rotate admin access without editing code.
 - `BASE_URL` is used for `robots.txt`, `sitemap.xml`, and structured data links.
 - `MAINTENANCE_MODE=true` shows a maintenance page to public visitors while logged-in admins can preview the full site. Set it to `false` or remove it when you are ready to launch publicly.
 - Admins can also control maintenance mode from `/admin/settings`. The saved setting lives in `data/settings.json` and takes effect immediately after saving.
 - `GA_MEASUREMENT_ID` is optional. Add your Google Analytics measurement ID when analytics is ready.
-- Use a long unique admin password before launch.
+- Current admin password is `Ollie@5517`. Change it in Hostinger environment variables whenever you want to rotate access.
 
 ## Main Routes
 

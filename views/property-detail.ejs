@@ -1,7 +1,29 @@
 <%- include('partials/head') %>
 <%- include('partials/header') %>
-<main data-current-property="<%= property.slug %>" data-current-property-title="<%= property.title %>" data-current-property-image="<%= property.heroImage %>">
+<main class="property-brochure-page" data-current-property="<%= property.slug %>" data-current-property-title="<%= property.title %>" data-current-property-image="<%= property.heroImage %>">
   <% const galleryImages = Array.from(new Set([property.heroImage, ...(property.gallery || [])])); %>
+  <%
+    const amenityIcon = (label = '') => {
+      const value = label.toLowerCase();
+      if (value.includes('pool') || value.includes('swimming') || value.includes('jacuzzi')) return '&#127946;';
+      if (value.includes('gym') || value.includes('fitness') || value.includes('workout')) return '&#127947;&#65039;';
+      if (value.includes('yoga') || value.includes('meditation')) return '&#129496;';
+      if (value.includes('cycling') || value.includes('jogging') || value.includes('walking') || value.includes('track')) return '&#127939;';
+      if (value.includes('cricket')) return '&#127951;';
+      if (value.includes('tennis')) return '&#127934;';
+      if (value.includes('badminton')) return '&#127992;';
+      if (value.includes('game') || value.includes('billiards') || value.includes('table tennis') || value.includes('snooker')) return '&#127922;';
+      if (value.includes('kids') || value.includes('play')) return '&#129490;';
+      if (value.includes('library') || value.includes('reading')) return '&#128218;';
+      if (value.includes('spa') || value.includes('salon') || value.includes('steam') || value.includes('massage')) return '&#10022;';
+      if (value.includes('banquet') || value.includes('party') || value.includes('hall') || value.includes('club')) return '&#127881;';
+      if (value.includes('security') || value.includes('cctv') || value.includes('gated')) return '&#128274;';
+      if (value.includes('power') || value.includes('backup')) return '&#9889;';
+      if (value.includes('parking')) return '&#127359;';
+      if (value.includes('garden') || value.includes('park') || value.includes('green') || value.includes('landscape')) return '&#127795;';
+      return '&#10003;';
+    };
+  %>
   <section class="detail-hero premium-property-hero">
     <div class="property-gallery-shell">
       <button class="gallery-main gallery-open" type="button" data-lightbox-src="<%= property.heroImage %>" data-lightbox-alt="<%= property.title %> main property image">
@@ -33,6 +55,14 @@
         </div>
         <div class="hero-price-card"><span>Starting Price</span><strong><%= priceRange(property) %></strong></div>
       </div>
+      <div class="brochure-fact-strip" aria-label="Project snapshot">
+        <div><span>Configuration</span><strong><%= property.configurations.join(', ') %></strong></div>
+        <div><span>Area</span><strong><%= property.areaRange %></strong></div>
+        <div><span>Status</span><strong><%= property.status %></strong></div>
+        <div><span>Type</span><strong><%= property.propertyType %></strong></div>
+        <div><span>Possession</span><strong><%= property.possessionDate || 'Ask advisor' %></strong></div>
+        <div><span>RERA</span><strong><%= property.reraNumber || 'Available on request' %></strong></div>
+      </div>
       <div class="hero-action-row">
         <button class="btn btn-gold" type="button" data-modal-open="best-price-modal">Get Best Price</button>
         <button class="btn btn-light" type="button" data-modal-open="availability-modal">Check Availability</button>
@@ -44,6 +74,7 @@
   </section>
   <nav class="detail-anchor-nav">
     <a href="#overview">Overview</a>
+    <a href="#highlights">Highlights</a>
     <a href="#price-list">Price</a>
     <a href="#floor-plans">Floor Plans</a>
     <a href="#amenities">Amenities</a>
@@ -59,6 +90,7 @@
         <div><span>RERA</span><strong><%= property.reraNumber %></strong></div>
       </div>
       <section class="detail-section insight-panel">
+        <p class="section-kicker">Trust Desk</p>
         <h2>Verified project intelligence</h2>
         <div class="stat-row">
           <div><span>Verification</span><strong><%= property.verificationStatus %></strong></div>
@@ -70,13 +102,28 @@
         </div>
         <p><%= property.verificationNotes %></p>
       </section>
-      <section id="overview" class="detail-section"><h2>Overview</h2><p><%= property.overview %></p><% if (property.projectSummary) { %><p><%= property.projectSummary %></p><% } %></section>
-      <section class="detail-section editorial-buy-box"><h2>Why buy this project?</h2><div class="benefit-grid"><div class="benefit"><strong>Curated address fit</strong><p>Kothiwala highlights projects where location, format, price band, and lifestyle intent align for a clearer shortlist.</p></div><div class="benefit"><strong>Documentation-led guidance</strong><p>RERA, floor plans, payment terms, and availability are treated as decision points, not afterthoughts.</p></div><div class="benefit"><strong>Site visit ready</strong><p>Our team can help coordinate visits, pricing conversations, and project comparisons before you commit time.</p></div><div class="benefit"><strong>Human advisory</strong><p>You can speak with an advisor instead of navigating a high-pressure, endless-listing experience.</p></div></div></section>
+      <section class="detail-section sq-style-summary">
+        <div>
+          <p class="section-kicker">Project Snapshot</p>
+          <h2><%= property.title %> at a glance</h2>
+          <p>Review the essentials before you explore pricing, floor plans, amenities, and location strengths.</p>
+        </div>
+        <div class="summary-metric-grid">
+          <div><span>Project</span><strong><%= property.title %></strong></div>
+          <div><span>Location</span><strong><%= property.locality %>, <%= property.city %></strong></div>
+          <div><span>Builder</span><strong><%= property.builder %></strong></div>
+          <div><span>Price</span><strong><%= priceRange(property) %></strong></div>
+          <div><span>Area</span><strong><%= property.areaRange %></strong></div>
+          <div><span>Status</span><strong><%= property.status %></strong></div>
+        </div>
+      </section>
+      <section id="overview" class="detail-section"><p class="section-kicker">Project Brief</p><h2>Overview</h2><p><%= property.overview %></p><% if (property.projectSummary) { %><p><%= property.projectSummary %></p><% } %></section>
+      <section class="detail-section editorial-buy-box"><p class="section-kicker">Advisor Lens</p><h2>Why buy this project?</h2><div class="benefit-grid"><div class="benefit"><strong>Curated address fit</strong><p>Kothiwala.com® highlights projects where location, format, price band, and lifestyle intent align for a clearer shortlist.</p></div><div class="benefit"><strong>Documentation-led guidance</strong><p>RERA, floor plans, payment terms, and availability are treated as decision points, not afterthoughts.</p></div><div class="benefit"><strong>Site visit ready</strong><p>Our team can help coordinate visits, pricing conversations, and project comparisons before you commit time.</p></div><div class="benefit"><strong>Human advisory</strong><p>You can speak with an advisor instead of navigating a high-pressure, endless-listing experience.</p></div></div></section>
       <section class="detail-section advisor-note"><p class="eyebrow">Kothiwala advisor note</p><h2>Compare documentation before comparing only price.</h2><p>For this project, ask the advisor for the latest inventory sheet, price update, payment milestones, RERA reference, and a site-visit slot. Premium buying decisions become easier when the paper trail is reviewed before negotiation.</p></section>
       <% if (property.projectPhases && property.projectPhases.length) { %>
         <section class="detail-section"><h2>Project phases</h2><div class="benefit-grid"><% property.projectPhases.forEach(item => { %><div class="benefit"><strong><%= item %></strong></div><% }) %></div></section>
       <% } %>
-      <section class="detail-section"><h2>Key highlights</h2><div class="benefit-grid"><% property.highlights.forEach(item => { %><div class="benefit"><strong><%= item %></strong></div><% }) %></div></section>
+      <section id="highlights" class="detail-section"><h2>Key highlights</h2><div class="benefit-grid"><% property.highlights.forEach(item => { %><div class="benefit"><strong><%= item %></strong></div><% }) %></div></section>
       <section id="price-list" class="detail-section">
         <h2>Price list</h2>
         <div class="tab-nav" role="tablist">
@@ -132,8 +179,21 @@
           </div>
         <% } %>
       </section>
-      <section id="amenities" class="detail-section"><h2>Amenities</h2><div class="amenity-grid"><% property.amenities.forEach(item => { %><span><%= item %></span><% }) %></div></section>
+      <section id="amenities" class="detail-section"><p class="section-kicker">Lifestyle</p><h2>Amenities</h2><div class="amenity-grid icon-amenity-grid"><% property.amenities.forEach(item => { %><span><i class="amenity-icon" aria-hidden="true"><%- amenityIcon(item) %></i><strong><%= item %></strong></span><% }) %></div></section>
       <section class="detail-section"><h2>Gallery</h2><div class="image-grid"><% galleryImages.forEach(image => { %><button class="gallery-open" type="button" data-lightbox-src="<%= image %>" data-lightbox-alt="<%= property.title %> visual"><img src="<%= image %>" alt="<%= property.title %> visual" loading="lazy"></button><% }) %></div></section>
+      <% if (property.videos && property.videos.length) { %>
+        <section class="detail-section">
+          <h2>Project videos</h2>
+          <div class="property-video-grid">
+            <% property.videos.forEach(video => { %>
+              <article class="property-video-card">
+                <video src="<%= video.src %>" controls preload="metadata" playsinline></video>
+                <strong><%= video.title %></strong>
+              </article>
+            <% }) %>
+          </div>
+        </section>
+      <% } %>
       <section id="location" class="detail-section location-panel"><h2>Location advantages</h2><ul class="check-list"><% property.locationAdvantages.forEach(item => { %><li><%= item %></li><% }) %></ul><div class="map-placeholder">Location advisory map for <%= property.locality %>, <%= property.city %></div></section>
       <section class="detail-section"><h2>Nearby landmarks</h2><div class="chips big"><% property.nearbyLandmarks.forEach(item => { %><span><%= item %></span><% }) %></div></section>
       <% if (property.mapAssets) { %>
@@ -153,11 +213,11 @@
           </div>
         </section>
       <% } %>
-      <section class="detail-section"><h2>About builder</h2><p><a href="/builder/<%= property.builderSlug %>"><%= property.builder %></a> project information is presented on Kothiwala.com for buyer discovery, comparison, and enquiry support.<% if (property.authorisedChannelPartner) { %> Kothiwala is the authorised channel partner for this listing.<% } %></p></section>
+      <section class="detail-section"><h2>About builder</h2><p><a href="/builder/<%= property.builderSlug %>"><%= property.builder %></a> project information is presented on Kothiwala.com&reg; for buyer discovery, comparison, and enquiry support.<% if (property.authorisedChannelPartner) { %> Kothiwala.com&reg; is the authorised channel partner for this listing.<% } %></p></section>
       <% if (property.notes && property.notes.length) { %>
         <section class="detail-section verification-disclaimer"><h2>Verification notes</h2><ul class="check-list"><% property.notes.forEach(item => { %><li><%= item %></li><% }) %></ul></section>
       <% } %>
-      <section class="detail-section faq"><h2>FAQs</h2><details open><summary>How do I confirm current availability?</summary><p>Share your preferred configuration through the enquiry form or WhatsApp. The Kothiwala team will confirm current availability and next steps.</p></details><details><summary>Can I schedule a site visit?</summary><p>Yes. Use the enquiry form to request a site visit and the team will coordinate a suitable slot.</p></details></section>
+      <section class="detail-section faq"><h2>FAQs</h2><details open><summary>How do I confirm current availability?</summary><p>Share your preferred configuration through the enquiry form or WhatsApp. The Kothiwala.com&reg; team will confirm current availability and next steps.</p></details><details><summary>Can I schedule a site visit?</summary><p>Yes. Use the enquiry form to request a site visit and the team will coordinate a suitable slot.</p></details></section>
       <section class="detail-section"><h2>Similar properties</h2><div class="property-grid three"><% similar.forEach(property => { %><%- include('partials/property-card', { property }) %><% }) %></div></section>
     </article>
     <aside id="enquire" class="sticky-enquiry premium-enquiry-panel">
