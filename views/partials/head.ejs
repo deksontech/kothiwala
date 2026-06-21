@@ -54,6 +54,44 @@
     }
     </script>
   <% } %>
+  <% if (typeof breadcrumbs !== 'undefined' && breadcrumbs.length) { %>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        <% breadcrumbs.forEach((crumb, index) => { %>
+          {
+            "@type": "ListItem",
+            "position": <%= index + 1 %>,
+            "name": "<%= crumb.name %>",
+            "item": "<%= baseUrl %><%= crumb.url %>"
+          }<%= index < breadcrumbs.length - 1 ? ',' : '' %>
+        <% }) %>
+      ]
+    }
+    </script>
+  <% } %>
+  <% if (typeof faqSchema !== 'undefined' && faqSchema.length) { %>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        <% faqSchema.forEach((item, index) => { %>
+          {
+            "@type": "Question",
+            "name": "<%= item.question %>",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "<%= item.answer %>"
+            }
+          }<%= index < faqSchema.length - 1 ? ',' : '' %>
+        <% }) %>
+      ]
+    }
+    </script>
+  <% } %>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">

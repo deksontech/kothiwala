@@ -7,7 +7,9 @@
     "dev": "nodemon server.js",
     "start": "node server.js",
     "build": "node scripts/build-assets.js",
-    "prelaunch": "npm run build && node scripts/prelaunch-check.js"
+    "prelaunch": "npm run build && node scripts/prelaunch-check.js",
+    "mysql:seed": "node scripts/mysql-seed.js",
+    "mysql:export": "node scripts/mysql-export.js"
   },
   "keywords": [
     "real-estate",
@@ -19,7 +21,8 @@
   "license": "UNLICENSED",
   "dependencies": {
     "ejs": "^3.1.10",
-    "express": "^4.19.2"
+    "express": "^4.19.2",
+    "mysql2": "^3.22.5"
   },
   "devDependencies": {
     "nodemon": "^3.1.4"

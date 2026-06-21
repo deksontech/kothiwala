@@ -1,5 +1,7 @@
 <form class="enquiry-form" action="/enquire" method="post">
   <input type="hidden" name="source" value="<%= typeof source !== 'undefined' ? source : 'website' %>">
+  <% if (typeof leadIntent !== 'undefined' && leadIntent) { %><input type="hidden" name="leadIntent" value="<%= leadIntent %>"><% } %>
+  <% if (typeof returnTo !== 'undefined' && returnTo) { %><input type="hidden" name="returnTo" value="<%= returnTo %>"><% } %>
   <label>Name<input name="name" type="text" placeholder="Your name" required></label>
   <label>Phone<input name="phone" type="tel" placeholder="+91" required></label>
   <label>Email<input name="email" type="email" placeholder="you@example.com"></label>

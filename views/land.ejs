@@ -45,6 +45,8 @@
           <option value="1-5cr-3cr" <%= query.budget === '1-5cr-3cr' ? 'selected' : '' %>>1.5 Cr - 3 Cr</option>
           <option value="3cr-plus" <%= query.budget === '3cr-plus' ? 'selected' : '' %>>3 Cr+</option>
         </select></label>
+        <label>Budget From<input name="minBudget" value="<%= query.minBudget || '' %>" placeholder="e.g. 7500000"></label>
+        <label>Budget To<input name="maxBudget" value="<%= query.maxBudget || '' %>" placeholder="e.g. 30000000"></label>
         <label>Opportunity Type<select name="type">
           <option value="">Any land type</option>
           <option value="plot" <%= query.type === 'plot' ? 'selected' : '' %>>Plot</option>
@@ -57,6 +59,7 @@
           <option value="under-construction" <%= query.status === 'under-construction' ? 'selected' : '' %>>Under Construction</option>
           <option value="ready-to-move" <%= query.status === 'ready-to-move' ? 'selected' : '' %>>Ready to Move</option>
         </select></label>
+        <label>Possession Year<input name="possessionYear" value="<%= query.possessionYear || '' %>" placeholder="e.g. 2027"></label>
         <label class="check-field"><input name="verified" type="checkbox" <%= query.verified === 'on' ? 'checked' : '' %>> Verified only</label>
         <label class="check-field"><input name="partner" type="checkbox" <%= query.partner === 'on' ? 'checked' : '' %>> Authorised partner inventory</label>
         <button class="btn btn-gold" type="submit">Apply Filters</button>

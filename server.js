@@ -1,6 +1,8 @@
 ﻿const express = require('express');
 const path = require('path');
 const fs = require('fs');
+require('./lib/load-env')();
+const storage = require('./lib/storage');
 
 const app = express();
 const PORT = process.env.PORT || 3001;
@@ -72,6 +74,19 @@ const budgets = {
   '80l-1-5cr': [8000000, 15000000],
   '1-5cr-3cr': [15000000, 30000000],
   '3cr-plus': [30000000, Number.MAX_SAFE_INTEGER]
+};
+
+const FAQS = {
+  property: [
+    {
+      question: 'How do I confirm current availability?',
+      answer: 'Share your preferred configuration through the enquiry form or WhatsApp. The Kothiwala.com® team will confirm current availability and next steps.'
+    },
+    {
+      question: 'Can I schedule a site visit?',
+      answer: 'Yes. Use the enquiry form to request a site visit and the team will coordinate a suitable slot.'
+    }
+  ]
 };
 
 const localityPages = {
@@ -193,22 +208,21 @@ function toSlug(value) {
 }
 
 function readJson(fileName) {
+  const stored = storage.getCollection(fileName);
+  if (stored !== undefined) return stored;
   return JSON.parse(fs.readFileSync(path.join(__dirname, 'data', fileName), 'utf8'));
 }
 
 function writeJson(fileName, data) {
-  fs.writeFileSync(path.join(__dirname, 'data', fileName), JSON.stringify(data, null, 2));
+  storage.saveCollection(fileName, data).catch(error => {
+    console.error(`Failed to persist ${fileName}:`, error);
+  });
 }
 
 function readSettings() {
-  const filePath = path.join(__dirname, 'data', 'settings.json');
-  if (!fs.existsSync(filePath)) {
-    return { maintenanceMode: DEFAULT_MAINTENANCE_MODE };
-  }
-
   return {
     maintenanceMode: DEFAULT_MAINTENANCE_MODE,
-    ...JSON.parse(fs.readFileSync(filePath, 'utf8'))
+    ...readJson('settings.json')
   };
 }
 
@@ -443,26 +457,67 @@ function priceRange(property) {
   return `${formatPrice(property.priceMin)} - ${formatPrice(property.priceMax)}`;
 }
 
+function parsePriceInput(value) {
+  const cleaned = String(value || '').replace(/[^0-9.]/g, '');
+  if (!cleaned) return null;
+  const numeric = Number(cleaned);
+  return Number.isFinite(numeric) ? numeric : null;
+}
+
+function extractPossessionYear(value) {
+  const match = String(value || '').match(/(20\d{2})/);
+  return match ? Number(match[1]) : null;
+}
+
+function getAssetVersion(assetPath) {
+  try {
+    const absolutePath = path.join(__dirname, 'public', assetPath.replace(/^\//, ''));
+    return fs.statSync(absolutePath).mtimeMs.toString(36).split('.')[0];
+  } catch (error) {
+    return '1';
+  }
+}
+
+function withAssetVersion(assetPath) {
+  const separator = assetPath.includes('?') ? '&' : '?';
+  return `${assetPath}${separator}v=${getAssetVersion(assetPath)}`;
+}
+
 function enrichProperty(property) {
   const seed = property.id || 1;
+  const isVerified = property.verified === true || property.verificationStatus === 'Verified property';
+  const isPartner = property.authorisedChannelPartner === true;
+  const hasReraReference = !!property.reraNumber && !/placeholder|pending|request/i.test(String(property.reraNumber));
+  const defaultVerificationStatus = isVerified
+    ? 'Verified by Kothiwala.com®'
+    : isPartner
+      ? 'Authorised channel partner inventory'
+      : hasReraReference
+        ? 'RERA reference shared'
+        : 'Verification available on request';
+  const defaultVerificationNotes = isVerified
+    ? 'Core project information has been reviewed against the documents currently available with the Kothiwala.com® desk.'
+    : isPartner
+      ? 'This listing is being handled through Kothiwala.com® as an authorised channel partner. Fresh pricing, inventory, and documentation can be shared on request.'
+      : 'Share your requirement with Kothiwala.com® to confirm current pricing, inventory, and supporting project documents before a site visit.';
   return {
-    verificationStatus: property.reraNumber ? 'RERA placeholder captured' : 'Pending verification',
-    brochureUrl: property.brochureUrl || '#',
+    verificationStatus: property.verificationStatus || defaultVerificationStatus,
+    brochureUrl: property.brochureUrl || '',
     paymentPlan: property.paymentPlan || ['10% booking amount', '40% linked to construction progress', '50% on possession'],
     towerCount: property.towerCount || `${(seed % 5) + 2} towers`,
     floorRange: property.floorRange || `G + ${18 + (seed % 18)} floors`,
     carpetAreaRange: property.carpetAreaRange || property.areaRange,
     superAreaRange: property.superAreaRange || property.areaRange,
-    pricePerSqft: property.pricePerSqft || `From ${Math.round(property.priceMin / 100000) * 100} per sq.ft. approx.`,
-    priceUpdatedAt: property.priceUpdatedAt || 'Updated on request',
-    availabilityUpdatedAt: property.availabilityUpdatedAt || 'Inventory check available',
-    reraCheckedAt: property.reraCheckedAt || (property.verified ? 'Checked by Kothiwala.com' : 'Available on request'),
-    verifiedBy: property.verifiedBy || (property.verified ? 'Kothiwala.com verification desk' : 'Kothiwala.com advisory team'),
+    pricePerSqft: property.pricePerSqft || 'Available on request',
+    priceUpdatedAt: property.priceUpdatedAt || (isVerified || isPartner ? 'Current desk update available' : 'Updated on request'),
+    availabilityUpdatedAt: property.availabilityUpdatedAt || (isPartner ? 'Live partner inventory check available' : 'Inventory check available'),
+    reraCheckedAt: property.reraCheckedAt || (hasReraReference ? 'Shared on project page' : 'Available on request'),
+    verifiedBy: property.verifiedBy || (isVerified ? 'Kothiwala.com® verification desk' : 'Kothiwala.com® advisory team'),
     builderContact: property.builderContact || '+91 99996 24567',
     coordinates: property.coordinates || { lat: 28.4595 + (seed / 1000), lng: 77.0266 + (seed / 1000) },
-    verificationNotes: property.verificationNotes || 'Placeholder record. Replace with verified documents before publishing live inventory.',
-    verified: property.verified === true || property.verificationStatus === 'Verified property',
-    authorisedChannelPartner: property.authorisedChannelPartner === true,
+    verificationNotes: property.verificationNotes || defaultVerificationNotes,
+    verified: isVerified,
+    authorisedChannelPartner: isPartner,
     published: property.published !== false,
     ...property
   };
@@ -485,6 +540,16 @@ function filterProperties(query = {}, base = publicProperties()) {
   if (query.budget && budgets[query.budget]) {
     const [min, max] = budgets[query.budget];
     results = results.filter(p => p.priceMax >= min && p.priceMin <= max);
+  }
+  const minBudget = parsePriceInput(query.minBudget);
+  const maxBudget = parsePriceInput(query.maxBudget);
+  if (minBudget !== null) results = results.filter(p => p.priceMax >= minBudget);
+  if (maxBudget !== null) results = results.filter(p => p.priceMin <= maxBudget);
+  if (query.possessionYear) {
+    const possessionYear = Number(query.possessionYear);
+    if (Number.isFinite(possessionYear)) {
+      results = results.filter(p => extractPossessionYear(p.possessionDate) === possessionYear);
+    }
   }
   if (query.q) {
     const needle = query.q.toLowerCase();
@@ -509,14 +574,15 @@ function renderPage(res, view, data) {
   res.render(view, {
     meta: {
       title: 'Kothiwala.com | Delhi NCR Properties',
-      description: 'Explore original sample Delhi NCR properties across Gurgaon, Noida, Delhi, Greater Noida, Faridabad, and Ghaziabad.',
+      description: 'Explore verified Delhi NCR properties across Gurgaon, Noida, Delhi, Greater Noida, Faridabad, and Ghaziabad.',
       image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
       ...data.meta
     },
-    cssFile: process.env.NODE_ENV === 'production' ? '/css/styles.min.css' : '/css/styles.css',
-    jsFile: process.env.NODE_ENV === 'production' ? '/js/main.min.js' : '/js/main.js',
+    cssFile: withAssetVersion(process.env.NODE_ENV === 'production' ? '/css/styles.min.css' : '/css/styles.css'),
+    jsFile: withAssetVersion(process.env.NODE_ENV === 'production' ? '/js/main.min.js' : '/js/main.js'),
     gaMeasurementId: GA_MEASUREMENT_ID,
     priceRange,
+    breadcrumbs: data.breadcrumbs || [],
     ...data
   });
 }
@@ -572,8 +638,12 @@ app.get('/properties', (req, res) => {
     allProperties: publicProperties(),
     query: req.query,
     pageTitle: 'All Delhi NCR Properties',
-    intro: 'Explore curated sample properties across Delhi NCR with smart filters for budget, status, city, builder, and home type.',
-    meta: { title: 'All Properties in Delhi NCR | Kothiwala.com', description: 'Search Delhi NCR properties with filters for city, budget, type, status, builder, and configuration.' }
+    intro: 'Explore curated Delhi NCR inventory with smart filters for budget, status, city, builder, and home type.',
+    breadcrumbs: [
+      { name: 'Home', url: '/' },
+      { name: 'Properties', url: '/properties' }
+    ],
+    meta: { title: 'All Properties in Delhi NCR | Kothiwala.com', description: 'Search Delhi NCR properties with filters for city, budget, type, status, builder, configuration, and trust signals.' }
   });
 });
 
@@ -585,7 +655,12 @@ Object.keys(cityInfo).forEach(slug => {
       city: { slug, ...city },
       properties: cityProperties,
       query: req.query,
-      meta: { title: `Properties in ${city.name} | Kothiwala.com`, description: `Explore original sample properties in ${city.name} with Kothiwala.com.` }
+      breadcrumbs: [
+        { name: 'Home', url: '/' },
+        { name: 'Properties', url: '/properties' },
+        { name: city.name, url: `/properties/${slug}` }
+      ],
+      meta: { title: `Properties in ${city.name} | Kothiwala.com`, description: `Explore curated properties in ${city.name} with Kothiwala.com®.` }
     });
   });
 });
@@ -603,6 +678,10 @@ app.get('/land', (req, res) => {
     query: req.query,
     pageTitle: 'Land Opportunities',
     intro: 'Explore plotted communities, land parcels, and development-led opportunities across Gurgaon and Sohna with clearer land-use context, pricing guidance, and advisory support.',
+    breadcrumbs: [
+      { name: 'Home', url: '/' },
+      { name: 'Land', url: '/land' }
+    ],
     meta: {
       title: 'Land Opportunities | Kothiwala.com',
       description: 'Explore plots, plotted communities, and land parcels across Gurgaon and Sohna with Kothiwala.com advisory support.'
@@ -632,6 +711,11 @@ function categoryPage(req, res, tag, pageTitle, intro, customFilter) {
     query: req.query,
     pageTitle,
     intro,
+    breadcrumbs: [
+      { name: 'Home', url: '/' },
+      { name: 'Properties', url: '/properties' },
+      { name: pageTitle, url: req.path }
+    ],
     meta: { title: `${pageTitle} | Kothiwala.com`, description: intro }
   });
 }
@@ -642,6 +726,13 @@ app.get('/property/:slug', (req, res, next) => {
   renderPage(res, 'property-detail', {
     property,
     similar: publicProperties().filter(p => p.slug !== property.slug && (p.citySlug === property.citySlug || p.propertyType === property.propertyType)).slice(0, 3),
+    faqSchema: FAQS.property,
+    breadcrumbs: [
+      { name: 'Home', url: '/' },
+      { name: 'Properties', url: '/properties' },
+      { name: property.city, url: `/properties/${property.citySlug}` },
+      { name: property.title, url: `/property/${property.slug}` }
+    ],
     meta: { title: property.metaTitle, description: property.metaDescription, image: property.heroImage }
   });
 });
@@ -662,7 +753,7 @@ app.get('/compare', (req, res) => {
 
 app.get('/builders', (req, res) => {
   renderPage(res, 'builders', {
-    meta: { title: 'Builders in Delhi NCR | Kothiwala.com', description: 'Browse original sample builder profiles and featured projects across Delhi NCR.' }
+    meta: { title: 'Builders in Delhi NCR | Kothiwala.com', description: 'Browse builder profiles and featured projects across Delhi NCR with Kothiwala.com®.' }
   });
 });
 
@@ -704,10 +795,9 @@ app.post('/partner-submissions', (req, res) => {
     reraNumber: req.body.reraNumber || '',
     message: req.body.message || ''
   };
-  const file = path.join(__dirname, 'data', 'partner-submissions.json');
-  const existing = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : [];
+  const existing = readJson('partner-submissions.json');
   existing.push(submission);
-  fs.writeFileSync(file, JSON.stringify(existing, null, 2));
+  writeJson('partner-submissions.json', existing);
   res.redirect('/post-property?submitted=1');
 });
 
@@ -984,7 +1074,7 @@ const legalPages = {
       ['Information we collect', 'We collect information submitted through enquiry, brochure, site visit, callback, partner submission, and contact forms. This may include name, phone number, email, property interest, preferred date or time, message, and lead source.'],
       ['How we use information', 'We use enquiry information to respond to property requests, coordinate advisory calls, schedule site visits, share project information, maintain CRM records, and improve the website experience.'],
       ['Lead sharing', 'Where required to service a property enquiry, details may be shared with authorised Kothiwala.com advisors or approved project representatives. We do not sell personal data as a standalone product.'],
-      ['Data storage', 'This website stores enquiries in local application storage unless a database or CRM integration is configured. Production deployments should use controlled server access, backups, and role-based admin access.'],
+      ['Data storage', 'Production deployments can store enquiries and inventory in the configured MySQL database, with local JSON backups available for controlled recovery. Server access, backups, and admin access should remain restricted.'],
       ['Contact for privacy requests', 'For correction, removal, or access requests, contact Kothiwala.com at +91 99996 24567 or through the contact page.']
     ]
   },
@@ -1020,6 +1110,8 @@ Object.entries(legalPages).forEach(([slug, page]) => {
 });
 
 app.post('/enquire', (req, res) => {
+  const returnTo = req.body.returnTo || req.headers.referer || '/contact';
+  const downloadAfter = req.body.downloadAfter || '';
   const enquiry = {
     id: Date.now(),
     createdAt: new Date().toISOString(),
@@ -1039,12 +1131,14 @@ app.post('/enquire', (req, res) => {
     message: req.body.message || '',
     source: req.body.source || req.headers.referer || 'website'
   };
-  const file = path.join(__dirname, 'data', 'enquiries.json');
-  const existing = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const existing = readJson('enquiries.json');
   existing.push(enquiry);
-  fs.writeFileSync(file, JSON.stringify(existing, null, 2));
+  writeJson('enquiries.json', existing);
   console.log('New Kothiwala.com enquiry:', enquiry);
-  res.redirect(`${req.headers.referer || '/contact'}?enquiry=sent`);
+  if (req.body.source === 'brochure-download' && downloadAfter && downloadAfter !== '#') {
+    return res.redirect(`${downloadAfter}${downloadAfter.includes('?') ? '&' : '?'}lead=brochure`);
+  }
+  res.redirect(`${returnTo}${returnTo.includes('?') ? '&' : '?'}enquiry=sent`);
 });
 
 app.get('/robots.txt', (req, res) => {
@@ -1066,8 +1160,25 @@ app.use((req, res) => {
   });
 });
 
-app.listen(PORT, () => {
-  console.log(`Kothiwala.com running at http://localhost:${PORT}`);
+async function startServer() {
+  const storageState = await storage.initialize({
+    properties: rawProperties,
+    builders,
+    enquiries: readJson('enquiries.json'),
+    partnerSubmissions: readJson('partner-submissions.json'),
+    settings: readJson('settings.json')
+  });
+
+  properties.splice(0, properties.length, ...readJson('properties.json').map(enrichProperty));
+  builders.splice(0, builders.length, ...readJson('builders.json'));
+
+  app.listen(PORT, () => {
+    console.log(`Kothiwala.com running at http://localhost:${PORT}`);
+    console.log(`Storage mode: ${storageState.mode}`);
+  });
+}
+
+startServer().catch(error => {
+  console.error('Failed to start Kothiwala.com:', error);
+  process.exit(1);
 });
-
-

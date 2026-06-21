@@ -5,6 +5,10 @@
     <button class="portal-wish wish" type="button" aria-label="Save <%= property.title %>">&hearts;</button>
   </div>
   <div class="listing-project-content">
+    <div class="card-meta-pills">
+      <% if (property.authorisedChannelPartner) { %><span>Partner</span><% } %>
+      <% if (property.availabilityUpdatedAt) { %><span>Inventory check</span><% } %>
+    </div>
     <h3><a href="/property/<%= property.slug %>"><%= property.title %></a></h3>
     <strong class="portal-price"><%= priceRange(property) %></strong>
     <p><%= property.locality %></p>
@@ -13,6 +17,7 @@
       <a class="btn btn-gold" href="/property/<%= property.slug %>">Explore</a>
       <a class="icon-action" href="tel:+919999624567" aria-label="Call about <%= property.title %>">Call</a>
       <a class="icon-action whatsapp-action" href="https://wa.me/919999624567" aria-label="WhatsApp about <%= property.title %>">WA</a>
+      <button class="icon-action compare-action" type="button" data-compare="<%= property.slug %>" aria-label="Compare <%= property.title %>">Compare</button>
     </div>
   </div>
 </article>

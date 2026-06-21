@@ -252,6 +252,8 @@
         <input type="hidden" name="source" value="brochure-download">
         <input type="hidden" name="leadIntent" value="Download Brochure">
         <input type="hidden" name="interestedIn" value="<%= property.title %>">
+        <input type="hidden" name="returnTo" value="/property/<%= property.slug %>">
+        <input type="hidden" name="downloadAfter" value="<%= property.brochureUrl || '' %>">
         <label>Name<input name="name" required></label>
         <label>Phone<input name="phone" required></label>
         <label>Email<input name="email" type="email"></label>
@@ -269,6 +271,7 @@
         <input type="hidden" name="source" value="site-visit-button">
         <input type="hidden" name="leadIntent" value="Schedule Site Visit">
         <input type="hidden" name="interestedIn" value="<%= property.title %>">
+        <input type="hidden" name="returnTo" value="/property/<%= property.slug %>">
         <label>Name<input name="name" required></label>
         <label>Phone<input name="phone" required></label>
         <label>Preferred Date<input name="preferredDate" type="date"></label>
@@ -283,7 +286,7 @@
       <button type="button" data-modal-close>&times;</button>
       <p class="eyebrow">Best Price</p>
       <h2>Check availability and best price</h2>
-      <%- include('partials/enquiry-form', { source: 'get-best-price', interestedIn: property.title }) %>
+      <%- include('partials/enquiry-form', { source: 'get-best-price', leadIntent: 'Get Best Price', interestedIn: property.title, returnTo: '/property/' + property.slug }) %>
     </div>
   </div>
   <div class="lead-modal" id="availability-modal" hidden>
@@ -295,6 +298,7 @@
         <input type="hidden" name="source" value="check-availability">
         <input type="hidden" name="leadIntent" value="Check Availability">
         <input type="hidden" name="interestedIn" value="<%= property.title %>">
+        <input type="hidden" name="returnTo" value="/property/<%= property.slug %>">
         <label>Name<input name="name" required></label>
         <label>Phone<input name="phone" required></label>
         <label>Configuration<select name="configuration"><% property.configurations.forEach(config => { %><option><%= config %></option><% }) %></select></label>
@@ -311,6 +315,7 @@
         <input type="hidden" name="source" value="request-payment-plan">
         <input type="hidden" name="leadIntent" value="Request Payment Plan">
         <input type="hidden" name="interestedIn" value="<%= property.title %>">
+        <input type="hidden" name="returnTo" value="/property/<%= property.slug %>">
         <label>Name<input name="name" required></label>
         <label>Phone<input name="phone" required></label>
         <label>Email<input name="email" type="email"></label>
